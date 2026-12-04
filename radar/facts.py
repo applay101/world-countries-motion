@@ -2,7 +2,7 @@
 
 Writes library/facts/countries.json (ISO3 -> name, codes, capital, region, languages, currencies, borders, centre, and
 "values": {key: {value, year, source, url}}) and library/facts/series/<key>.json (ISO3 -> {year: value}) for race charts.
-Sources: World Bank World Development Indicators (api.worldbank.org, no key) and REST Countries (restcountries.com, no key).
+Sources: World Bank World Development Indicators (api.worldbank.org, no key) and mledoze/countries (the REST Countries dataset, ODbL).
 Look things up with pipeline/facts.py. Run by .github/workflows/radar.yml every week.
 """
 import json, os, time, urllib.request
@@ -68,7 +68,13 @@ def main():
                               'lon': float(m['longitude']) if m.get('longitude') else None, 'lat': float(m['latitude']) if m.get('latitude') else None,
                               'values': {}}
     try:
-        rc = get('https://restcountries.com/v3.1/all?fields=name,cca2,cca3,ccn3,capital,languages,currencies,borders,latlng,landlocked')
+        # mledoze/countries is the dataset REST Countries serves (ODbL); its raw file is steadier than the API
+        try:
+            rc = get('https://raw.githubusercontent.com/mledoze/countries/master/countries.json')
+        except Exception:
+            rc = get('https://restcountries.com/v3.1/all?fields=name,cca2,cca3,ccn3,capital,languages,currencies,borders,latlng,landlocked')
+        if not isinstance(rc, list):
+            raise ValueError(f'unexpected answer: {str(rc)[:120]}')
         for c in rc:
             x = countries.get(c.get('cca3'))
             if not x:
