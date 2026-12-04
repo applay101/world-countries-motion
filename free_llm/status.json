@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-04 18:37 UTC",
+ "checked_at": "2026-12-04 18:46 UTC",
  "working": [
   "gemini",
   "groq",
@@ -21,10 +21,8 @@
    "available": true,
    "ok": true,
    "model": "gemini-3.6-flash",
-   "seconds": 1.4,
-   "errors": [
-    "gemini-3.8-flash: TimeoutError: The read operation timed out"
-   ]
+   "seconds": 1.3,
+   "errors": []
   },
   {
    "id": "groq",
@@ -96,7 +94,7 @@
    "available": true,
    "ok": true,
    "model": "@cf/openai/gpt-oss-120b",
-   "seconds": 1.3,
+   "seconds": 1.1,
    "errors": []
   },
   {
@@ -138,7 +136,7 @@
    "available": true,
    "ok": true,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "seconds": 2.1,
+   "seconds": 3.0,
    "errors": []
   },
   {
@@ -153,9 +151,11 @@
    "commercial": true,
    "available": true,
    "ok": true,
-   "model": "Qwen3.5-397B-A17B",
-   "seconds": 2.2,
-   "errors": []
+   "model": "gpt-oss-120b",
+   "seconds": 0.9,
+   "errors": [
+    "Qwen3.5-397B-A17B: cut off by max_tokens (reasoning used them up)"
+   ]
   },
   {
    "id": "llm7",
@@ -183,6 +183,12 @@
    {
     "provider": "gemini",
     "model": "gemini-3.1-flash-lite",
+    "modality": "Text + Image + Audio + Video",
+    "limit": "—"
+   },
+   {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
     "modality": "Text + Image + Audio + Video",
     "limit": "—"
    },
