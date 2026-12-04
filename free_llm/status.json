@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-04 17:16 UTC",
+ "checked_at": "2026-12-04 17:18 UTC",
  "working": [
   "kilo",
   "ovh"
@@ -124,7 +124,7 @@
    "available": true,
    "ok": true,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "seconds": 2.1,
+   "seconds": 3.2,
    "errors": []
   },
   {
@@ -140,7 +140,7 @@
    "available": true,
    "ok": true,
    "model": "Qwen3.5-397B-A17B",
-   "seconds": 2.2,
+   "seconds": 1.7,
    "errors": []
   },
   {
@@ -164,33 +164,7 @@
  ],
  "upstream": {
   "last_updated": "2026-11-15",
-  "new_providers": [
-   {
-    "name": "Aion Labs",
-    "url": "https://www.aionlabs.ai/app/api-keys/",
-    "about": "Permanent free tier. API access requires verifying a payment card, which is never charged. 15 RPM, 20K tokens/day. Specialized for roleplay and storytelling."
-   },
-   {
-    "name": "Cohere",
-    "url": "https://dashboard.cohere.com/api-keys",
-    "about": "Free \"Trial\" API key, no credit card. 1,000 API calls/month. Non-commercial use only."
-   },
-   {
-    "name": "AxForge",
-    "url": "https://console.axforge.ai/",
-    "about": "Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible."
-   },
-   {
-    "name": "ModelScope",
-    "url": "https://modelscope.cn/my/myaccesstoken",
-    "about": "Free API-Inference for registered users. Requires Alibaba Cloud account binding + real-name verification."
-   },
-   {
-    "name": "SiliconFlow",
-    "url": "https://cloud.siliconflow.cn/account/ak",
-    "about": "Permanently free models, no credit card required. Identity verification required. 100+ models in the catalog, most of them paid."
-   }
-  ],
+  "new_providers": [],
   "other_models": [
    {
     "provider": "gemini",
