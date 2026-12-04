@@ -1,7 +1,7 @@
 """Public-domain and openly licensed pictures (paintings, old maps, historical photos, artefacts) for the library,
 turned into 1920x1080 Ken Burns clips that any `footage` scene can use like b-roll.
 
-Sources (no keys): The Metropolitan Museum of Art Open Access (CC0), Art Institute of Chicago (CC0 public-domain works),
+Sources (no keys): Wikimedia Commons first, Art Institute of Chicago (CC0 public-domain works); The Met's API is kept but unused (410 Gone),
 Wikimedia Commons (only public domain, CC0 and CC BY; never NC/ND/SA). Each picture becomes a clip id like
 "met-436535", "aic-27992" or "wm-<hash>" in library/broll/index.json (with title, author, licence and page for credits),
 stored on the "library-broll" release next to the b-roll footage, with a numbered contact sheet in library/broll/previews/.
@@ -52,7 +52,7 @@ def aic(q, n):
     for a in get_json(url).get('data', []):
         if not a.get('image_id'):
             continue
-        out.append({'source': 'aic', 'source_id': str(a['id']), 'img': f"https://www.artic.edu/iiif/2/{a['image_id']}/full/1686,/0/default.jpg",
+        out.append({'source': 'aic', 'source_id': str(a['id']), 'img': f"https://www.artic.edu/iiif/2/{a['image_id']}/full/843,/0/default.jpg",
                     'title': a.get('title', ''), 'author': (a.get('artist_display') or 'Art Institute of Chicago').split('\n')[0],
                     'date': a.get('date_display', ''), 'page_url': f"https://www.artic.edu/artworks/{a['id']}",
                     'license': 'CC0 (Art Institute of Chicago public domain, https://www.artic.edu/open-access)'})
@@ -114,7 +114,7 @@ def main():
         if sum(1 for e in index if e['query'] == qkey) >= n:
             print('skip (already in library):', query); continue
         cands = []
-        for fn in (met, aic, wikimedia):
+        for fn in (wikimedia, aic):  # The Met's search API answers 410 Gone since late 2026
             try:
                 cands += fn(query, n)
             except Exception as e:
@@ -130,7 +130,9 @@ def main():
                 continue
             raw, out, poster = (os.path.join(FB.WORK, cid + x) for x in ('.src.jpg', '.mp4', '.jpg'))
             try:
-                FB.download(c['img'], raw); kenburns(raw, out, poster, k); os.remove(raw)
+                req = urllib.request.Request(c['img'], headers=UA)
+                with urllib.request.urlopen(req, timeout=120) as r, open(raw, 'wb') as f: f.write(r.read())
+                kenburns(raw, out, poster, k); os.remove(raw)
             except Exception as e:
                 print('WARNING failed', cid, e); continue
             e = {'id': cid, 'query': qkey, 'source': c['source'], 'source_id': c['source_id'], 'duration': CLIP_LEN, 'width': 1920, 'height': 1080,
