@@ -1245,50 +1245,6 @@
   "added": "2026-12-04"
  },
  {
-  "id": "wm-6fdcb8457c",
-  "query": "pic: Roman Empire map",
-  "source": "wikimedia",
-  "source_id": "6fdcb8457c",
-  "duration": 7.0,
-  "width": 1920,
-  "height": 1080,
-  "file": "wm-6fdcb8457c.mp4",
-  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-broll/wm-6fdcb8457c.mp4",
-  "poster": "wm-6fdcb8457c.jpg",
-  "page_url": "https://commons.wikimedia.org/wiki/File:Ollie_Bye%27s_The_Holy_Roman_Empire_Every_Year_%E2%80%93_1212.png",
-  "author": "Ollie Bye",
-  "author_url": "https://commons.wikimedia.org/wiki/File:Ollie_Bye%27s_The_Holy_Roman_Empire_Every_Year_%E2%80%93_1212.png",
-  "tags": [
-   "Ollie Bye's The Holy Roman Empire Every Year – 1212.png",
-   "2026"
-  ],
-  "license": "CC0 (Wikimedia Commons)",
-  "kind": "picture",
-  "added": "2026-12-04"
- },
- {
-  "id": "wm-97d9e77b1d",
-  "query": "pic: Roman Empire map",
-  "source": "wikimedia",
-  "source_id": "97d9e77b1d",
-  "duration": 7.0,
-  "width": 1920,
-  "height": 1080,
-  "file": "wm-97d9e77b1d.mp4",
-  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-broll/wm-97d9e77b1d.mp4",
-  "poster": "wm-97d9e77b1d.jpg",
-  "page_url": "https://commons.wikimedia.org/wiki/File:Ollie_Bye%27s_The_Holy_Roman_Empire_Every_Year_%E2%80%93_1250.png",
-  "author": "Ollie Bye",
-  "author_url": "https://commons.wikimedia.org/wiki/File:Ollie_Bye%27s_The_Holy_Roman_Empire_Every_Year_%E2%80%93_1250.png",
-  "tags": [
-   "Ollie Bye's The Holy Roman Empire Every Year – 1250.png",
-   "2026"
-  ],
-  "license": "CC0 (Wikimedia Commons)",
-  "kind": "picture",
-  "added": "2026-12-04"
- },
- {
   "id": "wm-dd3cfb27c1",
   "query": "pic: Roman Empire map",
   "source": "wikimedia",
