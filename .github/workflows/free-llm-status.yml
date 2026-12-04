@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['free_llm/providers.json', 'free_llm/router.py', 'free_llm/check.py']
+    paths: ['free_llm/providers.json', 'free_llm/router.py', 'free_llm/check.py', 'free_llm/.refresh']
 
 permissions:
   contents: write
