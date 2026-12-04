@@ -7,6 +7,13 @@ Channel: **Zoom World Travel** (@zoomworldtravel), English. Every video is about
 ## YouTube agent checklist (Hossein: apply in EVERY video)
 docs/youtube-agent.md is Hossein's YouTube agent skill (also installed as the `youtube-agent` skill). Every episode run goes through its steps, on top of all rules below: /yt-viral (pick a proven format) → /yt-script → /yt-hook (write 5 openings, keep the best) → /yt-title (10 titles, pick the best) → /yt-thumbnail (style different from the last 3) → render → /yt-edit (frame review, fix before publishing) → /yt-seo + /yt-package (description, chapters, tags, Short) → publish. In the Persian message, mention the chosen hook and title.
 
+## Free LLM tokens (Hossein, 4 Dec 2026: use them in every video)
+`free_llm/` routes text work over every permanent free LLM tier (Gemini, Groq, Runcrate, NVIDIA, OpenRouter, Cloudflare… plus Kilo, OVHcloud and LLM7, which need no key) with automatic fallback; see `free_llm/README.md`.
+- At the start of every video job, `git pull` and read `free_llm/STATUS.md` to see which providers work today (checked daily). Tell Hossein in the Persian message if a key stopped working or a new provider appeared upstream.
+- Hand the bulk text jobs to the free models: the 10 title options, the 5 hooks, description/tags/chapter drafts, the Short's title and caption, Persian translations, alternative phrasings. This sandbox cannot reach the providers, so push `free_llm/requests/<episode-id>-<step>.json` (one file with several `jobs`), wait about a minute, `git pull`, and read `free_llm/results/<same name>.md`. Inside GitHub Actions or a VPS, call `from free_llm import chat` directly.
+- You stay the editor: pick, fix and fact-check what they return. Facts and numbers still come only from sources you read, and every rule in this file still applies. If no free provider answers, do the work yourself as before.
+- Never send clients' personal data to these models (free tiers may keep prompts).
+
 ## Output: 2 high-quality videos a day (Hossein, 11 Nov 2026)
 Two episode runs a day (09:47 and 16:47 Madrid), each taking the FIRST unchecked line of ideas.md (tutorials included, in queue order). Only topics PROVEN by very high views on other channels: confirm each with one Manifold `youtube_search_videos` before writing. Quality over quantity: YouTube's monetization review rejects channels that look mass-produced, so each video must be accurate, varied and clearly worth watching. Prefer longer formats that build watch time (monetization needs 1,000 subscribers + 4,000 watch hours, 8,000 from 1 Feb 2027): history 10–12 min, explainers/rankings 6–9 min, tutorials 4–6 min.
 

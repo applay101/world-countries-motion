@@ -1,0 +1,61 @@
+name: Free LLM run
+
+# Push free_llm/requests/<name>.json and this answers every job in it with the free LLM router,
+# then commits free_llm/results/<name>.json and .md. Sessions that cannot reach the providers use this.
+# Never renders or publishes anything.
+on:
+  push:
+    branches: [main]
+    paths: ['free_llm/requests/*.json']
+  workflow_dispatch:
+    inputs:
+      request:
+        description: 'Request file name in free_llm/requests (without .json)'
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: free-llm-run-${{ github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Answer requests
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          RUNCRATE_API_KEY: ${{ secrets.RUNCRATE_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+          GONKA_API_KEY: ${{ secrets.GONKA_API_KEY }}
+          KILO_API_KEY: ${{ secrets.KILO_API_KEY }}
+          OVH_API_KEY: ${{ secrets.OVH_API_KEY }}
+          LLM7_API_KEY: ${{ secrets.LLM7_API_KEY }}
+        run: |
+          if [ -n "${{ github.event.inputs.request }}" ]; then
+            files="free_llm/requests/${{ github.event.inputs.request }}.json"
+          else
+            files=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'free_llm/requests/*.json')
+          fi
+          [ -z "$files" ] && { echo "no request files"; exit 0; }
+          python3 free_llm/run.py $files
+      - name: Commit results
+        run: |
+          git config user.name "free-llm-bot"
+          git config user.email "free-llm-bot@users.noreply.github.com"
+          git add free_llm/results
+          git diff --cached --quiet && exit 0
+          git commit -q -m "free-llm: results [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*5)); done

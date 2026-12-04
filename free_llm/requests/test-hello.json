@@ -1,0 +1,8 @@
+{
+  "task": "write",
+  "jobs": [
+    {"id": "en", "prompt": "Write one punchy 15-word YouTube hook about Japan's bullet trains.", "max_tokens": 400},
+    {"id": "fa", "task": "translate", "prompt": "Translate to natural Persian: Forty-two million people flew to Japan last year.", "max_tokens": 400},
+    {"id": "json", "task": "fast", "json": true, "prompt": "Give 3 YouTube title ideas about Spain as a JSON array of strings.", "max_tokens": 600}
+  ]
+}

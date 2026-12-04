@@ -1,0 +1,50 @@
+name: Free LLM status
+
+# Checks every free LLM provider (free_llm/providers.json) and commits free_llm/status.json + STATUS.md.
+# Daily, on demand, and whenever the provider list or the router changes. Never renders or publishes anything.
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['free_llm/providers.json', 'free_llm/router.py', 'free_llm/check.py']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: free-llm-status
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Probe providers
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          RUNCRATE_API_KEY: ${{ secrets.RUNCRATE_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+          GONKA_API_KEY: ${{ secrets.GONKA_API_KEY }}
+          KILO_API_KEY: ${{ secrets.KILO_API_KEY }}
+          OVH_API_KEY: ${{ secrets.OVH_API_KEY }}
+          LLM7_API_KEY: ${{ secrets.LLM7_API_KEY }}
+        run: python3 free_llm/check.py
+      - name: Commit status
+        run: |
+          git config user.name "free-llm-bot"
+          git config user.email "free-llm-bot@users.noreply.github.com"
+          git add free_llm/status.json free_llm/STATUS.md free_llm/catalog.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "free-llm: daily status [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*5)); done
