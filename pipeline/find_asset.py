@@ -24,7 +24,8 @@ def load(show_weak=False):
     out = []  # (id, kind, text, quality)
     cat = json.load(open(L('catalog.json'))) if os.path.exists(L('catalog.json')) else {}
     for iid, x in cat.items():
-        if x.get('kind') == 'sticker' and (show_weak or (x.get('quality') or 3) > 2):
+        weak = (x.get('quality') or 3) <= 1 or bool({'watermark', 'text', 'logo'} & set(x.get('flags') or []))  # small cut-outs: never hidden for "blurry"
+        if x.get('kind') == 'sticker' and (show_weak or not weak):
             out.append((iid, 'sticker', x.get('caption', '') + ' ' + ' '.join(x.get('tags', [])) + ' ' + iid, x.get('quality')))
     stk = json.load(open(L('stickers', 'index.json'))) if os.path.exists(L('stickers', 'index.json')) else {}
     cats = stk.get('categories', {})

@@ -22,6 +22,7 @@ ASK = ("These are numbered images from the media library of a world geography an
        "For EACH image give a precise caption of what it shows (max 12 words: object, colours, era or style, country if obvious) "
        "and 4-8 lowercase search tags (synonyms people would type), and a quality score 1-5 for use in a polished video "
        "(5 = sharp, well composed, beautiful; 3 = usable; 1 = blurry, ugly, watermark, burned-in text or logo, mostly empty) with short flags "
+       "(stickers are small cut-out illustrations shown at 120-260 px: judge their design, not their resolution) "
        "like \"watermark\", \"text\", \"blurry\", \"dark\", \"logo\". Never guess names of real people. Return JSON: "
        '{"items": [{"k": 1, "caption": "...", "tags": ["...", "..."], "quality": 4, "flags": []}]}')
 
