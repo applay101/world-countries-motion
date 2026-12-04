@@ -31,15 +31,21 @@ def fetch(url, referer=None):
 
 
 def zip_link(kit):
-    """kenney.nl hands out a fresh signed link: the page carries data-download-id, /download-link/<id> answers {"url": ...}."""
+    """kenney.nl hands out a fresh signed link: /download-link/<hex of "assets/<kit>"> answers {"url": ...}."""
     page = f'https://kenney.nl/assets/{kit}'
-    html = fetch(page).decode('utf-8', 'replace')
-    m = re.search(r'data-download-id="([^"]+)"', html)
-    if not m:
-        links = re.findall(r'href="([^"]+\.zip)"', html)
-        return links[0] if links else None
-    d = json.loads(fetch(f'https://kenney.nl/download-link/{m.group(1)}', referer=page).decode())
-    return d.get('url')
+    try:
+        fetch(page)  # sets the session cookie the download endpoint expects
+    except Exception as e:
+        print(f'  page {kit}: {e}')
+    did = f'assets/{kit}'.encode().hex()
+    try:
+        raw = fetch(f'https://kenney.nl/download-link/{did}', referer=page)
+    except Exception as e:
+        print(f'  download-link {kit}: {e}'); return None
+    try:
+        return json.loads(raw.decode()).get('url')
+    except ValueError:
+        print(f'  download-link {kit} answered: {raw[:160]!r}'); return None
 
 
 def preview_sheet(kit, z, models):

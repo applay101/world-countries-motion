@@ -41,9 +41,9 @@ def get_json(url):
 
 
 def search(q, category, length, n):
-    params = {'q': q, 'license_type': 'commercial,modification', 'page_size': min(20, max(10, n * 4)), 'mature': 'false'}
-    if category: params['category'] = category
-    if length: params['length'] = length
+    # Openverse's category/length filters return nothing for most Freesound audio, so search plainly and filter by duration here
+    params = {'q': q + (' music' if category == 'music' and 'music' not in q else ''), 'license_type': 'commercial,modification',
+              'page_size': 20, 'mature': 'false'}
     return get_json('https://api.openverse.org/v1/audio/?' + urllib.parse.urlencode(params)).get('results', [])
 
 
@@ -86,6 +86,7 @@ def main(per_run=2):
             continue
         try:
             res = search(q, 'sound_effect' if kind == 'sfx' else 'music', length, target)
+            if not res: print('no results for', q)
         except Exception as e:
             print('search failed', q, e); time.sleep(5); continue
         res.sort(key=lambda r: (r.get('license') not in ('cc0', 'pdm'), -(r.get('duration') or 0) if kind == 'music' else (r.get('duration') or 99999)))
@@ -95,7 +96,7 @@ def main(per_run=2):
             if r['id'] in seen or not r.get('url'): continue
             dur = (r.get('duration') or 0) / 1000
             if kind == 'music' and dur and dur < 60: continue
-            if kind == 'sfx' and dur and dur > 30: continue
+            if kind == 'sfx' and (not dur or dur > (60 if key in ('crowd', 'ocean', 'wind', 'city') else 12)): continue
             iid = f"{kind}-{key}-{len(have) + added + 1:02d}"
             src = os.path.join(WORK, iid + '.src'); dst = os.path.join(WORK, iid + '.mp3')
             try:

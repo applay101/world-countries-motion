@@ -83,4 +83,14 @@ jobs:
           git add library
           git diff --cached --quiet && exit 0
           git commit -q -m "library: nightly growth [skip ci]"
-          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i * 5)); done
+          for i in 1 2 3 4 5; do
+            if ! git pull -q --rebase origin main; then
+              while git status | grep -q "rebase in progress"; do
+                python3 radar/merge_library.py
+                GIT_EDITOR=true git rebase --continue || true
+              done
+            fi
+            git push -q origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          echo "could not push the library"; exit 1
