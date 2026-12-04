@@ -46,8 +46,10 @@ def main():
     tr = J('radar', 'trends.json') or {}
     L += ['', '## 🔥 ترندهای هفته (یوتیوب)', '']
     if tr.get('videos'):
-        L += [f"{k}. [{v['title']}]({v['url']}) — {v['views']:,} بازدید در ۷ روز · کانال {v['subs']:,} مشترک · {v['minutes']} دقیقه"
-              for k, v in enumerate(tr['videos'][:10], 1)]
+        row = lambda k, v: f"{k}. [{v['title']}]({v['url']}) — {v['views']:,} بازدید در ۷ روز · کانال {v['subs']:,} مشترک · {v['minutes']} دقیقه"
+        lv = [v for v in tr['videos'] if v['minutes'] >= 3]; sv = [v for v in tr['videos'] if v['minutes'] < 3]
+        L += ['**ویدیوهای بلند:**', ''] + ([row(k, v) for k, v in enumerate(lv[:10], 1)] or ['- این هفته موردی نبود.'])
+        L += ['', '**شورتس:**', ''] + ([row(k, v) for k, v in enumerate(sv[:6], 1)] or ['- این هفته موردی نبود.'])
         if tr.get('summary_fa'):
             L += ['', '### تحلیل و ایده‌ها', '', tr['summary_fa']]
     else:

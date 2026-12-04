@@ -60,13 +60,17 @@ def main():
         rows.append({'title': sn['title'], 'channel': sn['channelTitle'], 'views': views, 'subs': subs,
                      'ratio': round(views / max(subs, 1000), 2), 'minutes': round(secs(v['contentDetails'].get('duration')) / 60, 1),
                      'published': sn['publishedAt'][:10], 'url': 'https://youtu.be/' + v['id'], 'query': ids[v['id']]})
+    latin = lambda t: sum(c.isascii() for c in t) / max(1, len(t)) > 0.85 and not re.search(r'[ãçéíóúñ]', t.lower())
+    rows = [r for r in rows if latin(r['title'])]  # English-language titles only (the channel is English)
     rows.sort(key=lambda r: (r['ratio'], r['views']), reverse=True)
-    top = rows[:20]
+    long_ = [r for r in rows if r['minutes'] >= 3][:12]
+    shorts = [r for r in rows if r['minutes'] < 3][:8]
+    top = long_ + shorts
     summary = ''
     if top:
-        lst = '\n'.join(f"- {r['title']} | {r['views']:,} views in 7 days | channel {r['subs']:,} subs | {r['minutes']} min" for r in top)
+        lst = '\n'.join(f"- [{'LONG' if r['minutes'] >= 3 else 'SHORT'}] {r['title']} | {r['views']:,} views in 7 days | channel {r['subs']:,} subs | {r['minutes']} min" for r in top)
         prompt = ("These YouTube videos in the world history / geography / travel niche broke out in the last 7 days "
-                  "(views far above their channel size):\n" + lst + "\n\nWrite in Persian (Farsi), short and practical, for the owner of an English "
+                  "(views far above their channel size). LONG = long-form videos (the channel's main product), SHORT = Shorts (its discovery funnel):\n" + lst + "\n\nWrite in Persian (Farsi), short and practical, for the owner of an English "
                   "motion-graphics channel about countries (animated maps, rankings, history in N minutes, tutorials):\n"
                   "1) ۳ تا ۵ الگوی مشترک (فرمت، تیتر، طول، هوک) که پشت این ویدیوهاست\n"
                   "2) ۵ ایده‌ی ویدیوی جدید برای همین کانال، هر کدام با یک تیتر انگلیسی زیر ۶۰ کاراکتر و یک خط توضیح فارسی\n"
