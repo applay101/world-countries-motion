@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-04 17:18 UTC",
+ "checked_at": "2026-12-04 17:25 UTC",
  "working": [
   "kilo",
   "ovh"
@@ -124,7 +124,7 @@
    "available": true,
    "ok": true,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "seconds": 3.2,
+   "seconds": 1.8,
    "errors": []
   },
   {
@@ -140,7 +140,7 @@
    "available": true,
    "ok": true,
    "model": "Qwen3.5-397B-A17B",
-   "seconds": 1.7,
+   "seconds": 2.2,
    "errors": []
   },
   {
@@ -335,5 +335,37 @@
     "limit": "Weekly allowance (shared)"
    }
   ]
- }
+ },
+ "media": [
+  {
+   "kind": "عکس",
+   "name": "Cloudflare FLUX.1 schnell (~150 عکس در روز)",
+   "ready": false,
+   "key": "CF_API_TOKEN + CF_ACCOUNT_ID"
+  },
+  {
+   "kind": "عکس",
+   "name": "Zhipu CogView-3-Flash",
+   "ready": false,
+   "key": "ZAI_API_KEY"
+  },
+  {
+   "kind": "عکس",
+   "name": "Pollinations (بدون کلید: ۷۶۸ پیکسل، لوگوی کوچک)",
+   "ready": true,
+   "key": "POLLINATIONS_API_KEY (اختیاری)"
+  },
+  {
+   "kind": "ویدیو",
+   "name": "Zhipu CogVideoX-Flash",
+   "ready": false,
+   "key": "ZAI_API_KEY"
+  },
+  {
+   "kind": "ویدیو",
+   "name": "Pollinations Seedance (با pollen رایگان)",
+   "ready": false,
+   "key": "POLLINATIONS_API_KEY"
+  }
+ ]
 }

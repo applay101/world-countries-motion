@@ -1,6 +1,6 @@
 # وضعیت توکن‌های رایگان (Free LLM status)
 
-آخرین بررسی: **2026-12-04 17:18 UTC**
+آخرین بررسی: **2026-12-04 17:25 UTC**
 
 سرویس‌های فعال الان: **2** از 11
 
@@ -14,13 +14,23 @@
 | 60 | [Cloudflare Workers AI](https://dash.cloudflare.com/profile/api-tokens) | 🔑 کلید لازم: `CF_API_TOKEN` + `CF_ACCOUNT_ID` | — | No card. 10,000 neurons/day shared by all models. |
 | 70 | [Z AI (Zhipu)](https://open.bigmodel.cn/usercenter/apikeys) | 🔑 کلید لازم: `ZAI_API_KEY` | — | No card. 1 request at a time. |
 | 75 | [Gonka Broker](https://app.gonkabroker.com/signup) | 🔑 کلید لازم: `GONKA_API_KEY` | — | No card, phone check. About 1M tokens/month. |
-| 80 | [Kilo Code (no key)](https://app.kilo.ai/profile) | ✅ فعال (3.2s) | nvidia/nemotron-3-ultra-550b-a55b:free | No signup. 200 requests/hour per IP. |
-| 85 | [OVHcloud AI Endpoints (no key)](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/) | ✅ فعال (1.7s) | Qwen3.5-397B-A17B | No signup. 2 requests/minute per IP per model. |
+| 80 | [Kilo Code (no key)](https://app.kilo.ai/profile) | ✅ فعال (1.8s) | nvidia/nemotron-3-ultra-550b-a55b:free | No signup. 200 requests/hour per IP. |
+| 85 | [OVHcloud AI Endpoints (no key)](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/) | ✅ فعال (2.2s) | Qwen3.5-397B-A17B | No signup. 2 requests/minute per IP per model. |
 | 90 | [LLM7.io (no key)](https://token.llm7.io) | ⚠️ کلید هست ولی جواب نداد | — | No signup. Undocumented, can stop any time. |
 
 ## خطاها
 
 - **LLM7.io (no key)**: gpt-oss:20b: HTTP 429: {"error":{"message":"Your free token allowance has been reached. Please retry in 3600 seconds. To continue with pay-as-you-go, add funds to your accou
+
+## عکس و ویدیو رایگان
+
+| نوع | سرویس | آماده؟ | کلید |
+|---|---|---|---|
+| عکس | Cloudflare FLUX.1 schnell (~150 عکس در روز) | 🔑 | `CF_API_TOKEN + CF_ACCOUNT_ID` |
+| عکس | Zhipu CogView-3-Flash | 🔑 | `ZAI_API_KEY` |
+| عکس | Pollinations (بدون کلید: ۷۶۸ پیکسل، لوگوی کوچک) | ✅ | `POLLINATIONS_API_KEY (اختیاری)` |
+| ویدیو | Zhipu CogVideoX-Flash | 🔑 | `ZAI_API_KEY` |
+| ویدیو | Pollinations Seedance (با pollen رایگان) | 🔑 | `POLLINATIONS_API_KEY` |
 
 کلید جدید: Settings → Secrets and variables → Actions → New repository secret (اسم دقیق ستون بالا).
 بعد Actions → Free LLM status → Run workflow.
