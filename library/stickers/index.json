@@ -1457,7 +1457,10 @@
   "weapons-056": "weapons",
   "weapons-057": "weapons",
   "weapons-058": "weapons",
-  "weapons-059": "weapons"
+  "weapons-059": "weapons",
+  "travel-059": "travel"
  },
- "travel-059": "a vintage brown leather suitcase covered in colourful travel stickers"
+ "descriptions": {
+  "travel-059": "a vintage brown leather suitcase covered in colourful travel stickers"
+ }
 }

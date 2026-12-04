@@ -31,6 +31,10 @@ out = os.path.join(ROOT, 'library', 'stickers', name + '.png')
 canvas.save(out, optimize=True)
 idx_p = os.path.join(ROOT, 'library', 'stickers', 'index.json')
 idx = json.load(open(idx_p)) if os.path.exists(idx_p) else {}
-idx[name] = desc
+if 'icons' in idx:  # library format: icons = name -> category, descriptions = name -> what it shows
+    idx['icons'][name] = name.rsplit('-', 1)[0]
+    idx.setdefault('descriptions', {})[name] = desc
+else:
+    idx[name] = desc
 json.dump(idx, open(idx_p, 'w'), ensure_ascii=False, indent=1)
 print('saved', out, 'as', 'lib:' + name)
