@@ -1,0 +1,1 @@
+{"only": ["groq"], "jobs": [{"id": "fa", "task": "translate", "prompt": "Translate to natural Persian, reply with the translation only: Groq is connected and very fast."}]}
