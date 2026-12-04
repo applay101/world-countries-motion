@@ -1,5 +1,5 @@
 # test-gemini
 
-## fa  ❌
+## fa  (gemini / gemini-3.6-flash)
 
-No free provider answered. Tried: [{"provider": "gemini", "model": "gemini-3.8-flash", "error": "HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at "}, {"provider": "gemini", "model": "gemini-3.6-flash", "error": "HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at "}, {"provider": "gemini", "model": "gemini-3.5-flash-lite", "error": "HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at "}, {"provider": "gemini", "model": "gemini-2.5-flash", "error": "HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at "}]
+کلید رایگان Gemini شما کار می‌کند. گام بعدی: چهار ابزار رایگان دیگر.

@@ -1,12 +1,27 @@
 {
  "request": "test-gemini",
- "started": "2026-12-04 17:44 UTC",
+ "started": "2026-12-04 17:49 UTC",
  "results": [
   {
    "id": "fa",
-   "ok": false,
-   "error": "No free provider answered. Tried: [{\"provider\": \"gemini\", \"model\": \"gemini-3.8-flash\", \"error\": \"HTTP 402: [{\\n  \\\"error\\\": {\\n    \\\"code\\\": 402,\\n    \\\"message\\\": \\\"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at \"}, {\"provider\": \"gemini\", \"model\": \"gemini-3.6-flash\", \"error\": \"HTTP 402: [{\\n  \\\"error\\\": {\\n    \\\"code\\\": 402,\\n    \\\"message\\\": \\\"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at \"}, {\"provider\": \"gemini\", \"model\": \"gemini-3.5-flash-lite\", \"error\": \"HTTP 402: [{\\n  \\\"error\\\": {\\n    \\\"code\\\": 402,\\n    \\\"message\\\": \\\"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at \"}, {\"provider\": \"gemini\", \"model\": \"gemini-2.5-flash\", \"error\": \"HTTP 402: [{\\n  \\\"error\\\": {\\n    \\\"code\\\": 402,\\n    \\\"message\\\": \\\"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at \"}]"
+   "ok": true,
+   "text": "کلید رایگان Gemini شما کار می‌کند. گام بعدی: چهار ابزار رایگان دیگر.",
+   "provider": "gemini",
+   "model": "gemini-3.6-flash",
+   "seconds": 32.2,
+   "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 26,
+    "total_tokens": 592
+   },
+   "tried": [
+    {
+     "provider": "gemini",
+     "model": "gemini-3.8-flash",
+     "error": "HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABL"
+    }
+   ]
   }
  ],
- "finished": "2026-12-04 17:44 UTC"
+ "finished": "2026-12-04 17:49 UTC"
 }
