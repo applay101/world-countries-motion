@@ -1,0 +1,25 @@
+{
+ "request": "test-cloudflare",
+ "started": "2026-12-04 17:57 UTC",
+ "results": [
+  {
+   "id": "en",
+   "ok": true,
+   "text": "Sunset cliffs, whitewashed wonder—Santorini steals hearts, sparks wanderlust forever! in every photo.",
+   "provider": "cloudflare",
+   "model": "@cf/openai/gpt-oss-120b",
+   "seconds": 4.4,
+   "usage": {
+    "prompt_tokens": 81,
+    "completion_tokens": 202,
+    "total_tokens": 283,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "neurons": 16.3499813079834
+   },
+   "tried": []
+  }
+ ],
+ "finished": "2026-12-04 17:57 UTC"
+}
