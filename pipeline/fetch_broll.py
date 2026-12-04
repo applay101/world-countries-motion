@@ -1,4 +1,4 @@
-"""Fetch real b-roll footage (cities, landscapes, landmarks) from the free Pexels and Pixabay APIs
+"""Fetch real b-roll footage (cities, landscapes, landmarks) from the free Pexels, Pixabay and NASA APIs
 into the digital library: library/broll/index.json (metadata + credits) and library/broll/previews/ (contact sheets).
 
 The clips themselves are trimmed to <= 12 s, cut to 1920x1080 (no audio) and stored as assets of the GitHub
@@ -85,6 +85,32 @@ def pixabay(query, n):
     return out
 
 
+SPACE_WORDS = ('earth', 'space', 'planet', 'orbit', 'satellite', 'rocket', 'moon', 'mars', 'aurora', 'hurricane', 'globe',
+               'astronaut', 'galaxy', 'stars', 'sun ', 'solar', 'eclipse', 'nasa', 'iss', 'from above', 'cyclone', 'comet')
+
+
+def nasa(query, n):
+    """NASA Image and Video Library (no key; NASA media is generally not copyrighted, no endorsement implied).
+    Only for space / Earth-from-orbit queries, where it beats any stock site."""
+    ql = ' ' + query.lower() + ' '
+    if not any(w in ql for w in SPACE_WORDS): return []
+    d = get_json('https://images-api.nasa.gov/search?' + urllib.parse.urlencode({'q': query[:100], 'media_type': 'video', 'page_size': max(5, n * 3)}))
+    out = []
+    for it in (d.get('collection') or {}).get('items', [])[:n * 3]:
+        meta = (it.get('data') or [{}])[0]
+        nid = meta.get('nasa_id')
+        if not nid or not it.get('href'): continue
+        try: assets = get_json(it['href'])
+        except Exception: continue
+        mp4 = next((a for k in ('~large.mp4', '~medium.mp4') for a in assets if isinstance(a, str) and a.endswith(k)), None)
+        if not mp4: continue
+        out.append({'source': 'nasa', 'source_id': re.sub(r'[^A-Za-z0-9_-]+', '_', nid)[:60], 'duration': 0, 'width': 1920, 'height': 1080,
+                    'download': mp4.replace('http://', 'https://'), 'page_url': 'https://images.nasa.gov/details/' + urllib.parse.quote(nid),
+                    'author': meta.get('center') or 'NASA', 'author_url': 'https://www.nasa.gov/', 'tags': (meta.get('keywords') or [])[:12],
+                    'license': 'NASA media (generally not copyrighted; no NASA endorsement implied, https://www.nasa.gov/nasa-brand-center/images-and-media/)'})
+    return out
+
+
 # ---------- download + normalise one clip ----------
 def process(c, work):
     cid = '%s-%s' % (c['source'], c['source_id'])
@@ -137,7 +163,7 @@ def upload(paths):
     if not paths: return
     if subprocess.run(['gh', 'release', 'view', TAG, '-R', REPO], capture_output=True).returncode != 0:
         subprocess.run(['gh', 'release', 'create', TAG, '-R', REPO, '--title', 'Library: b-roll footage',
-                        '--notes', 'Real footage from Pexels and Pixabay (free licences). Credits in library/broll/index.json.'], check=True)
+                        '--notes', 'Real footage from Pexels, Pixabay and NASA (free licences / public domain). Credits in library/broll/index.json.'], check=True)
     for k in range(0, len(paths), 10):
         subprocess.run(['gh', 'release', 'upload', TAG, '-R', REPO, '--clobber', *paths[k:k + 10]], check=True)
 
@@ -156,7 +182,7 @@ def main():
             jobs.append((q.strip(), int(n) if n.strip().isdigit() else a.count))
     if not jobs: sys.exit('no queries')
     if not (os.environ.get('PEXELS_API_KEY') or os.environ.get('PIXABAY_API_KEY')):
-        sys.exit('ERROR: set PEXELS_API_KEY and/or PIXABAY_API_KEY (repo secrets) first')
+        print('WARNING: no PEXELS_API_KEY / PIXABAY_API_KEY: only NASA footage (space and Earth queries) can be fetched')
     os.makedirs(WORK, exist_ok=True); os.makedirs(LIB, exist_ok=True)
     index = json.load(open(INDEX)) if os.path.exists(INDEX) else []
     have = {e['id'] for e in index}
@@ -168,13 +194,13 @@ def main():
         if query in done_q and have_for_q >= n:
             print('skip (already in library):', query); continue
         cands = []
-        for fn in (pexels, pixabay):
+        for fn in (pexels, pixabay, nasa):
             try: cands += fn(query, n)
             except Exception as e: print('WARNING', fn.__name__, query, e)
         # alternate sources so one query gets variety, prefer clips long enough to cover a segment
         cands = [c for c in cands if '%s-%s' % (c['source'], c['source_id']) not in have and (not c['duration'] or c['duration'] >= MIN_LEN)]
-        px = [c for c in cands if c['source'] == 'pexels']; pb = [c for c in cands if c['source'] == 'pixabay']
-        mixed = [c for pair in zip(px, pb) for c in pair] + px[len(pb):] + pb[len(px):]
+        groups = [[c for c in cands if c['source'] == s] for s in ('nasa', 'pexels', 'pixabay')]  # NASA first: it only answers space queries
+        mixed = [c for k in range(max(map(len, groups))) for g in groups if k < len(g) for c in [g[k]]]
         added = []
         for c in mixed[:max(0, n - have_for_q)]:
             try:

@@ -14,6 +14,13 @@ docs/youtube-agent.md is Hossein's YouTube agent skill (also installed as the `y
 - You stay the editor: pick, fix and fact-check what they return. Facts and numbers still come only from sources you read, and every rule in this file still applies. If no free provider answers, do the work yourself as before.
 - Never send clients' personal data to these models (free tiers may keep prompts).
 
+## Self-growing library + radar (Hossein, 4 Dec 2026)
+- **Find any asset in words:** `python3 pipeline/find_asset.py "red passport"` (or `--kind sticker|broll|3d|anim|flat`) searches stickers, b-roll, 3D, animated and flat emoji, using captions a free vision model wrote (`library/catalog.json`). Use it before opening contact sheets.
+- **Animated emoji:** `anim:<name>` (Google Noto animated emoji, Lottie, CC BY 4.0; names in `library/animated-emoji/index.json`, e.g. `anim:fire`, `anim:party-popper`) works wherever an icon works (pops, cards, era icons, markers). Use 1–3 per episode on the biggest beats; if one cannot be fetched at render time, its static twin is drawn. When an episode uses them, add "Animated emoji: Google Noto Emoji (CC BY 4.0)" to the description's credits.
+- **Footage is pre-fetched:** every night `library-grow.yml` reads the next ideas in `ideas.md`, asks a free LLM for footage searches and adds clips (Pixabay, Pexels, NASA for space/Earth shots) to the library, so `footage` scenes usually already have clips. NASA clips need no key; credit "NASA" in the sources.
+- **New stickers are free:** a line in `library/ai-images/requests.txt` is drawn by Cloudflare FLUX (free) when no OPENAI_API_KEY is set.
+- **Weekly radar:** `RADAR.md` (Persian, every Monday): library growth, free-token health, new tool releases and the week's breakout videos in the niche with 5 ideas. Read it when choosing topics; Dependabot opens PRs for engine updates (review and merge Remotion updates only after a test render).
+
 ## Output: 2 high-quality videos a day (Hossein, 11 Nov 2026)
 Two episode runs a day (09:47 and 16:47 Madrid), each taking the FIRST unchecked line of ideas.md (tutorials included, in queue order). Only topics PROVEN by very high views on other channels: confirm each with one Manifold `youtube_search_videos` before writing. Quality over quantity: YouTube's monetization review rejects channels that look mass-produced, so each video must be accurate, varied and clearly worth watching. Prefer longer formats that build watch time (monetization needs 1,000 subscribers + 4,000 watch hours, 8,000 from 1 Feb 2027): history 10–12 min, explainers/rankings 6–9 min, tutorials 4–6 min.
 

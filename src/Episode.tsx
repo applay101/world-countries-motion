@@ -35,7 +35,7 @@ const EmojiPops: React.FC<{ t: number }> = ({ t }) => {
     if (age < 0 || age > 2.3) return null;
     const pin = eBack(cl(age / 0.35)), out = cl((age - 1.95) / 0.35);
     const [left, top] = leftOnly ? SLOTS[1 + 2 * (k % 2)] : SLOTS[(k + i) % 4];
-    const big = name.startsWith('fluent-3d:') || name.startsWith('lib:') ? 230 : 190;
+    const big = name.startsWith('fluent-3d:') || name.startsWith('lib:') || name.startsWith('anim:') ? 230 : 190;
     return (<div key={k} style={{ position: 'absolute', left: left - (big - 190) / 2, top: top - (big - 190) / 2, width: big, height: big, transform: `translateY(${-age * 22}px) scale(${pin * (1 - out * 0.6)}) rotate(${(k % 2 ? -1 : 1) * (14 - pin * 10 + Math.sin(age * 6) * 4)}deg)`, opacity: 1 - out }}>
       <div style={{ position: 'absolute', inset: -40, borderRadius: '50%', background: `radial-gradient(circle, ${GOLD}55 0%, ${GOLD}00 65%)`, opacity: cl(1 - age / 0.9) }} />
       <div style={{ position: 'absolute', inset: -30, borderRadius: '50%', border: `6px solid ${GOLD}`, opacity: cl(1 - age / 0.6), transform: `scale(${0.6 + age * 1.4})` }} />

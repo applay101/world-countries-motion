@@ -2,7 +2,7 @@ name: Make AI stickers
 
 # Generates new library stickers with the OpenAI image API from library/ai-images/requests.txt
 # ("category | what to draw | count"). Saves lib:<category>-<number> PNGs in library/stickers/ with the white
-# die-cut border, refreshes the preview sheet, and commits. Needs the repo secret OPENAI_API_KEY (paid per image).
+# die-cut border, refreshes the preview sheet, and commits. Uses OPENAI_API_KEY (paid) if set, otherwise free Cloudflare FLUX.
 # Optional repo variables: OPENAI_IMAGE_MODEL (default: newest gpt-image model), OPENAI_IMAGE_QUALITY (low|medium|high).
 on:
   push:
@@ -34,6 +34,8 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_IMAGE_MODEL: ${{ vars.OPENAI_IMAGE_MODEL }}
           OPENAI_IMAGE_QUALITY: ${{ vars.OPENAI_IMAGE_QUALITY }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
         run: python pipeline/make_images.py
       - name: Commit stickers
         run: |

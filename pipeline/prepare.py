@@ -161,12 +161,29 @@ json.dump(data, open(os.path.join(ROOT, 'src', 'data', 'episode.json'), 'w'), en
 
 # icons used by the script ("fluent-emoji-flat:fire", "lucide:plane", "circle-flags:jp") -> src/data/icons.json
 import re
-SETS = {'fluent-emoji-flat', 'circle-flags', 'lucide', 'fluent-3d', 'lib'}
+SETS = {'fluent-emoji-flat', 'circle-flags', 'lucide', 'fluent-3d', 'lib', 'anim'}
 PNG_SETS = {'fluent-3d': 'library/fluent-3d', 'lib': 'library/stickers'}  # PNG icons: Microsoft Fluent 3D emoji (MIT) and Hossein's own stickers
 refs = set(re.findall(r'"((?:%s):[a-z0-9-]+)"' % '|'.join(SETS), json.dumps([ep, data])))
 refs.add('circle-flags:' + iso)
 refs.update('circle-flags:' + k for k in json.load(open(os.path.join(ROOT, 'node_modules', '@iconify-json', 'circle-flags', 'icons.json')))['icons'])
 refs.update(['fluent-emoji-flat:crossed-swords', 'fluent-emoji-flat:crown', 'fluent-emoji-flat:sailboat', 'fluent-emoji-flat:horse', 'fluent-emoji-flat:classical-building', 'fluent-emoji-flat:scroll'])
+# animated emoji (Google Noto, Lottie, CC BY 4.0): "anim:<name>" from library/animated-emoji/index.json, fetched at render
+# time; each also gets a static twin (fluent 3D / flat emoji of the same name) in icons.json as a fallback
+anims, _static_of, _ai = {}, {}, os.path.join(ROOT, 'library', 'animated-emoji', 'index.json')
+_aidx = json.load(open(_ai)) if os.path.exists(_ai) else {}
+for ref in sorted(r for r in refs if r.startswith('anim:')):
+    refs.discard(ref); nm = ref.split(':', 1)[1]; meta = _aidx.get(nm)
+    if not meta: print('WARNING: animated emoji not in library/animated-emoji/index.json:', ref); continue
+    try:
+        import urllib.request
+        with urllib.request.urlopen('https://fonts.gstatic.com/s/e/notoemoji/latest/%s/lottie.json' % meta['cp'], timeout=30) as r:
+            anims[ref] = json.load(r)
+    except Exception as e:
+        print('WARNING: could not fetch', ref, e)
+    twin = meta.get('static') or nm
+    refs.add(('fluent-3d:' + twin) if twin in _3D else ('fluent-emoji-flat:' + twin))
+    _static_of[ref] = ('fluent-3d:' + twin) if twin in _3D else ('fluent-emoji-flat:' + twin)
+json.dump(anims, open(os.path.join(ROOT, 'src', 'data', 'anims.json'), 'w'))
 packs, icons = {}, {}
 for ref in sorted(refs):
     pre, name = ref.split(':')
@@ -191,5 +208,7 @@ for ref in sorted(refs):
     body = re.sub(r'url\(#([^)]+)\)', lambda m: 'url(#%s-%s)' % (uid, m.group(1)), body)
     body = re.sub(r'href="#([^"]+)"', lambda m: 'href="#%s-%s"' % (uid, m.group(1)), body)
     icons[ref] = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %s %s" width="100%%" height="100%%">%s</svg>' % (w, h, body)
+for ref, st in _static_of.items():  # anim: icon without its animation -> draw the static twin
+    if ref not in anims and st in icons: icons[ref] = icons[st]
 json.dump(icons, open(os.path.join(ROOT, 'src', 'data', 'icons.json'), 'w'))
 print('prepared', ep['id'], 'duration', data['duration'], 'icons', len(icons))

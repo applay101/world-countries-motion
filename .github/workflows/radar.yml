@@ -1,0 +1,51 @@
+name: Weekly radar
+
+# Every Monday: new versions of the tools we use, the week's breakout videos in our niche (YOUTUBE_API_KEY), and the
+# Persian report RADAR.md (library growth, free tokens, tools, trends with 5 new ideas). Never renders or publishes anything.
+on:
+  schedule:
+    - cron: '41 5 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['radar/.refresh']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: true
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Radar
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          RUNCRATE_API_KEY: ${{ secrets.RUNCRATE_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+          GONKA_API_KEY: ${{ secrets.GONKA_API_KEY }}
+        run: |
+          python3 radar/tools.py || echo "tools radar failed"
+          python3 radar/trends.py || echo "trends radar failed"
+          python3 radar/report.py
+      - name: Commit report
+        run: |
+          git config user.name "radar-bot"; git config user.email "radar-bot@users.noreply.github.com"
+          git add RADAR.md radar/state.json radar/tools.json radar/trends.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "radar: weekly report [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i * 5)); done

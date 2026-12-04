@@ -1,0 +1,18 @@
+# Keeps the engine's tools current: Dependabot opens a pull request when a new version comes out.
+# Remotion packages must always share one version, so they are grouped into a single PR.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: weekly, day: monday, time: "06:13" }
+    open-pull-requests-limit: 5
+    groups:
+      remotion:
+        patterns: ["remotion", "@remotion/*"]
+      other-minor-and-patch:
+        patterns: ["*"]
+        exclude-patterns: ["remotion", "@remotion/*"]
+        update-types: ["minor", "patch"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }

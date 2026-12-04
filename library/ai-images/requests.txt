@@ -3,3 +3,4 @@
 # Each line is made once (remembered in log.json). Max 20 images per run.
 # Example:
 # transport | a red double-decker London bus | 2
+travel | a vintage brown leather suitcase covered in travel stickers | 1

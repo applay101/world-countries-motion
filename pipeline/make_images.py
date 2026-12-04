@@ -1,4 +1,6 @@
-"""Make new stickers for the digital library with the OpenAI image API (GPT Image).
+"""Make new stickers for the digital library with an AI image model: OpenAI GPT Image when OPENAI_API_KEY is set,
+otherwise FREE with Cloudflare Workers AI FLUX (CF_API_TOKEN + CF_ACCOUNT_ID; the subject is drawn on plain white and
+make_sticker.py cuts it out).
 
 Each request becomes `lib:<category>-<number>` stickers (library/stickers/, same as Hossein's own stickers),
 with a white die-cut border (pipeline/make_sticker.py) and a refreshed numbered preview sheet
@@ -8,7 +10,7 @@ Requests: library/ai-images/requests.txt, one per line:  category | what to draw
   e.g.  transport | a red double-decker London bus | 2
 Done lines are remembered in library/ai-images/log.json and never generated twice.
 
-Env: OPENAI_API_KEY (required), OPENAI_IMAGE_MODEL (optional; default = newest gpt-image model the key can use),
+Env: OPENAI_API_KEY (paid) or CF_API_TOKEN + CF_ACCOUNT_ID (free), OPENAI_IMAGE_MODEL (optional; default = newest gpt-image model the key can use),
      OPENAI_IMAGE_QUALITY (low | medium | high, default medium). At most MAX_PER_RUN images per run (cost guard).
 """
 import base64, hashlib, json, os, re, subprocess, sys, urllib.request, urllib.error
@@ -21,6 +23,26 @@ MAX_PER_RUN = 20
 STYLE = ('A single die-cut sticker illustration of {what}. Bold, clean cartoon style with soft shading, vibrant saturated colours, '
          'the whole subject centred and fully visible, transparent background, no text, no letters, no logos, no watermark, no real people.')
 API = 'https://api.openai.com/v1'
+FREE_STYLE = ('A single sticker illustration of {what}, isolated on a plain pure white background. Bold, clean cartoon style '
+              'with soft shading, vibrant saturated colours, thick clean outlines, the whole subject centred and fully visible, '
+              'no text, no letters, no logos, no watermark, no real people.')
+
+
+def generate_free(what, n):
+    """Cloudflare Workers AI FLUX.1 schnell: free daily allowance. Returns opaque JPEG bytes (white background)."""
+    url = ('https://api.cloudflare.com/client/v4/accounts/%s/ai/run/@cf/black-forest-labs/flux-1-schnell'
+           % os.environ['CF_ACCOUNT_ID'].strip())
+    out = []
+    for k in range(n):
+        body = json.dumps({'prompt': FREE_STYLE.format(what=what), 'steps': 8, 'seed': int(hashlib.sha1((what + str(k)).encode()).hexdigest()[:6], 16)}).encode()
+        req = urllib.request.Request(url, data=body, headers={'Authorization': 'Bearer ' + os.environ['CF_API_TOKEN'].strip(),
+                                                              'Content-Type': 'application/json'})
+        with urllib.request.urlopen(req, timeout=180) as r:
+            d = json.load(r)
+        b64 = (d.get('result') or {}).get('image')
+        if b64: out.append(base64.b64decode(b64))
+        else: print('WARNING: no image from FLUX for', what, str(d)[:200])
+    return out
 
 
 def call(path, body=None):
@@ -86,7 +108,9 @@ def preview(cat):
 
 
 def main():
-    if not os.environ.get('OPENAI_API_KEY'): sys.exit('ERROR: add the repo secret OPENAI_API_KEY first')
+    free = not os.environ.get('OPENAI_API_KEY')
+    if free and not (os.environ.get('CF_API_TOKEN') and os.environ.get('CF_ACCOUNT_ID')):
+        sys.exit('ERROR: add OPENAI_API_KEY (paid) or CF_API_TOKEN + CF_ACCOUNT_ID (free) as repo secrets first')
     lines = []
     for line in open(REQ, encoding='utf-8') if os.path.exists(REQ) else []:
         line = line.split('#', 1)[0].strip()
@@ -99,15 +123,15 @@ def main():
     log = json.load(open(LOG)) if os.path.exists(LOG) else {}
     todo = [l for l in lines if l[0] not in log]
     if not todo: print('nothing new in requests.txt'); return
-    model = pick_model(); print('model:', model)
+    model = 'cloudflare/flux-1-schnell (free)' if free else pick_model(); print('model:', model)
     made, cats = 0, set()
     for h, cat, what, n in todo:
         n = min(n, MAX_PER_RUN - made)
         if n <= 0: print('cost guard: stopping at', MAX_PER_RUN, 'images this run'); break
-        imgs = generate(model, what, n); names = []
+        imgs = generate_free(what, n) if free else generate(model, what, n); names = []
         for b in imgs:
             name = '%s-%03d' % (cat, next_num(cat))
-            tmp = os.path.join('/tmp', name + '.png'); open(tmp, 'wb').write(b)
+            tmp = os.path.join('/tmp', name + ('.jpg' if free else '.png')); open(tmp, 'wb').write(b)
             subprocess.run([sys.executable, os.path.join(ROOT, 'pipeline', 'make_sticker.py'), tmp, name, what], check=True)
             names.append(name); print('made lib:%s  <- %s' % (name, what))
         made += len(imgs); cats.add(cat)
