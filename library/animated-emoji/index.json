@@ -1,0 +1,4398 @@
+{
+"100": {
+"cp": "1f4af",
+"tags": [
+"one-hundred",
+"hundred",
+"points"
+],
+"cat": "Smileys and emotions",
+"pop": 737,
+"static": "100"
+},
+"8-ball": {
+"cp": "1f3b1",
+"tags": [],
+"cat": "Activities and events",
+"pop": 121,
+"static": "8-ball"
+},
+"admission-tickets": {
+"cp": "1f39f_fe0f",
+"tags": [],
+"cat": "Activities and events",
+"pop": 98,
+"static": "admission-tickets"
+},
+"airplane": {
+"cp": "2708_fe0f",
+"tags": [],
+"cat": "Travel and places",
+"pop": 166,
+"static": "airplane"
+},
+"airplane-arrival": {
+"cp": "1f6ec",
+"tags": [],
+"cat": "Travel and places",
+"pop": 164,
+"static": "airplane-arrival"
+},
+"airplane-departure": {
+"cp": "1f6eb",
+"tags": [],
+"cat": "Travel and places",
+"pop": 165,
+"static": "airplane-departure"
+},
+"alarm-clock": {
+"cp": "23f0",
+"tags": [],
+"cat": "Objects",
+"pop": 57,
+"static": "alarm-clock"
+},
+"alien": {
+"cp": "1f47d",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 764,
+"static": "alien"
+},
+"alien-monster": {
+"cp": "1f47e",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 763,
+"static": "alien-monster"
+},
+"anatomical-heart": {
+"cp": "1fac0",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 702,
+"static": "anatomical-heart"
+},
+"anchor": {
+"cp": "2693",
+"tags": [],
+"cat": "Travel and places",
+"pop": 181,
+"static": "anchor"
+},
+"anger-bubble": {
+"cp": "1f5ef_fe0f",
+"tags": [],
+"cat": "Symbols",
+"pop": 32,
+"static": "anger-bubble"
+},
+"angry": {
+"cp": "1f620",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 821,
+"static": "angry"
+},
+"anguished": {
+"cp": "1f627",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 807,
+"static": "anguished"
+},
+"ant": {
+"cp": "1f41c",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 264,
+"static": "ant"
+},
+"anxious-with-sweat": {
+"cp": "1f630",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 809,
+"static": "anxious-with-sweat"
+},
+"aquarius": {
+"cp": "2652",
+"tags": [],
+"cat": "Symbols",
+"pop": 35,
+"static": "aquarius"
+},
+"aries": {
+"cp": "2648",
+"tags": [],
+"cat": "Symbols",
+"pop": 45,
+"static": "aries"
+},
+"arm-mechanical": {
+"cp": "1f9be",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 664,
+"static": "arm-mechanical"
+},
+"astonished": {
+"cp": "1f632",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 803,
+"static": "astonished"
+},
+"automobile": {
+"cp": "1f697",
+"tags": [],
+"cat": "Travel and places",
+"pop": 177,
+"static": "automobile"
+},
+"avocado": {
+"cp": "1f951",
+"tags": [],
+"cat": "Food and drink",
+"pop": 236,
+"static": "avocado"
+},
+"baby-bottle": {
+"cp": "1f37c",
+"tags": [],
+"cat": "Food and drink",
+"pop": 199,
+"static": "baby-bottle"
+},
+"baby-chick": {
+"cp": "1f424",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 289,
+"static": "baby-chick"
+},
+"back-hand": {
+"cp": "1f91a",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 549,
+"static": "back-hand"
+},
+"bacon": {
+"cp": "1f953",
+"tags": [],
+"cat": "Food and drink",
+"pop": 221,
+"static": "bacon"
+},
+"badminton": {
+"cp": "1f3f8",
+"tags": [],
+"cat": "Activities and events",
+"pop": 138,
+"static": "badminton"
+},
+"balance-scale": {
+"cp": "2696_fe0f",
+"tags": [],
+"cat": "Objects",
+"pop": 86,
+"static": "balance-scale"
+},
+"ballet-shoes": {
+"cp": "1fa70",
+"tags": [],
+"cat": "Activities and events",
+"pop": 130,
+"static": "ballet-shoes"
+},
+"balloon": {
+"cp": "1f388",
+"tags": [],
+"cat": "Activities and events",
+"pop": 155,
+"static": "balloon"
+},
+"ballot-box": {
+"cp": "1f5f3_fe0f",
+"tags": [],
+"cat": "Objects",
+"pop": 58,
+"static": "ballot-box"
+},
+"bandage-face": {
+"cp": "1f915",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 783,
+"static": "bandage-face"
+},
+"bandaged-heart": {
+"cp": "2764_fe0f_200d_1fa79",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 711,
+"static": "bandaged-heart"
+},
+"banjo": {
+"cp": "1fa95",
+"tags": [],
+"cat": "Activities and events",
+"pop": 107,
+"static": "banjo"
+},
+"bar-chart": {
+"cp": "1f4ca",
+"tags": [],
+"cat": "Objects",
+"pop": 63,
+"static": "bar-chart"
+},
+"baseball": {
+"cp": "26be",
+"tags": [],
+"cat": "Activities and events",
+"pop": 143,
+"static": "baseball"
+},
+"basketball": {
+"cp": "1f3c0",
+"tags": [],
+"cat": "Activities and events",
+"pop": 141,
+"static": "basketball"
+},
+"bat": {
+"cp": "1f987",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 294,
+"static": "bat"
+},
+"battery-full": {
+"cp": "1f50b",
+"tags": [],
+"cat": "Objects",
+"pop": 95,
+"static": "battery-full"
+},
+"battery-low": {
+"cp": "1faab",
+"tags": [],
+"cat": "Objects",
+"pop": 94,
+"static": "battery-low"
+},
+"beans": {
+"cp": "1fad8",
+"tags": [],
+"cat": "Food and drink",
+"pop": 226,
+"static": "beans"
+},
+"bear-face": {
+"cp": "1f43b",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 328,
+"static": "bear-face"
+},
+"beating-heart": {
+"cp": "1f493",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 718,
+"static": "beating-heart"
+},
+"bee": {
+"cp": "1f41d",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 259,
+"static": "bee"
+},
+"bell": {
+"cp": "1f514",
+"tags": [],
+"cat": "Objects",
+"pop": 53,
+"static": "bell"
+},
+"bell-pepper": {
+"cp": "1fad1",
+"tags": [],
+"cat": "Food and drink",
+"pop": 238,
+"static": "bell-pepper"
+},
+"bellhop-bell": {
+"cp": "1f6ce_fe0f",
+"tags": [],
+"cat": "Objects",
+"pop": 54,
+"static": "bellhop-bell"
+},
+"beverage-box": {
+"cp": "1f9c3",
+"tags": [],
+"cat": "Food and drink",
+"pop": 200,
+"static": "beverage-box"
+},
+"bicycle": {
+"cp": "1f6b2",
+"tags": [],
+"cat": "Travel and places",
+"pop": 179,
+"static": "bicycle"
+},
+"big-frown": {
+"cp": "2639_fe0f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 813,
+"static": "big-frown"
+},
+"biohazard": {
+"cp": "2623_fe0f",
+"tags": [],
+"cat": "Symbols",
+"pop": 21,
+"static": "biohazard"
+},
+"bird": {
+"cp": "1f426",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 293,
+"static": "bird"
+},
+"birthday-cake": {
+"cp": "1f382",
+"tags": [],
+"cat": "Activities and events",
+"pop": 154,
+"static": "birthday-cake"
+},
+"biting-lip": {
+"cp": "1fae6",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 696,
+"static": "biting-lip"
+},
+"black-bird": {
+"cp": "1f426_200d_2b1b",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 292,
+"static": "black-bird"
+},
+"black-flag": {
+"cp": "1f3f4",
+"tags": [],
+"cat": "Flags",
+"pop": 2,
+"static": "black-flag"
+},
+"black-heart": {
+"cp": "1f5a4",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 726,
+"static": "black-heart"
+},
+"blood": {
+"cp": "1fa78",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 701,
+"static": "blood"
+},
+"blossom": {
+"cp": "1f33c",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 364,
+"static": "blossom"
+},
+"blowfish": {
+"cp": "1f421",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 273,
+"static": "blowfish"
+},
+"blue-heart": {
+"cp": "1f499",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 729,
+"static": "blue-heart"
+},
+"blueberries": {
+"cp": "1fad0",
+"tags": [],
+"cat": "Food and drink",
+"pop": 233,
+"static": "blueberries"
+},
+"blush": {
+"cp": "1f60a",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 858,
+"static": "blush"
+},
+"bomb": {
+"cp": "1f4a3",
+"tags": [],
+"cat": "Objects",
+"pop": 49,
+"static": "bomb"
+},
+"bone": {
+"cp": "1f9b4",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 699,
+"static": "bone"
+},
+"books": {
+"cp": "1f4da",
+"tags": [],
+"cat": "Objects",
+"pop": 64,
+"static": "books"
+},
+"boomerang": {
+"cp": "1fa83",
+"tags": [],
+"cat": "Activities and events",
+"pop": 125,
+"static": "boomerang"
+},
+"bottle-with-popping-cork": {
+"cp": "1f37e",
+"tags": [],
+"cat": "Food and drink",
+"pop": 192,
+"static": "bottle-with-popping-cork"
+},
+"bouquet": {
+"cp": "1f490",
+"tags": [
+"flowers"
+],
+"cat": "Animals and nature",
+"pop": 371,
+"static": "bouquet"
+},
+"bowling": {
+"cp": "1f3b3",
+"tags": [],
+"cat": "Activities and events",
+"pop": 119,
+"static": "bowling"
+},
+"brain": {
+"cp": "1f9e0",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 703,
+"static": "brain"
+},
+"bread": {
+"cp": "1f35e",
+"tags": [],
+"cat": "Food and drink",
+"pop": 225,
+"static": "bread"
+},
+"broccoli": {
+"cp": "1f966",
+"tags": [],
+"cat": "Food and drink",
+"pop": 235,
+"static": "broccoli"
+},
+"broken-chain": {
+"cp": "26d3_fe0f_200d_1f4a5",
+"tags": [],
+"cat": "Objects",
+"pop": 69,
+"static": "broken-chain"
+},
+"broken-heart": {
+"cp": "1f494",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 710,
+"static": "broken-heart"
+},
+"bronze-medal": {
+"cp": "1f949",
+"tags": [
+"3rd-place-medal"
+],
+"cat": "Activities and events",
+"pop": 146,
+"static": "bronze-medal"
+},
+"broom": {
+"cp": "1f9f9",
+"tags": [],
+"cat": "Objects",
+"pop": 83,
+"static": "broom"
+},
+"brown-heart": {
+"cp": "1f90e",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 727,
+"static": "brown-heart"
+},
+"bubble-tea": {
+"cp": "1f9cb",
+"tags": [
+"milk-tea"
+],
+"cat": "Food and drink",
+"pop": 201,
+"static": "bubble-tea"
+},
+"bubbles": {
+"cp": "1fae7",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 268,
+"static": "bubbles"
+},
+"bug": {
+"cp": "1f41b",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 256,
+"static": "bug"
+},
+"burrito": {
+"cp": "1f32f",
+"tags": [],
+"cat": "Food and drink",
+"pop": 214,
+"static": "burrito"
+},
+"bus": {
+"cp": "1f68c",
+"tags": [],
+"cat": "Travel and places",
+"pop": 172,
+"static": "bus"
+},
+"butterfly": {
+"cp": "1f98b",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 257,
+"static": "butterfly"
+},
+"cactus": {
+"cp": "1f335",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 356,
+"static": "cactus"
+},
+"call-me-hand": {
+"cp": "1f919",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 495,
+"static": "call-me-hand"
+},
+"camera": {
+"cp": "1f4f7",
+"tags": [],
+"cat": "Activities and events",
+"pop": 114,
+"static": "camera"
+},
+"camera-flash": {
+"cp": "1f4f8",
+"tags": [],
+"cat": "Activities and events",
+"pop": 113,
+"static": "camera-flash"
+},
+"camping": {
+"cp": "1f3d5_fe0f",
+"tags": [],
+"cat": "Travel and places",
+"pop": 157,
+"static": "camping"
+},
+"cancer": {
+"cp": "264b",
+"tags": [],
+"cat": "Symbols",
+"pop": 42,
+"static": "cancer"
+},
+"canoe": {
+"cp": "1f6f6",
+"tags": [],
+"cat": "Travel and places",
+"pop": 169,
+"static": "canoe"
+},
+"capricorn": {
+"cp": "2651",
+"tags": [],
+"cat": "Symbols",
+"pop": 36,
+"static": "capricorn"
+},
+"carousel-horse": {
+"cp": "1f3a0",
+"tags": [],
+"cat": "Travel and places",
+"pop": 161,
+"static": "carousel-horse"
+},
+"carrot": {
+"cp": "1f955",
+"tags": [],
+"cat": "Food and drink",
+"pop": 247,
+"static": "carrot"
+},
+"chains": {
+"cp": "26d3_fe0f",
+"tags": [],
+"cat": "Objects",
+"pop": 68,
+"static": "chains"
+},
+"chart-decreasing": {
+"cp": "1f4c9",
+"tags": [],
+"cat": "Objects",
+"pop": 61,
+"static": "chart-decreasing"
+},
+"chart-increasing": {
+"cp": "1f4c8",
+"tags": [],
+"cat": "Objects",
+"pop": 62,
+"static": "chart-increasing"
+},
+"check-mark": {
+"cp": "2705",
+"tags": [
+"check-mark-green"
+],
+"cat": "Symbols",
+"pop": 19,
+"static": "check-mark"
+},
+"cheese-wedge": {
+"cp": "1f9c0",
+"tags": [],
+"cat": "Food and drink",
+"pop": 222,
+"static": "cheese-wedge"
+},
+"chequered-flag": {
+"cp": "1f3c1",
+"tags": [],
+"cat": "Flags",
+"pop": 4,
+"static": "chequered-flag"
+},
+"cherries": {
+"cp": "1f352",
+"tags": [],
+"cat": "Food and drink",
+"pop": 252,
+"static": "cherries"
+},
+"cherry-blossom": {
+"cp": "1f338",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 366,
+"static": "cherry-blossom"
+},
+"chess-pawn": {
+"cp": "265f_fe0f",
+"tags": [],
+"cat": "Activities and events",
+"pop": 118,
+"static": "chess-pawn"
+},
+"chipmunk": {
+"cp": "1f43f_fe0f",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 298,
+"static": "chipmunk"
+},
+"chopsticks": {
+"cp": "1f962",
+"tags": [],
+"cat": "Food and drink",
+"pop": 188,
+"static": "chopsticks"
+},
+"clap": {
+"cp": "1f44f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 657,
+"static": "clap"
+},
+"clapper": {
+"cp": "1f3ac",
+"tags": [],
+"cat": "Activities and events",
+"pop": 100,
+"static": "clapper"
+},
+"clinking-beer-mugs": {
+"cp": "1f37b",
+"tags": [],
+"cat": "Food and drink",
+"pop": 194,
+"static": "clinking-beer-mugs"
+},
+"clinking-glasses": {
+"cp": "1f942",
+"tags": [],
+"cat": "Food and drink",
+"pop": 193,
+"static": "clinking-glasses"
+},
+"cloud": {
+"cp": "2601_fe0f",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 340,
+"static": "cloud"
+},
+"cloud-with-lightning": {
+"cp": "1f329_fe0f",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 338,
+"static": "cloud-with-lightning"
+},
+"clown": {
+"cp": "1f921",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 774,
+"static": "clown"
+},
+"cockroach": {
+"cp": "1fab3",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 261,
+"static": "cockroach"
+},
+"coin": {
+"cp": "1fa99",
+"tags": [],
+"cat": "Objects",
+"pop": 89,
+"static": "coin"
+},
+"cold-face": {
+"cp": "1f976",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 791,
+"static": "cold-face"
+},
+"collision": {
+"cp": "1f4a5",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 741,
+"static": "collision"
+},
+"comet": {
+"cp": "2604_fe0f",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 331,
+"static": "comet"
+},
+"concerned": {
+"cp": "1f625",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 815,
+"static": "concerned"
+},
+"confetti-ball": {
+"cp": "1f38a",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 735,
+"static": "confetti-ball"
+},
+"construction": {
+"cp": "1f6a7",
+"tags": [],
+"cat": "Travel and places",
+"pop": 185,
+"static": "construction"
+},
+"cookie": {
+"cp": "1f36a",
+"tags": [],
+"cat": "Food and drink",
+"pop": 204,
+"static": "cookie"
+},
+"cooking": {
+"cp": "1f373",
+"tags": [],
+"cat": "Food and drink",
+"pop": 223,
+"static": "cooking"
+},
+"cool": {
+"cp": "1f192",
+"tags": [],
+"cat": "Symbols",
+"pop": 14,
+"static": "cool"
+},
+"copyright": {
+"cp": "a9_fe0f",
+"tags": [],
+"cat": "Symbols",
+"pop": 7,
+"static": "copyright"
+},
+"cow-face": {
+"cp": "1f42e",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 325,
+"static": "cow-face"
+},
+"cowboy": {
+"cp": "1f920",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 779,
+"static": "cowboy"
+},
+"crab": {
+"cp": "1f980",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 271,
+"static": "crab"
+},
+"cricket": {
+"cp": "1f997",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 263,
+"static": "cricket"
+},
+"cricket-game": {
+"cp": "1f3cf",
+"tags": [],
+"cat": "Activities and events",
+"pop": 136,
+"static": "cricket-game"
+},
+"crocodile": {
+"cp": "1f40a",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 318,
+"static": "crocodile"
+},
+"cross-mark": {
+"cp": "274c",
+"tags": [
+"x"
+],
+"cat": "Symbols",
+"pop": 26,
+"static": "cross-mark"
+},
+"crossed-fingers": {
+"cp": "1f91e",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 507,
+"static": "crossed-fingers"
+},
+"crown": {
+"cp": "1f451",
+"tags": [],
+"cat": "Objects",
+"pop": 80,
+"static": "crown"
+},
+"cry": {
+"cp": "1f622",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 814,
+"static": "cry"
+},
+"crying-cat-face": {
+"cp": "1f63f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 750,
+"static": "crying-cat-face"
+},
+"crystal-ball": {
+"cp": "1f52e",
+"tags": [],
+"cat": "Objects",
+"pop": 50,
+"static": "crystal-ball"
+},
+"cucumber": {
+"cp": "1f952",
+"tags": [],
+"cat": "Food and drink",
+"pop": 234,
+"static": "cucumber"
+},
+"cupid": {
+"cp": "1f498",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 722,
+"static": "cupid"
+},
+"cursing": {
+"cp": "1f92c",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 819,
+"static": "cursing"
+},
+"cyclone": {
+"cp": "1f300",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 344,
+"static": "cyclone"
+},
+"dancer-woman": {
+"cp": "1f483",
+"tags": [],
+"cat": "People",
+"pop": 377,
+"static": "dancer-woman"
+},
+"dango": {
+"cp": "1f361",
+"tags": [],
+"cat": "Food and drink",
+"pop": 209,
+"static": "dango"
+},
+"debris": {
+"cp": "1f6d8",
+"tags": [
+"landslide"
+],
+"cat": "Animals and nature",
+"pop": 352,
+"static": "debris"
+},
+"delivery-truck": {
+"cp": "1f69a",
+"tags": [],
+"cat": "Travel and places",
+"pop": 176,
+"static": "delivery-truck"
+},
+"derelict-house": {
+"cp": "1f3da_fe0f",
+"tags": [],
+"cat": "Travel and places",
+"pop": 159,
+"static": "derelict-house"
+},
+"diagonal-mouth": {
+"cp": "1fae4",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 811,
+"static": "diagonal-mouth"
+},
+"die": {
+"cp": "1f3b2",
+"tags": [],
+"cat": "Activities and events",
+"pop": 117,
+"static": "die"
+},
+"dinosaur": {
+"cp": "1f995",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 320,
+"static": "dinosaur"
+},
+"direct-hit": {
+"cp": "1f3af",
+"tags": [
+"target"
+],
+"cat": "Activities and events",
+"pop": 127,
+"static": "direct-hit"
+},
+"disguise": {
+"cp": "1f978",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 775,
+"static": "disguise"
+},
+"distorted-face": {
+"cp": "1faea",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 846,
+"static": "distorted-face"
+},
+"distraught": {
+"cp": "1f62b",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 797,
+"static": "distraught"
+},
+"diya-lamp": {
+"cp": "1fa94",
+"tags": [],
+"cat": "Activities and events",
+"pop": 151,
+"static": "diya-lamp"
+},
+"dizzy-face": {
+"cp": "1f635_200d_1f4ab",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 795,
+"static": "dizzy-face"
+},
+"dog": {
+"cp": "1f415",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 312,
+"static": "dog"
+},
+"dolphin": {
+"cp": "1f42c",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 276,
+"static": "dolphin"
+},
+"donkey": {
+"cp": "1facf",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 307,
+"static": "donkey"
+},
+"dotted-line-face": {
+"cp": "1fae5",
+"tags": [
+"invisible"
+],
+"cat": "Smileys and emotions",
+"pop": 838,
+"static": "dotted-line-face"
+},
+"doughnut": {
+"cp": "1f369",
+"tags": [],
+"cat": "Food and drink",
+"pop": 205,
+"static": "doughnut"
+},
+"dragon": {
+"cp": "1f409",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 322,
+"static": "dragon"
+},
+"drool": {
+"cp": "1f924",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 852,
+"static": "drool"
+},
+"droplet": {
+"cp": "1f4a7",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 341,
+"static": "droplet"
+},
+"drum": {
+"cp": "1f941",
+"tags": [],
+"cat": "Activities and events",
+"pop": 104,
+"static": "drum"
+},
+"eagle": {
+"cp": "1f985",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 287,
+"static": "eagle"
+},
+"ear": {
+"cp": "1f442",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 689,
+"static": "ear"
+},
+"ear-of-corn": {
+"cp": "1f33d",
+"tags": [],
+"cat": "Food and drink",
+"pop": 244,
+"static": "ear-of-corn"
+},
+"electric-plug": {
+"cp": "1f50c",
+"tags": [],
+"cat": "Objects",
+"pop": 96,
+"static": "electric-plug"
+},
+"electricity": {
+"cp": "26a1",
+"tags": [
+"zap",
+"lightning"
+],
+"cat": "Smileys and emotions",
+"pop": 742,
+"static": "electricity"
+},
+"evergreen-tree": {
+"cp": "1f332",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 354,
+"static": "evergreen-tree"
+},
+"exclamation": {
+"cp": "2757",
+"tags": [
+"exclamation-mark"
+],
+"cat": "Symbols",
+"pop": 30,
+"static": "exclamation"
+},
+"exclamation-double": {
+"cp": "203c_fe0f",
+"tags": [
+"!!"
+],
+"cat": "Symbols",
+"pop": 27,
+"static": "exclamation-double"
+},
+"exclamation-question-mark": {
+"cp": "2049_fe0f",
+"tags": [
+"!?"
+],
+"cat": "Symbols",
+"pop": 28,
+"static": "exclamation-question-mark"
+},
+"exhale": {
+"cp": "1f62e_200d_1f4a8",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 823,
+"static": "exhale"
+},
+"expressionless": {
+"cp": "1f611",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 842,
+"static": "expressionless"
+},
+"eye": {
+"cp": "1f441_fe0f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 697,
+"static": "eye"
+},
+"eyes": {
+"cp": "1f440",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 698,
+"static": "eyes"
+},
+"face-in-clouds": {
+"cp": "1f636_200d_1f32b_fe0f",
+"tags": [
+"lost"
+],
+"cat": "Smileys and emotions",
+"pop": 839,
+"static": "face-in-clouds"
+},
+"fallen-leaf": {
+"cp": "1f342",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 363,
+"static": "fallen-leaf"
+},
+"fan": {
+"cp": "1faad",
+"tags": [],
+"cat": "Objects",
+"pop": 78,
+"static": "fan"
+},
+"ferris-wheel": {
+"cp": "1f3a1",
+"tags": [],
+"cat": "Travel and places",
+"pop": 162,
+"static": "ferris-wheel"
+},
+"field-hockey": {
+"cp": "1f3d1",
+"tags": [],
+"cat": "Activities and events",
+"pop": 135,
+"static": "field-hockey"
+},
+"fight": {
+"cp": "1faef",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 740,
+"static": "fight"
+},
+"film": {
+"cp": "1f39e_fe0f",
+"tags": [],
+"cat": "Activities and events",
+"pop": 101,
+"static": "film"
+},
+"fingerprint": {
+"cp": "1fac6",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 704,
+"static": "fingerprint"
+},
+"fire": {
+"cp": "1f525",
+"tags": [
+"burn",
+"lit"
+],
+"cat": "Smileys and emotions",
+"pop": 738,
+"static": "fire"
+},
+"fire-heart": {
+"cp": "2764_fe0f_200d_1f525",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 709,
+"static": "fire-heart"
+},
+"fireworks": {
+"cp": "1f386",
+"tags": [],
+"cat": "Activities and events",
+"pop": 152,
+"static": "fireworks"
+},
+"fish": {
+"cp": "1f41f",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 274,
+"static": "fish"
+},
+"fishing-pole": {
+"cp": "1f3a3",
+"tags": [],
+"cat": "Activities and events",
+"pop": 123,
+"static": "fishing-pole"
+},
+"fist": {
+"cp": "1f44a",
+"tags": [
+"bump"
+],
+"cat": "Smileys and emotions",
+"pop": 597,
+"static": "fist"
+},
+"fist-leftwards": {
+"cp": "1f91b",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 609,
+"static": "fist-leftwards"
+},
+"fist-rightwards": {
+"cp": "1f91c",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 615,
+"static": "fist-rightwards"
+},
+"flag-in-hole": {
+"cp": "26f3",
+"tags": [],
+"cat": "Activities and events",
+"pop": 128,
+"static": "flag-in-hole"
+},
+"flamingo": {
+"cp": "1f9a9",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 283,
+"static": "flamingo"
+},
+"flushed": {
+"cp": "1f633",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 802,
+"static": "flushed"
+},
+"fly": {
+"cp": "1fab0",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 260,
+"static": "fly"
+},
+"flying-disc": {
+"cp": "1f94f",
+"tags": [],
+"cat": "Activities and events",
+"pop": 126,
+"static": "flying-disc"
+},
+"flying-saucer": {
+"cp": "1f6f8",
+"tags": [],
+"cat": "Travel and places",
+"pop": 168,
+"static": "flying-saucer"
+},
+"folded-hands": {
+"cp": "1f64f",
+"tags": [
+"please",
+"pray",
+"hope",
+"wish",
+"thank-you",
+"high-five"
+],
+"cat": "Smileys and emotions",
+"pop": 417,
+"static": "folded-hands"
+},
+"foot": {
+"cp": "1f9b6",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 677,
+"static": "foot"
+},
+"footprints": {
+"cp": "1f463",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 705,
+"static": "footprints"
+},
+"fork-and-knife-with-plate": {
+"cp": "1f37d_fe0f",
+"tags": [],
+"cat": "Food and drink",
+"pop": 187,
+"static": "fork-and-knife-with-plate"
+},
+"fox-face": {
+"cp": "1f98a",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 326,
+"static": "fox-face"
+},
+"free": {
+"cp": "1f193",
+"tags": [],
+"cat": "Symbols",
+"pop": 17,
+"static": "free"
+},
+"frog": {
+"cp": "1f438",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 316,
+"static": "frog"
+},
+"frown": {
+"cp": "1f641",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 812,
+"static": "frown"
+},
+"fuel-pump": {
+"cp": "26fd",
+"tags": [],
+"cat": "Travel and places",
+"pop": 183,
+"static": "fuel-pump"
+},
+"garlic": {
+"cp": "1f9c4",
+"tags": [],
+"cat": "Food and drink",
+"pop": 227,
+"static": "garlic"
+},
+"gasp": {
+"cp": "1f626",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 806,
+"static": "gasp"
+},
+"gear": {
+"cp": "2699_fe0f",
+"tags": [],
+"cat": "Objects",
+"pop": 70,
+"static": "gear"
+},
+"gem-stone": {
+"cp": "1f48e",
+"tags": [],
+"cat": "Objects",
+"pop": 88,
+"static": "gem-stone"
+},
+"gemini": {
+"cp": "264a",
+"tags": [],
+"cat": "Symbols",
+"pop": 43,
+"static": "gemini"
+},
+"ghost": {
+"cp": "1f47b",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 770,
+"static": "ghost"
+},
+"gift-heart": {
+"cp": "1f49d",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 721,
+"static": "gift-heart"
+},
+"ginger": {
+"cp": "1fada",
+"tags": [],
+"cat": "Food and drink",
+"pop": 228,
+"static": "ginger"
+},
+"globe-showing-americas": {
+"cp": "1f30e",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 334,
+"static": "globe-showing-americas"
+},
+"globe-showing-asia-australia": {
+"cp": "1f30f",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 333,
+"static": "globe-showing-asia-australia"
+},
+"globe-showing-europe-africa": {
+"cp": "1f30d",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 335,
+"static": "globe-showing-europe-africa"
+},
+"glowing-star": {
+"cp": "1f31f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 744,
+"static": "glowing-star"
+},
+"goat": {
+"cp": "1f410",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 305,
+"static": "goat"
+},
+"gold-medal": {
+"cp": "1f947",
+"tags": [
+"1st-place-medal"
+],
+"cat": "Activities and events",
+"pop": 148,
+"static": "gold-medal"
+},
+"goose": {
+"cp": "1fabf",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 284,
+"static": "goose"
+},
+"gorilla": {
+"cp": "1f98d",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 300,
+"static": "gorilla"
+},
+"graduation-cap": {
+"cp": "1f393",
+"tags": [],
+"cat": "Objects",
+"pop": 81,
+"static": "graduation-cap"
+},
+"grapes": {
+"cp": "1f347",
+"tags": [],
+"cat": "Food and drink",
+"pop": 232,
+"static": "grapes"
+},
+"green-heart": {
+"cp": "1f49a",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 731,
+"static": "green-heart"
+},
+"green-salad": {
+"cp": "1f957",
+"tags": [],
+"cat": "Food and drink",
+"pop": 212,
+"static": "green-salad"
+},
+"grey-heart": {
+"cp": "1fa76",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 725,
+"static": "grey-heart"
+},
+"grimacing": {
+"cp": "1f62c",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 843,
+"static": "grimacing"
+},
+"grin": {
+"cp": "1f604",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 879,
+"static": "grin"
+},
+"grin-sweat": {
+"cp": "1f605",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 876,
+"static": "grin-sweat"
+},
+"grinning": {
+"cp": "1f601",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 878,
+"static": "grinning"
+},
+"guide-dog": {
+"cp": "1f9ae",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 311,
+"static": "guide-dog"
+},
+"guitar": {
+"cp": "1f3b8",
+"tags": [],
+"cat": "Activities and events",
+"pop": 108,
+"static": "guitar"
+},
+"hairy-creature": {
+"cp": "1fac8",
+"tags": [],
+"cat": "People",
+"pop": 378,
+"static": "hairy-creature"
+},
+"halo": {
+"cp": "1f607",
+"tags": [
+"innocent"
+],
+"cat": "Smileys and emotions",
+"pop": 780,
+"static": "halo"
+},
+"hamburger": {
+"cp": "1f354",
+"tags": [],
+"cat": "Food and drink",
+"pop": 219,
+"static": "hamburger"
+},
+"hammer-and-wrench": {
+"cp": "1f6e0_fe0f",
+"tags": [],
+"cat": "Objects",
+"pop": 72,
+"static": "hammer-and-wrench"
+},
+"hand-over-mouth": {
+"cp": "1fae2",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 833,
+"static": "hand-over-mouth"
+},
+"hand-with-index-finger-and-thumb-crossed": {
+"cp": "1faf0",
+"tags": [
+"snap",
+"finger-heart"
+],
+"cat": "Smileys and emotions",
+"pop": 501,
+"static": "hand-with-index-finger-and-thumb-crossed"
+},
+"handshake": {
+"cp": "1f91d",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 405,
+"static": "handshake"
+},
+"happy-cry": {
+"cp": "1f972",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 860,
+"static": "happy-cry"
+},
+"harp": {
+"cp": "1fa89",
+"tags": [],
+"cat": "Activities and events",
+"pop": 105,
+"static": "harp"
+},
+"hatched-chick": {
+"cp": "1f425",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 288,
+"static": "hatched-chick"
+},
+"hatching-chick": {
+"cp": "1f423",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 290,
+"static": "hatching-chick"
+},
+"head-nod": {
+"cp": "1f642_200d_2195_fe0f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 855,
+"static": "head-nod"
+},
+"head-shake": {
+"cp": "1f642_200d_2194_fe0f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 854,
+"static": "head-shake"
+},
+"hear-no-evil-monkey": {
+"cp": "1f649",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 747,
+"static": "hear-no-evil-monkey"
+},
+"hearing-aid": {
+"cp": "1f9bb",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 683,
+"static": "hearing-aid"
+},
+"heart": {
+"cp": "2665_fe0f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 713,
+"static": "heart"
+},
+"heart-box": {
+"cp": "1f49f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 714,
+"static": "heart-box"
+},
+"heart-exclamation-point": {
+"cp": "2763_fe0f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 712,
+"static": "heart-exclamation-point"
+},
+"heart-eyes": {
+"cp": "1f60d",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 866,
+"static": "heart-eyes"
+},
+"heart-eyes-cat": {
+"cp": "1f63b",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 754,
+"static": "heart-eyes-cat"
+},
+"heart-face": {
+"cp": "1f970",
+"tags": [
+"3-hearts"
+],
+"cat": "Smileys and emotions",
+"pop": 867,
+"static": "heart-face"
+},
+"heart-grow": {
+"cp": "1f497",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 719,
+"static": "heart-grow"
+},
+"heart-hands": {
+"cp": "1faf6",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 639,
+"static": "heart-hands"
+},
+"hedgehog": {
+"cp": "1f994",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 296,
+"static": "hedgehog"
+},
+"herb": {
+"cp": "1f33f",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 360,
+"static": "herb"
+},
+"high-heeled-shoe": {
+"cp": "1f460",
+"tags": [],
+"cat": "Objects",
+"pop": 76,
+"static": "high-heeled-shoe"
+},
+"holding-back-tears": {
+"cp": "1f979",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 859,
+"static": "holding-back-tears"
+},
+"hole": {
+"cp": "1f573_fe0f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 739,
+"static": "hole"
+},
+"hot-beverage": {
+"cp": "2615",
+"tags": [],
+"cat": "Food and drink",
+"pop": 197,
+"static": "hot-beverage"
+},
+"hot-dog": {
+"cp": "1f32d",
+"tags": [],
+"cat": "Food and drink",
+"pop": 218,
+"static": "hot-dog"
+},
+"hot-face": {
+"cp": "1f975",
+"tags": [
+"sweat-face"
+],
+"cat": "Smileys and emotions",
+"pop": 792,
+"static": "hot-face"
+},
+"hot-springs": {
+"cp": "2668_fe0f",
+"tags": [],
+"cat": "Symbols",
+"pop": 24,
+"static": "hot-springs"
+},
+"hourglass-done": {
+"cp": "231b",
+"tags": [],
+"cat": "Objects",
+"pop": 56,
+"static": "hourglass-done"
+},
+"hourglass-not-done": {
+"cp": "23f3",
+"tags": [],
+"cat": "Objects",
+"pop": 55,
+"static": "hourglass-not-done"
+},
+"house": {
+"cp": "1f3e0",
+"tags": [],
+"cat": "Travel and places",
+"pop": 158,
+"static": "house"
+},
+"hug-face": {
+"cp": "1f917",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 830,
+"static": "hug-face"
+},
+"hugging": {
+"cp": "1fac2",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 707,
+"static": "hugging"
+},
+"hyacinth": {
+"cp": "1fabb",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 365,
+"static": "hyacinth"
+},
+"ice-cream": {
+"cp": "1f368",
+"tags": [],
+"cat": "Food and drink",
+"pop": 208,
+"static": "ice-cream"
+},
+"ice-hockey": {
+"cp": "1f3d2",
+"tags": [],
+"cat": "Activities and events",
+"pop": 134,
+"static": "ice-hockey"
+},
+"ice-skate": {
+"cp": "26f8_fe0f",
+"tags": [],
+"cat": "Activities and events",
+"pop": 132,
+"static": "ice-skate"
+},
+"imp-frown": {
+"cp": "1f47f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 771,
+"static": "imp-frown"
+},
+"imp-smile": {
+"cp": "1f608",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 772,
+"static": "imp-smile"
+},
+"index-finger": {
+"cp": "261d_fe0f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 453,
+"static": "index-finger"
+},
+"infinity": {
+"cp": "267e_fe0f",
+"tags": [],
+"cat": "Symbols",
+"pop": 10,
+"static": "infinity"
+},
+"jellyfish": {
+"cp": "1fabc",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 269,
+"static": "jellyfish"
+},
+"joy": {
+"cp": "1f602",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 875,
+"static": "joy"
+},
+"joy-cat": {
+"cp": "1f639",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 755,
+"static": "joy-cat"
+},
+"kangaroo": {
+"cp": "1f998",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 303,
+"static": "kangaroo"
+},
+"kiss": {
+"cp": "1f48b",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 708,
+"static": "kiss"
+},
+"kissing": {
+"cp": "1f617",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 871,
+"static": "kissing"
+},
+"kissing-cat": {
+"cp": "1f63d",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 752,
+"static": "kissing-cat"
+},
+"kissing-closed-eyes": {
+"cp": "1f61a",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 869,
+"static": "kissing-closed-eyes"
+},
+"kissing-heart": {
+"cp": "1f618",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 868,
+"static": "kissing-heart"
+},
+"kissing-smiling-eyes": {
+"cp": "1f619",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 870,
+"static": "kissing-smiling-eyes"
+},
+"kite": {
+"cp": "1fa81",
+"tags": [],
+"cat": "Activities and events",
+"pop": 124,
+"static": "kite"
+},
+"kiwi-fruit": {
+"cp": "1f95d",
+"tags": [],
+"cat": "Food and drink",
+"pop": 237,
+"static": "kiwi-fruit"
+},
+"lacrosse": {
+"cp": "1f94d",
+"tags": [],
+"cat": "Activities and events",
+"pop": 137,
+"static": "lacrosse"
+},
+"lady-bug": {
+"cp": "1f41e",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 258,
+"static": "lady-bug"
+},
+"laptop-computer": {
+"cp": "1f4bb",
+"tags": [],
+"cat": "Objects",
+"pop": 92,
+"static": "laptop-computer"
+},
+"laughing": {
+"cp": "1f606",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 877,
+"static": "laughing"
+},
+"leafless-tree": {
+"cp": "1fabe",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 355,
+"static": "leafless-tree"
+},
+"leafy-green": {
+"cp": "1f96c",
+"tags": [],
+"cat": "Food and drink",
+"pop": 239,
+"static": "leafy-green"
+},
+"leaves": {
+"cp": "1f343",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 358,
+"static": "leaves"
+},
+"leftwards-hand": {
+"cp": "1faf2",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 573,
+"static": "leftwards-hand"
+},
+"leg": {
+"cp": "1f9b5",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 671,
+"static": "leg"
+},
+"leg-mechanical": {
+"cp": "1f9bf",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 665,
+"static": "leg-mechanical"
+},
+"lemon": {
+"cp": "1f34b",
+"tags": [],
+"cat": "Food and drink",
+"pop": 243,
+"static": "lemon"
+},
+"leo": {
+"cp": "264c",
+"tags": [],
+"cat": "Symbols",
+"pop": 41,
+"static": "leo"
+},
+"liar": {
+"cp": "1f925",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 781,
+"static": "liar"
+},
+"libra": {
+"cp": "264e",
+"tags": [],
+"cat": "Symbols",
+"pop": 39,
+"static": "libra"
+},
+"light-blue-heart": {
+"cp": "1fa75",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 730,
+"static": "light-blue-heart"
+},
+"light-bulb": {
+"cp": "1f4a1",
+"tags": [],
+"cat": "Objects",
+"pop": 84,
+"static": "light-bulb"
+},
+"linked-paperclips": {
+"cp": "1f587_fe0f",
+"tags": [],
+"cat": "Objects",
+"pop": 67,
+"static": "linked-paperclips"
+},
+"lion-face": {
+"cp": "1f981",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 330,
+"static": "lion-face"
+},
+"litter": {
+"cp": "1f6ae",
+"tags": [],
+"cat": "Symbols",
+"pop": 13,
+"static": "litter"
+},
+"lizard": {
+"cp": "1f98e",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 323,
+"static": "lizard"
+},
+"lobster": {
+"cp": "1f99e",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 272,
+"static": "lobster"
+},
+"locked": {
+"cp": "1f512",
+"tags": [],
+"cat": "Objects",
+"pop": 47,
+"static": "locked"
+},
+"locomotive": {
+"cp": "1f682",
+"tags": [],
+"cat": "Travel and places",
+"pop": 171,
+"static": "locomotive"
+},
+"lotus": {
+"cp": "1fab7",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 367,
+"static": "lotus"
+},
+"loudly-crying": {
+"cp": "1f62d",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 873,
+"static": "loudly-crying"
+},
+"love-letter": {
+"cp": "1f48c",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 715,
+"static": "love-letter"
+},
+"love-you-gesture": {
+"cp": "1f91f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 525,
+"static": "love-you-gesture"
+},
+"luck": {
+"cp": "1f340",
+"tags": [
+"four-leaf-clover"
+],
+"cat": "Animals and nature",
+"pop": 357,
+"static": "luck"
+},
+"magnifying-glass-tilted-right": {
+"cp": "1f50e",
+"tags": [],
+"cat": "Objects",
+"pop": 51,
+"static": "magnifying-glass-tilted-right"
+},
+"mango": {
+"cp": "1f96d",
+"tags": [],
+"cat": "Food and drink",
+"pop": 246,
+"static": "mango"
+},
+"maple-leaf": {
+"cp": "1f341",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 362,
+"static": "maple-leaf"
+},
+"maracas": {
+"cp": "1fa87",
+"tags": [],
+"cat": "Activities and events",
+"pop": 103,
+"static": "maracas"
+},
+"martial-arts-uniform": {
+"cp": "1f94b",
+"tags": [],
+"cat": "Activities and events",
+"pop": 122,
+"static": "martial-arts-uniform"
+},
+"mask": {
+"cp": "1f637",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 782,
+"static": "mask"
+},
+"mate": {
+"cp": "1f9c9",
+"tags": [],
+"cat": "Food and drink",
+"pop": 195,
+"static": "mate"
+},
+"megaphone": {
+"cp": "1f4e3",
+"tags": [],
+"cat": "Objects",
+"pop": 52,
+"static": "megaphone"
+},
+"melon": {
+"cp": "1f348",
+"tags": [],
+"cat": "Food and drink",
+"pop": 242,
+"static": "melon"
+},
+"melting": {
+"cp": "1fae0",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 863,
+"static": "melting"
+},
+"metal": {
+"cp": "1f918",
+"tags": [
+"horns"
+],
+"cat": "Smileys and emotions",
+"pop": 519,
+"static": "metal"
+},
+"microbe": {
+"cp": "1f9a0",
+"tags": [
+"virus"
+],
+"cat": "Smileys and emotions",
+"pop": 700,
+"static": "microbe"
+},
+"middle-finger": {
+"cp": "1f595",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 435,
+"static": "middle-finger"
+},
+"milky-way": {
+"cp": "1f30c",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 332,
+"static": "milky-way"
+},
+"mind-blown": {
+"cp": "1f92f",
+"tags": [
+"exploding-head"
+],
+"cat": "Smileys and emotions",
+"pop": 801,
+"static": "mind-blown"
+},
+"mirror-ball": {
+"cp": "1faa9",
+"tags": [
+"disco-ball"
+],
+"cat": "Activities and events",
+"pop": 149,
+"static": "mirror-ball"
+},
+"moai": {
+"cp": "1f5ff",
+"tags": [],
+"cat": "Travel and places",
+"pop": 160,
+"static": "moai"
+},
+"money-face": {
+"cp": "1f911",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 778,
+"static": "money-face"
+},
+"money-with-wings": {
+"cp": "1f4b8",
+"tags": [],
+"cat": "Objects",
+"pop": 87,
+"static": "money-with-wings"
+},
+"monkey": {
+"cp": "1f412",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 301,
+"static": "monkey"
+},
+"monocle": {
+"cp": "1f9d0",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 826,
+"static": "monocle"
+},
+"moon-face-first-quarter": {
+"cp": "1f31b",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 759,
+"static": "moon-face-first-quarter"
+},
+"moon-face-full": {
+"cp": "1f31d",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 761,
+"static": "moon-face-full"
+},
+"moon-face-last-quarter": {
+"cp": "1f31c",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 758,
+"static": "moon-face-last-quarter"
+},
+"moon-face-new": {
+"cp": "1f31a",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 762,
+"static": "moon-face-new"
+},
+"mosquito": {
+"cp": "1f99f",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 262,
+"static": "mosquito"
+},
+"motorcycle": {
+"cp": "1f3cd_fe0f",
+"tags": [],
+"cat": "Travel and places",
+"pop": 178,
+"static": "motorcycle"
+},
+"mouse-trap": {
+"cp": "1faa4",
+"tags": [],
+"cat": "Objects",
+"pop": 48,
+"static": "mouse-trap"
+},
+"mouth-none": {
+"cp": "1f636",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 840,
+"static": "mouth-none"
+},
+"mouth-open": {
+"cp": "1f62e",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 805,
+"static": "mouth-open"
+},
+"muscle": {
+"cp": "1f4aa",
+"tags": [
+"flex",
+"bicep",
+"strong"
+],
+"cat": "Smileys and emotions",
+"pop": 663,
+"static": "muscle"
+},
+"mushroom": {
+"cp": "1f344",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 361,
+"static": "mushroom"
+},
+"musical-notes": {
+"cp": "1f3b6",
+"tags": [],
+"cat": "Symbols",
+"pop": 9,
+"static": "musical-notes"
+},
+"nail-care": {
+"cp": "1f485",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 411,
+"static": "nail-care"
+},
+"national-park": {
+"cp": "1f3de_fe0f",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 350,
+"static": "national-park"
+},
+"nerd-face": {
+"cp": "1f913",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 777,
+"static": "nerd-face"
+},
+"neutral-face": {
+"cp": "1f610",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 841,
+"static": "neutral-face"
+},
+"new": {
+"cp": "1f195",
+"tags": [],
+"cat": "Symbols",
+"pop": 18,
+"static": "new"
+},
+"nose": {
+"cp": "1f443",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 695,
+"static": "nose"
+},
+"ocean": {
+"cp": "1f30a",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 347,
+"static": "ocean"
+},
+"octopus": {
+"cp": "1f419",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 270,
+"static": "octopus"
+},
+"oden": {
+"cp": "1f362",
+"tags": [],
+"cat": "Food and drink",
+"pop": 210,
+"static": "oden"
+},
+"ogre": {
+"cp": "1f479",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 767,
+"static": "ogre"
+},
+"ok": {
+"cp": "1f44c",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 477,
+"static": "ok"
+},
+"ok-button": {
+"cp": "1f197",
+"tags": [],
+"cat": "Symbols",
+"pop": 15,
+"static": "ok-button"
+},
+"onion": {
+"cp": "1f9c5",
+"tags": [],
+"cat": "Food and drink",
+"pop": 229,
+"static": "onion"
+},
+"open-hands": {
+"cp": "1f450",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 627,
+"static": "open-hands"
+},
+"ophiuchus": {
+"cp": "26ce",
+"tags": [],
+"cat": "Symbols",
+"pop": 33,
+"static": "ophiuchus"
+},
+"optical-disk": {
+"cp": "1f4bf",
+"tags": [],
+"cat": "Objects",
+"pop": 93,
+"static": "optical-disk"
+},
+"orange-heart": {
+"cp": "1f9e1",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 733,
+"static": "orange-heart"
+},
+"orangutan": {
+"cp": "1f9a7",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 299,
+"static": "orangutan"
+},
+"orca": {
+"cp": "1facd",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 277,
+"static": "orca"
+},
+"otter": {
+"cp": "1f9a6",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 295,
+"static": "otter"
+},
+"owl": {
+"cp": "1f989",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 286,
+"static": "owl"
+},
+"ox": {
+"cp": "1f402",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 306,
+"static": "ox"
+},
+"package": {
+"cp": "1f4e6",
+"tags": [],
+"cat": "Objects",
+"pop": 59,
+"static": "package"
+},
+"pager": {
+"cp": "1f4df",
+"tags": [],
+"cat": "Objects",
+"pop": 97,
+"static": "pager"
+},
+"palm": {
+"cp": "1f590_fe0f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 543,
+"static": "palm"
+},
+"palm-down": {
+"cp": "1faf3",
+"tags": [
+"drop"
+],
+"cat": "Smileys and emotions",
+"pop": 591,
+"static": "palm-down"
+},
+"palm-up": {
+"cp": "1faf4",
+"tags": [
+"throw"
+],
+"cat": "Smileys and emotions",
+"pop": 585,
+"static": "palm-up"
+},
+"palms-up": {
+"cp": "1f932",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 621,
+"static": "palms-up"
+},
+"pancakes": {
+"cp": "1f95e",
+"tags": [],
+"cat": "Food and drink",
+"pop": 224,
+"static": "pancakes"
+},
+"panda": {
+"cp": "1f43c",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 327,
+"static": "panda"
+},
+"parachute": {
+"cp": "1fa82",
+"tags": [],
+"cat": "People",
+"pop": 379,
+"static": "parachute"
+},
+"partly-sunny": {
+"cp": "26c5",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 337,
+"static": "partly-sunny"
+},
+"party-popper": {
+"cp": "1f389",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 736,
+"static": "party-popper"
+},
+"partying-face": {
+"cp": "1f973",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 864,
+"static": "partying-face"
+},
+"paw-prints": {
+"cp": "1f43e",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 254,
+"static": "paw-prints"
+},
+"pea-pod": {
+"cp": "1fadb",
+"tags": [],
+"cat": "Food and drink",
+"pop": 240,
+"static": "pea-pod"
+},
+"peace": {
+"cp": "1f54a_fe0f",
+"tags": [
+"dove"
+],
+"cat": "Animals and nature",
+"pop": 285,
+"static": "peace"
+},
+"peace-symbol": {
+"cp": "262e_fe0f",
+"tags": [],
+"cat": "Symbols",
+"pop": 12,
+"static": "peace-symbol"
+},
+"peacock": {
+"cp": "1f99a",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 282,
+"static": "peacock"
+},
+"pear": {
+"cp": "1f350",
+"tags": [],
+"cat": "Food and drink",
+"pop": 241,
+"static": "pear"
+},
+"peeking": {
+"cp": "1fae3",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 829,
+"static": "peeking"
+},
+"pencil": {
+"cp": "270f_fe0f",
+"tags": [],
+"cat": "Objects",
+"pop": 65,
+"static": "pencil"
+},
+"penguin": {
+"cp": "1f427",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 280,
+"static": "penguin"
+},
+"pensive": {
+"cp": "1f614",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 845,
+"static": "pensive"
+},
+"performing-arts": {
+"cp": "1f3ad",
+"tags": [],
+"cat": "Activities and events",
+"pop": 99,
+"static": "performing-arts"
+},
+"phoenix": {
+"cp": "1f426_200d_1f525",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 281,
+"static": "phoenix"
+},
+"phone-off": {
+"cp": "1f4f4",
+"tags": [],
+"cat": "Symbols",
+"pop": 23,
+"static": "phone-off"
+},
+"pi-ata": {
+"cp": "1fa85",
+"tags": [],
+"cat": "Activities and events",
+"pop": 150,
+"static": "pi-ata"
+},
+"pie": {
+"cp": "1f967",
+"tags": [],
+"cat": "Food and drink",
+"pop": 206,
+"static": "pie"
+},
+"pig": {
+"cp": "1f416",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 309,
+"static": "pig"
+},
+"pinch": {
+"cp": "1f90f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 483,
+"static": "pinch"
+},
+"pinched-fingers": {
+"cp": "1f90c",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 489,
+"static": "pinched-fingers"
+},
+"pineapple": {
+"cp": "1f34d",
+"tags": [],
+"cat": "Food and drink",
+"pop": 245,
+"static": "pineapple"
+},
+"ping-pong": {
+"cp": "1f3d3",
+"tags": [],
+"cat": "Activities and events",
+"pop": 120,
+"static": "ping-pong"
+},
+"pink-heart": {
+"cp": "1fa77",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 723,
+"static": "pink-heart"
+},
+"pisces": {
+"cp": "2653",
+"tags": [],
+"cat": "Symbols",
+"pop": 34,
+"static": "pisces"
+},
+"pizza": {
+"cp": "1f355",
+"tags": [],
+"cat": "Food and drink",
+"pop": 216,
+"static": "pizza"
+},
+"plant": {
+"cp": "1f331",
+"tags": [
+"seed"
+],
+"cat": "Animals and nature",
+"pop": 359,
+"static": "plant"
+},
+"pleading": {
+"cp": "1f97a",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 844,
+"static": "pleading"
+},
+"plus-sign": {
+"cp": "2795",
+"tags": [
+"+"
+],
+"cat": "Symbols",
+"pop": 8,
+"static": "plus-sign"
+},
+"point-down": {
+"cp": "1f447",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 441,
+"static": "point-down"
+},
+"point-left": {
+"cp": "1f448",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 459,
+"static": "point-left"
+},
+"point-right": {
+"cp": "1f449",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 465,
+"static": "point-right"
+},
+"point-up": {
+"cp": "1f446",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 447,
+"static": "point-up"
+},
+"pointing": {
+"cp": "1faf5",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 471,
+"static": "pointing"
+},
+"police-car-light": {
+"cp": "1f6a8",
+"tags": [],
+"cat": "Travel and places",
+"pop": 184,
+"static": "police-car-light"
+},
+"poodle": {
+"cp": "1f429",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 313,
+"static": "poodle"
+},
+"poop": {
+"cp": "1f4a9",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 773,
+"static": "poop"
+},
+"popcorn": {
+"cp": "1f37f",
+"tags": [],
+"cat": "Food and drink",
+"pop": 202,
+"static": "popcorn"
+},
+"potato": {
+"cp": "1f954",
+"tags": [],
+"cat": "Food and drink",
+"pop": 230,
+"static": "potato"
+},
+"poultry-leg": {
+"cp": "1f357",
+"tags": [],
+"cat": "Food and drink",
+"pop": 220,
+"static": "poultry-leg"
+},
+"pour": {
+"cp": "1fad7",
+"tags": [],
+"cat": "Food and drink",
+"pop": 190,
+"static": "pour"
+},
+"pouting-cat": {
+"cp": "1f63e",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 749,
+"static": "pouting-cat"
+},
+"pretzel": {
+"cp": "1f968",
+"tags": [],
+"cat": "Food and drink",
+"pop": 217,
+"static": "pretzel"
+},
+"printer": {
+"cp": "1f5a8_fe0f",
+"tags": [],
+"cat": "Objects",
+"pop": 91,
+"static": "printer"
+},
+"purple-heart": {
+"cp": "1f49c",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 728,
+"static": "purple-heart"
+},
+"push-leftwards": {
+"cp": "1faf7",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 561,
+"static": "push-leftwards"
+},
+"push-rightwards": {
+"cp": "1faf8",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 567,
+"static": "push-rightwards"
+},
+"question": {
+"cp": "2753",
+"tags": [
+"question-mark",
+"?"
+],
+"cat": "Symbols",
+"pop": 29,
+"static": "question"
+},
+"rabbit": {
+"cp": "1f407",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 315,
+"static": "rabbit"
+},
+"raccoon": {
+"cp": "1f99d",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 297,
+"static": "raccoon"
+},
+"racehorse": {
+"cp": "1f40e",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 308,
+"static": "racehorse"
+},
+"racing-car": {
+"cp": "1f3ce_fe0f",
+"tags": [],
+"cat": "Travel and places",
+"pop": 174,
+"static": "racing-car"
+},
+"radioactive": {
+"cp": "2622_fe0f",
+"tags": [],
+"cat": "Symbols",
+"pop": 22,
+"static": "radioactive"
+},
+"rage": {
+"cp": "1f621",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 820,
+"static": "rage"
+},
+"rain-cloud": {
+"cp": "1f327_fe0f",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 339,
+"static": "rain-cloud"
+},
+"rainbow": {
+"cp": "1f308",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 342,
+"static": "rainbow"
+},
+"raised-eyebrow": {
+"cp": "1f928",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 827,
+"static": "raised-eyebrow"
+},
+"raised-fist": {
+"cp": "270a",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 603,
+"static": "raised-fist"
+},
+"raised-hand": {
+"cp": "270b",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 537,
+"static": "raised-hand"
+},
+"raising-hands": {
+"cp": "1f64c",
+"tags": [
+"hooray"
+],
+"cat": "Smileys and emotions",
+"pop": 633,
+"static": "raising-hands"
+},
+"rat": {
+"cp": "1f400",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 314,
+"static": "rat"
+},
+"red-apple": {
+"cp": "1f34e",
+"tags": [],
+"cat": "Food and drink",
+"pop": 251,
+"static": "red-apple"
+},
+"red-heart": {
+"cp": "2764_fe0f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 734,
+"static": "red-heart"
+},
+"registered": {
+"cp": "ae_fe0f",
+"tags": [],
+"cat": "Symbols",
+"pop": 6,
+"static": "registered"
+},
+"relieved": {
+"cp": "1f60c",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 856,
+"static": "relieved"
+},
+"revolving-hearts": {
+"cp": "1f49e",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 717,
+"static": "revolving-hearts"
+},
+"rightwards-hand": {
+"cp": "1faf1",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 579,
+"static": "rightwards-hand"
+},
+"ring": {
+"cp": "1f48d",
+"tags": [],
+"cat": "Objects",
+"pop": 79,
+"static": "ring"
+},
+"ring-buoy": {
+"cp": "1f6df",
+"tags": [],
+"cat": "Travel and places",
+"pop": 182,
+"static": "ring-buoy"
+},
+"ringed-planet": {
+"cp": "1fa90",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 336,
+"static": "ringed-planet"
+},
+"robot": {
+"cp": "1f916",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 768,
+"static": "robot"
+},
+"rock": {
+"cp": "1faa8",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 353,
+"static": "rock"
+},
+"rocket": {
+"cp": "1f680",
+"tags": [],
+"cat": "Travel and places",
+"pop": 167,
+"static": "rocket"
+},
+"rofl": {
+"cp": "1f923",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 874,
+"static": "rofl"
+},
+"roller-coaster": {
+"cp": "1f3a2",
+"tags": [],
+"cat": "Travel and places",
+"pop": 163,
+"static": "roller-coaster"
+},
+"roller-skates": {
+"cp": "1f6fc",
+"tags": [],
+"cat": "Activities and events",
+"pop": 131,
+"static": "roller-skates"
+},
+"rolling-eyes": {
+"cp": "1f644",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 824,
+"static": "rolling-eyes"
+},
+"rooster": {
+"cp": "1f413",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 291,
+"static": "rooster"
+},
+"root-vegetable": {
+"cp": "1fadc",
+"tags": [
+"beet",
+"turnip"
+],
+"cat": "Food and drink",
+"pop": 231,
+"static": "root-vegetable"
+},
+"rose": {
+"cp": "1f339",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 370,
+"static": "rose"
+},
+"rugby-football": {
+"cp": "1f3c9",
+"tags": [],
+"cat": "Activities and events",
+"pop": 140,
+"static": "rugby-football"
+},
+"running-shoe": {
+"cp": "1f45f",
+"tags": [],
+"cat": "Objects",
+"pop": 75,
+"static": "running-shoe"
+},
+"sad": {
+"cp": "1f61e",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 818,
+"static": "sad"
+},
+"sagittarius": {
+"cp": "2650",
+"tags": [],
+"cat": "Symbols",
+"pop": 37,
+"static": "sagittarius"
+},
+"sailboat": {
+"cp": "26f5",
+"tags": [],
+"cat": "Travel and places",
+"pop": 170,
+"static": "sailboat"
+},
+"salt": {
+"cp": "1f9c2",
+"tags": [],
+"cat": "Food and drink",
+"pop": 203,
+"static": "salt"
+},
+"salute": {
+"cp": "1fae1",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 836,
+"static": "salute"
+},
+"saxophone": {
+"cp": "1f3b7",
+"tags": [],
+"cat": "Activities and events",
+"pop": 111,
+"static": "saxophone"
+},
+"scared": {
+"cp": "1f628",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 808,
+"static": "scared"
+},
+"scissors": {
+"cp": "2702_fe0f",
+"tags": [],
+"cat": "Objects",
+"pop": 66,
+"static": "scissors"
+},
+"scorpio": {
+"cp": "264f",
+"tags": [],
+"cat": "Symbols",
+"pop": 38,
+"static": "scorpio"
+},
+"scorpion": {
+"cp": "1f982",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 267,
+"static": "scorpion"
+},
+"scream-cat": {
+"cp": "1f640",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 751,
+"static": "scream-cat"
+},
+"screaming": {
+"cp": "1f631",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 828,
+"static": "screaming"
+},
+"scrunched-eyes": {
+"cp": "1f623",
+"tags": [
+"persevering"
+],
+"cat": "Smileys and emotions",
+"pop": 799,
+"static": "scrunched-eyes"
+},
+"scrunched-mouth": {
+"cp": "1f616",
+"tags": [
+"confounded",
+"zigzag-mouth"
+],
+"cat": "Smileys and emotions",
+"pop": 800,
+"static": "scrunched-mouth"
+},
+"seal": {
+"cp": "1f9ad",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 279,
+"static": "seal"
+},
+"see-no-evil-monkey": {
+"cp": "1f648",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 748,
+"static": "see-no-evil-monkey"
+},
+"selfie": {
+"cp": "1f933",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 423,
+"static": "selfie"
+},
+"service-dog": {
+"cp": "1f415_200d_1f9ba",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 310,
+"static": "service-dog"
+},
+"shaking-face": {
+"cp": "1fae8",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 794,
+"static": "shaking-face"
+},
+"shark": {
+"cp": "1f988",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 278,
+"static": "shark"
+},
+"shopping-cart": {
+"cp": "1f6d2",
+"tags": [],
+"cat": "Objects",
+"pop": 85,
+"static": "shopping-cart"
+},
+"shovel": {
+"cp": "1fa8f",
+"tags": [
+"dig"
+],
+"cat": "Objects",
+"pop": 71,
+"static": "shovel"
+},
+"shushing-face": {
+"cp": "1f92b",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 834,
+"static": "shushing-face"
+},
+"sick": {
+"cp": "1f922",
+"tags": [
+"nauseated"
+],
+"cat": "Smileys and emotions",
+"pop": 790,
+"static": "sick"
+},
+"silver-medal": {
+"cp": "1f948",
+"tags": [
+"2nd-place-medal"
+],
+"cat": "Activities and events",
+"pop": 147,
+"static": "silver-medal"
+},
+"skateboard": {
+"cp": "1f6f9",
+"tags": [],
+"cat": "Activities and events",
+"pop": 129,
+"static": "skateboard"
+},
+"skis": {
+"cp": "1f3bf",
+"tags": [],
+"cat": "Activities and events",
+"pop": 133,
+"static": "skis"
+},
+"skull": {
+"cp": "1f480",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 769,
+"static": "skull"
+},
+"sleep": {
+"cp": "1f634",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 787,
+"static": "sleep"
+},
+"sleepy": {
+"cp": "1f62a",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 786,
+"static": "sleepy"
+},
+"slightly-frowning": {
+"cp": "1f615",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 810,
+"static": "slightly-frowning"
+},
+"slightly-happy": {
+"cp": "1f642",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 861,
+"static": "slightly-happy"
+},
+"slot-machine": {
+"cp": "1f3b0",
+"tags": [],
+"cat": "Activities and events",
+"pop": 116,
+"static": "slot-machine"
+},
+"sloth": {
+"cp": "1f9a5",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 304,
+"static": "sloth"
+},
+"smile": {
+"cp": "1f600",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 881,
+"static": "smile"
+},
+"smile-cat": {
+"cp": "1f638",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 756,
+"static": "smile-cat"
+},
+"smile-with-big-eyes": {
+"cp": "1f603",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 880,
+"static": "smile-with-big-eyes"
+},
+"smiley-cat": {
+"cp": "1f63a",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 757,
+"static": "smiley-cat"
+},
+"smiling-eyes-with-hand-over-mouth": {
+"cp": "1f92d",
+"tags": [
+"chuckling"
+],
+"cat": "Smileys and emotions",
+"pop": 832,
+"static": "smiling-eyes-with-hand-over-mouth"
+},
+"smirk": {
+"cp": "1f60f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 853,
+"static": "smirk"
+},
+"smirk-cat": {
+"cp": "1f63c",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 753,
+"static": "smirk-cat"
+},
+"snail": {
+"cp": "1f40c",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 265,
+"static": "snail"
+},
+"snake": {
+"cp": "1f40d",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 317,
+"static": "snake"
+},
+"sneeze": {
+"cp": "1f927",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 785,
+"static": "sneeze"
+},
+"snowflake": {
+"cp": "2744_fe0f",
+"tags": [
+"winter",
+"cold"
+],
+"cat": "Animals and nature",
+"pop": 345,
+"static": "snowflake"
+},
+"snowman": {
+"cp": "26c4",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 765,
+"static": "snowman"
+},
+"snowman-with-snow": {
+"cp": "2603_fe0f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 766,
+"static": "snowman-with-snow"
+},
+"soccer-ball": {
+"cp": "26bd",
+"tags": [],
+"cat": "Activities and events",
+"pop": 144,
+"static": "soccer-ball"
+},
+"socks": {
+"cp": "1f9e6",
+"tags": [],
+"cat": "Objects",
+"pop": 82,
+"static": "socks"
+},
+"soft-ice-cream": {
+"cp": "1f366",
+"tags": [],
+"cat": "Food and drink",
+"pop": 207,
+"static": "soft-ice-cream"
+},
+"softball": {
+"cp": "1f94e",
+"tags": [],
+"cat": "Activities and events",
+"pop": 142,
+"static": "softball"
+},
+"sos": {
+"cp": "1f198",
+"tags": [],
+"cat": "Symbols",
+"pop": 25,
+"static": "sos"
+},
+"spade": {
+"cp": "2660_fe0f",
+"tags": [],
+"cat": "Symbols",
+"pop": 46,
+"static": "spade"
+},
+"spaghetti": {
+"cp": "1f35d",
+"tags": [],
+"cat": "Food and drink",
+"pop": 213,
+"static": "spaghetti"
+},
+"sparkles": {
+"cp": "2728",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 743,
+"static": "sparkles"
+},
+"sparkling-heart": {
+"cp": "1f496",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 720,
+"static": "sparkling-heart"
+},
+"speak-no-evil-monkey": {
+"cp": "1f64a",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 746,
+"static": "speak-no-evil-monkey"
+},
+"speaking-head": {
+"cp": "1f5e3_fe0f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 706,
+"static": "speaking-head"
+},
+"speech-bubble": {
+"cp": "1f4ac",
+"tags": [],
+"cat": "Symbols",
+"pop": 31,
+"static": "speech-bubble"
+},
+"spider": {
+"cp": "1f577_fe0f",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 266,
+"static": "spider"
+},
+"splatter": {
+"cp": "1fadf",
+"tags": [],
+"cat": "Activities and events",
+"pop": 112,
+"static": "splatter"
+},
+"squinting-tongue": {
+"cp": "1f61d",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 849,
+"static": "squinting-tongue"
+},
+"star": {
+"cp": "2b50",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 745,
+"static": "star"
+},
+"star-struck": {
+"cp": "1f929",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 865,
+"static": "star-struck"
+},
+"steaming-bowl": {
+"cp": "1f35c",
+"tags": [],
+"cat": "Food and drink",
+"pop": 211,
+"static": "steaming-bowl"
+},
+"stethoscope": {
+"cp": "1fa7a",
+"tags": [],
+"cat": "Objects",
+"pop": 73,
+"static": "stethoscope"
+},
+"stop-sign": {
+"cp": "1f6d1",
+"tags": [],
+"cat": "Travel and places",
+"pop": 186,
+"static": "stop-sign"
+},
+"strawberry": {
+"cp": "1f353",
+"tags": [],
+"cat": "Food and drink",
+"pop": 253,
+"static": "strawberry"
+},
+"stuck-out-tongue": {
+"cp": "1f61b",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 850,
+"static": "stuck-out-tongue"
+},
+"sun-with-face": {
+"cp": "1f31e",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 760,
+"static": "sun-with-face"
+},
+"sunglasses-face": {
+"cp": "1f60e",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 776,
+"static": "sunglasses-face"
+},
+"sunrise": {
+"cp": "1f305",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 349,
+"static": "sunrise"
+},
+"sunrise-over-mountains": {
+"cp": "1f304",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 348,
+"static": "sunrise-over-mountains"
+},
+"sunset": {
+"cp": "1f307",
+"tags": [],
+"cat": "Travel and places",
+"pop": 156,
+"static": "sunset"
+},
+"surprised": {
+"cp": "1f62f",
+"tags": [
+"hushed"
+],
+"cat": "Smileys and emotions",
+"pop": 804,
+"static": "surprised"
+},
+"sweat": {
+"cp": "1f613",
+"tags": [
+"downcast"
+],
+"cat": "Smileys and emotions",
+"pop": 817,
+"static": "sweat"
+},
+"t-rex": {
+"cp": "1f996",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 321,
+"static": "t-rex"
+},
+"taco": {
+"cp": "1f32e",
+"tags": [],
+"cat": "Food and drink",
+"pop": 215,
+"static": "taco"
+},
+"tangerine": {
+"cp": "1f34a",
+"tags": [
+"orange",
+"mandarin"
+],
+"cat": "Food and drink",
+"pop": 248,
+"static": "tangerine"
+},
+"taurus": {
+"cp": "2649",
+"tags": [],
+"cat": "Symbols",
+"pop": 44,
+"static": "taurus"
+},
+"taxi": {
+"cp": "1f695",
+"tags": [],
+"cat": "Travel and places",
+"pop": 173,
+"static": "taxi"
+},
+"teacup-without-handle": {
+"cp": "1f375",
+"tags": [],
+"cat": "Food and drink",
+"pop": 198,
+"static": "teacup-without-handle"
+},
+"teapot": {
+"cp": "1fad6",
+"tags": [],
+"cat": "Food and drink",
+"pop": 196,
+"static": "teapot"
+},
+"television": {
+"cp": "1f4fa",
+"tags": [],
+"cat": "Activities and events",
+"pop": 102,
+"static": "television"
+},
+"tennis": {
+"cp": "1f3be",
+"tags": [],
+"cat": "Activities and events",
+"pop": 139,
+"static": "tennis"
+},
+"thermometer": {
+"cp": "1f321_fe0f",
+"tags": [],
+"cat": "Objects",
+"pop": 74,
+"static": "thermometer"
+},
+"thermometer-face": {
+"cp": "1f912",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 784,
+"static": "thermometer-face"
+},
+"thinking-face": {
+"cp": "1f914",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 835,
+"static": "thinking-face"
+},
+"thumbs-down": {
+"cp": "1f44e",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 645,
+"static": "thumbs-down"
+},
+"thumbs-up": {
+"cp": "1f44d",
+"tags": [
+"+1"
+],
+"cat": "Smileys and emotions",
+"pop": 651,
+"static": "thumbs-up"
+},
+"tiger": {
+"cp": "1f405",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 302,
+"static": "tiger"
+},
+"tired": {
+"cp": "1fae9",
+"tags": [
+"bags-under-eyes"
+],
+"cat": "Smileys and emotions",
+"pop": 788,
+"static": "tired"
+},
+"tomato": {
+"cp": "1f345",
+"tags": [],
+"cat": "Food and drink",
+"pop": 250,
+"static": "tomato"
+},
+"tornado": {
+"cp": "1f32a_fe0f",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 343,
+"static": "tornado"
+},
+"tractor": {
+"cp": "1f69c",
+"tags": [],
+"cat": "Travel and places",
+"pop": 175,
+"static": "tractor"
+},
+"trade-mark": {
+"cp": "2122_fe0f",
+"tags": [],
+"cat": "Symbols",
+"pop": 5,
+"static": "trade-mark"
+},
+"treasure": {
+"cp": "1fa8e",
+"tags": [],
+"cat": "Objects",
+"pop": 90,
+"static": "treasure"
+},
+"triangular-flag": {
+"cp": "1f6a9",
+"tags": [],
+"cat": "Flags",
+"pop": 3,
+"static": "triangular-flag"
+},
+"triumph": {
+"cp": "1f624",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 822,
+"static": "triumph"
+},
+"trombone": {
+"cp": "1fa8a",
+"tags": [],
+"cat": "Activities and events",
+"pop": 109,
+"static": "trombone"
+},
+"trophy": {
+"cp": "1f3c6",
+"tags": [],
+"cat": "Activities and events",
+"pop": 145,
+"static": "trophy"
+},
+"tropical-drink": {
+"cp": "1f379",
+"tags": [],
+"cat": "Food and drink",
+"pop": 189,
+"static": "tropical-drink"
+},
+"trumpet": {
+"cp": "1f3ba",
+"tags": [],
+"cat": "Activities and events",
+"pop": 110,
+"static": "trumpet"
+},
+"tulip": {
+"cp": "1f337",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 368,
+"static": "tulip"
+},
+"turtle": {
+"cp": "1f422",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 319,
+"static": "turtle"
+},
+"two-hearts": {
+"cp": "1f495",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 716,
+"static": "two-hearts"
+},
+"umbrella": {
+"cp": "2602_fe0f",
+"tags": [],
+"cat": "Objects",
+"pop": 77,
+"static": "umbrella"
+},
+"unamused": {
+"cp": "1f612",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 825,
+"static": "unamused"
+},
+"unicorn": {
+"cp": "1f984",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 324,
+"static": "unicorn"
+},
+"up": {
+"cp": "1f199",
+"tags": [],
+"cat": "Symbols",
+"pop": 16,
+"static": "up"
+},
+"upside-down-face": {
+"cp": "1f643",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 862,
+"static": "upside-down-face"
+},
+"vertical-traffic-light": {
+"cp": "1f6a6",
+"tags": [],
+"cat": "Travel and places",
+"pop": 180,
+"static": "vertical-traffic-light"
+},
+"victory": {
+"cp": "270c_fe0f",
+"tags": [
+"v",
+"peace-hand"
+],
+"cat": "Smileys and emotions",
+"pop": 513,
+"static": "victory"
+},
+"violin": {
+"cp": "1f3bb",
+"tags": [],
+"cat": "Activities and events",
+"pop": 106,
+"static": "violin"
+},
+"virgo": {
+"cp": "264d",
+"tags": [],
+"cat": "Symbols",
+"pop": 40,
+"static": "virgo"
+},
+"volcano": {
+"cp": "1f30b",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 351,
+"static": "volcano"
+},
+"vomit": {
+"cp": "1f92e",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 789,
+"static": "vomit"
+},
+"vulcan": {
+"cp": "1f596",
+"tags": [
+"prosper",
+"spock"
+],
+"cat": "Smileys and emotions",
+"pop": 531,
+"static": "vulcan"
+},
+"wand": {
+"cp": "1fa84",
+"tags": [],
+"cat": "Activities and events",
+"pop": 115,
+"static": "wand"
+},
+"warm-smile": {
+"cp": "263a_fe0f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 857,
+"static": "warm-smile"
+},
+"warning": {
+"cp": "26a0_fe0f",
+"tags": [],
+"cat": "Symbols",
+"pop": 20,
+"static": "warning"
+},
+"wastebasket": {
+"cp": "1f5d1_fe0f",
+"tags": [],
+"cat": "Objects",
+"pop": 60,
+"static": "wastebasket"
+},
+"watermelon": {
+"cp": "1f349",
+"tags": [],
+"cat": "Food and drink",
+"pop": 249,
+"static": "watermelon"
+},
+"wave": {
+"cp": "1f44b",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 555,
+"static": "wave"
+},
+"weary": {
+"cp": "1f629",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 798,
+"static": "weary"
+},
+"whale": {
+"cp": "1f433",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 275,
+"static": "whale"
+},
+"white-flag": {
+"cp": "1f3f3_fe0f",
+"tags": [],
+"cat": "Flags",
+"pop": 1,
+"static": "white-flag"
+},
+"white-heart": {
+"cp": "1f90d",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 724,
+"static": "white-heart"
+},
+"wilted-flower": {
+"cp": "1f940",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 369,
+"static": "wilted-flower"
+},
+"wind-face": {
+"cp": "1f32c_fe0f",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 346,
+"static": "wind-face"
+},
+"wine-glass": {
+"cp": "1f377",
+"tags": [],
+"cat": "Food and drink",
+"pop": 191,
+"static": "wine-glass"
+},
+"wink": {
+"cp": "1f609",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 872,
+"static": "wink"
+},
+"winky-tongue": {
+"cp": "1f61c",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 848,
+"static": "winky-tongue"
+},
+"wolf": {
+"cp": "1f43a",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 329,
+"static": "wolf"
+},
+"woozy": {
+"cp": "1f974",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 793,
+"static": "woozy"
+},
+"worm": {
+"cp": "1fab1",
+"tags": [],
+"cat": "Animals and nature",
+"pop": 255,
+"static": "worm"
+},
+"worried": {
+"cp": "1f61f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 816,
+"static": "worried"
+},
+"wrapped-gift": {
+"cp": "1f381",
+"tags": [],
+"cat": "Activities and events",
+"pop": 153,
+"static": "wrapped-gift"
+},
+"writing-hand": {
+"cp": "270d_fe0f",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 429,
+"static": "writing-hand"
+},
+"x-eyes": {
+"cp": "1f635",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 796,
+"static": "x-eyes"
+},
+"yawn": {
+"cp": "1f971",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 831,
+"static": "yawn"
+},
+"yellow-heart": {
+"cp": "1f49b",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 732,
+"static": "yellow-heart"
+},
+"yin-yang": {
+"cp": "262f_fe0f",
+"tags": [],
+"cat": "Symbols",
+"pop": 11,
+"static": "yin-yang"
+},
+"yum": {
+"cp": "1f60b",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 851,
+"static": "yum"
+},
+"zany-face": {
+"cp": "1f92a",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 847,
+"static": "zany-face"
+},
+"zipper-face": {
+"cp": "1f910",
+"tags": [],
+"cat": "Smileys and emotions",
+"pop": 837,
+"static": "zipper-face"
+}
+}

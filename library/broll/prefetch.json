@@ -1,0 +1,20 @@
+{
+ "5739dc90be95": {
+  "idea": "FOLLOW-UP (best performer 12–14 Nov: \"Flags That Break the Rules\", 51 views in 2 days, about 3× the channel's normal dai",
+  "queries": [
+   "earth from space",
+   "norwegian fjord aerial",
+   "serengeti savannah landscape"
+  ],
+  "by": "gemini/gemini-3.6-flash"
+ },
+ "8c9de2deaab9": {
+  "idea": "FOLLOW-UP (same flags theme): The Union Jack: Evolution of the World's Most Copied Flag (1606–2026): `frames` of each ve",
+  "queries": [
+   "london skyline aerial",
+   "sydney harbour aerial",
+   "canadian rocky mountains"
+  ],
+  "by": "gemini/gemini-3.6-flash"
+ }
+}
