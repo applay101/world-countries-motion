@@ -1,0 +1,128 @@
+[
+ {
+  "repo": "remotion-dev/remotion",
+  "label": "Remotion (the video engine)",
+  "version": "v4.0.548",
+  "date": "2026-11-30",
+  "url": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.548",
+  "new": false,
+  "first_seen": true
+ },
+ {
+  "repo": "airbnb/lottie-web",
+  "label": "Lottie (animated icons)",
+  "version": "bede03d",
+  "date": "2024-11-19",
+  "url": "https://github.com/airbnb/lottie-web/commit/bede03d25d232826e0c9dca1733d542d8a7754fb",
+  "new": false,
+  "first_seen": true
+ },
+ {
+  "repo": "greensock/GSAP",
+  "label": "GSAP (animation)",
+  "version": "5e6c35f",
+  "date": "2026-11-04",
+  "url": "https://github.com/greensock/GSAP/commit/5e6c35ff8eedea12d4f229129def635277d8b0f2",
+  "new": false,
+  "first_seen": true
+ },
+ {
+  "repo": "mrdoob/three.js",
+  "label": "Three.js (3D)",
+  "version": "r187",
+  "date": "2026-10-30",
+  "url": "https://github.com/mrdoob/three.js/releases/tag/r187",
+  "new": false,
+  "first_seen": true
+ },
+ {
+  "repo": "SYSTRAN/faster-whisper",
+  "label": "faster-whisper (subtitles)",
+  "version": "v1.2.1",
+  "date": "2025-10-31",
+  "url": "https://github.com/SYSTRAN/faster-whisper/releases/tag/v1.2.1",
+  "new": false,
+  "first_seen": true
+ },
+ {
+  "repo": "m-bain/whisperX",
+  "label": "WhisperX (word-timed subtitles)",
+  "version": "v3.8.6",
+  "date": "2026-05-25",
+  "url": "https://github.com/m-bain/whisperX/releases/tag/v3.8.6",
+  "new": false,
+  "first_seen": true
+ },
+ {
+  "repo": "WyattBlue/auto-editor",
+  "label": "auto-editor (silence trimming)",
+  "version": "31.11.0",
+  "date": "2026-11-28",
+  "url": "https://github.com/WyattBlue/auto-editor/releases/tag/31.11.0",
+  "new": false,
+  "first_seen": true
+ },
+ {
+  "repo": "thewh1teagle/kokoro-onnx",
+  "label": "Kokoro TTS (narration)",
+  "version": "model-files-v1.1",
+  "date": "2025-03-01",
+  "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.1",
+  "new": false,
+  "first_seen": true
+ },
+ {
+  "repo": "danielgatis/rembg",
+  "label": "rembg (sticker cut-out)",
+  "version": "v2.0.88",
+  "date": "2026-11-24",
+  "url": "https://github.com/danielgatis/rembg/releases/tag/v2.0.88",
+  "new": false,
+  "first_seen": true
+ },
+ {
+  "repo": "Lightricks/LTX-Video",
+  "label": "LTX-Video (open video model)",
+  "version": "50f0aef",
+  "date": "2026-11-02",
+  "url": "https://github.com/Lightricks/LTX-Video/commit/50f0aef1297574a4b29acbdb874e3a363a6d5f2e",
+  "new": false,
+  "first_seen": true
+ },
+ {
+  "repo": "Wan-Video/Wan2.2",
+  "label": "Wan (open video model)",
+  "version": "1ea34ff",
+  "date": "2026-09-21",
+  "url": "https://github.com/Wan-Video/Wan2.2/commit/1ea34ff48f87168174e12956e200b1d908b1c5ff",
+  "new": false,
+  "first_seen": true
+ },
+ {
+  "repo": "black-forest-labs/flux",
+  "label": "FLUX (open image model)",
+  "version": "802fb47",
+  "date": "2025-07-31",
+  "url": "https://github.com/black-forest-labs/flux/commit/802fb4713906133fcbd0d8dc5351620ca4773036",
+  "new": false,
+  "first_seen": true
+ },
+ {
+  "repo": "pollinations/pollinations",
+  "label": "Pollinations (free image/video API)",
+  "version": "9e54c1e",
+  "date": "2026-12-04",
+  "url": "https://github.com/pollinations/pollinations/commit/9e54c1e6a6059d8f099d8bc57b8af7a9da61b9f2",
+  "new": false,
+  "first_seen": true
+ },
+ {
+  "repo": "mnfst/awesome-free-llm-apis",
+  "label": "Awesome Free LLM APIs (free model list)",
+  "version": "e13062e",
+  "date": "2026-12-04",
+  "url": "https://github.com/mnfst/awesome-free-llm-apis/commit/e13062e5be4baa4fb2a54211c451373402ccc734",
+  "new": false,
+  "first_seen": true
+ }
+]

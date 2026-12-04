@@ -1,0 +1,27 @@
+{
+ "tools": {
+  "remotion-dev/remotion": "v4.0.548",
+  "airbnb/lottie-web": "bede03d",
+  "greensock/GSAP": "5e6c35f",
+  "mrdoob/three.js": "r187",
+  "SYSTRAN/faster-whisper": "v1.2.1",
+  "m-bain/whisperX": "v3.8.6",
+  "WyattBlue/auto-editor": "31.11.0",
+  "thewh1teagle/kokoro-onnx": "model-files-v1.1",
+  "danielgatis/rembg": "v2.0.88",
+  "Lightricks/LTX-Video": "50f0aef",
+  "Wan-Video/Wan2.2": "1ea34ff",
+  "black-forest-labs/flux": "802fb47",
+  "pollinations/pollinations": "9e54c1e",
+  "mnfst/awesome-free-llm-apis": "e13062e"
+ },
+ "counts": {
+  "stickers": 1445,
+  "broll": 3,
+  "anim": 0,
+  "fluent3d": 1595,
+  "captioned": 0,
+  "ideas_with_footage": 0
+ },
+ "last_report": "2026-12-04"
+}
