@@ -240,7 +240,7 @@ export const MapLayer: React.FC<{ t: number; seg: Seg; segIdx: number; view?: Vi
   });
   // areas: territories made of modern countries, e.g. an empire's approximate extent
   const areaEls: React.ReactNode[] = [];
-  let areaList = (sc.areas as { ids: string[]; label?: string; cue?: string; color?: string; labelAt?: [number, number] }[] | undefined) ?? [];
+  let areaList = (sc.areas as { ids?: string[]; geo?: any[]; label?: string; cue?: string; color?: string; labelAt?: [number, number] }[] | undefined) ?? [];
   let frameAt = -1;
   if (sc.frames) { const fr = sc.frames as [string, any[], string?][]; const n = fr.length;
     const times = fr.map((f, k) => (f[2] ? spokenAt(seg, f[2]) : null) ?? seg.start + 0.4 + (k * (seg.end - seg.start - 0.8)) / Math.max(1, n));
@@ -248,7 +248,7 @@ export const MapLayer: React.FC<{ t: number; seg: Seg; segIdx: number; view?: Vi
   areaList.forEach((a, ai, arr) => {
     const c = frameAt >= 0 ? frameAt : cue(seg, a.cue ?? a.label ?? '', ai, arr.length); const p = pr(t, c - 0.1, frameAt >= 0 ? 0.6 : 1.6, eOut) * vis;
     if (p <= 0) return;
-    const col = a.color ?? GOLD; const fs = FEATS.filter((f) => a.ids.includes(String(f.id).padStart(3, '0')));
+    const col = a.color ?? GOLD; const fs = a.geo ? a.geo : FEATS.filter((f) => (a.ids ?? []).includes(String(f.id).padStart(3, '0')));
     let big: any = null, bigA = -1;
     fs.forEach((f) => { const ar = path.area(f); if (ar > bigA) { bigA = ar; big = f; } });
     areaEls.push(<g key={'a' + ai}>

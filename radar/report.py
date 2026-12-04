@@ -12,7 +12,12 @@ def counts():
     cat = J('library', 'catalog.json') or {}
     return {'stickers': stk, 'broll': len(J('library', 'broll', 'index.json') or []),
             'anim': len(J('library', 'animated-emoji', 'index.json') or {}), 'fluent3d': len(J('library', 'fluent-3d', 'index.json') or []),
-            'captioned': len(cat), 'ideas_with_footage': len(J('library', 'broll', 'prefetch.json') or {})}
+            'captioned': len(cat), 'ideas_with_footage': len(J('library', 'broll', 'prefetch.json') or {}),
+            'pictures': sum(1 for e in (J('library', 'broll', 'index.json') or []) if e.get('kind') == 'picture'),
+            'sfx': sum(1 for e in (J('library', 'audio', 'index.json') or []) if e['kind'] == 'sfx'),
+            'music': sum(1 for e in (J('library', 'audio', 'index.json') or []) if e['kind'] == 'music'),
+            'models': len(J('library', 'models', 'index.json') or {}),
+            'facts': len((J('library', 'facts', 'countries.json') or {}).get('countries', {}))}
 
 
 def fa(n):
@@ -28,6 +33,9 @@ def main():
          f"- استیکر: **{fa(now['stickers'])}**{d('stickers')}",
          f"- فیلم واقعی (b-roll): **{fa(now['broll'])}** کلیپ{d('broll')}، برای {fa(now['ideas_with_footage'])} ایده‌ی صف از قبل آماده",
          f"- ایموجی متحرک: **{fa(now['anim'])}**{d('anim')} · آیکون سه‌بعدی: {fa(now['fluent3d'])}",
+         f"- تصویر آزاد تاریخی (نقاشی، نقشه‌ی قدیمی): **{fa(now['pictures'])}**{d('pictures')}",
+         f"- افکت صوتی: **{fa(now['sfx'])}**{d('sfx')} · موزیک: **{fa(now['music'])}**{d('music')}",
+         f"- مدل سه‌بعدی: **{fa(now['models'])}**{d('models')} · آمار رسمی: **{fa(now['facts'])}** کشور",
          f"- توضیح‌دار برای جستجو: **{fa(now['captioned'])}**{d('captioned')} (جستجو: `python3 pipeline/find_asset.py \"...\"`)"]
     st = J('free_llm', 'status.json') or {}
     if st:

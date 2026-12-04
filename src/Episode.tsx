@@ -8,6 +8,7 @@ import { FlagIntro, HookIntro } from './scenes/Intros';
 import { MapLayer } from './scenes/MapLayer';
 import { Morph } from './scenes/Morph';
 import { Footage } from './scenes/Footage';
+import { Model3D } from './scenes/Model3D';
 import { Globe, usePreload, DustLayer } from './scenes/Three';
 import { ChapterHero, LightSweep, Progress, shake } from './scenes/Fx';
 import { Stats, BigChips, Timeline, Cards, BigNum, Bars, Outro, Captions, Chapter, Steps, Checklist, Era, Split, Journey, Race } from './scenes/Panels';
@@ -195,6 +196,7 @@ export const Episode: React.FC = () => {
             {ty === 'crowd' ? <Crowd t={t} seg={s} i={k} /> : null}
             {ty === 'morph' ? <Morph t={t} seg={s} i={k} /> : null}
             {ty === 'footage' ? <Footage t={t} seg={s} i={k} /> : null}
+            {ty === 'model' ? <Model3D t={t} seg={s} i={k} /> : null}
             {s.scene.frames ? <YearTicker t={t} seg={s} i={k} /> : null}
             <Chapter t={t} seg={s} i={k} />
           </React.Fragment>

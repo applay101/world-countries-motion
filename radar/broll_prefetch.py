@@ -20,8 +20,10 @@ PROMPT = """You plan stock-footage (b-roll) searches for a world geography / his
 For each video idea below, give 2 or 3 search queries for REAL filmed footage on Pixabay/Pexels/NASA that would look great
 between animated maps. Rules: 2-4 words each, concrete and filmable (a city skyline, a landscape, a landmark, a market,
 a coastline, Earth from space), English, no people's names, no logos, no flags, no text, no news events, no war footage.
-Prefer iconic places of the countries the idea is about. Return JSON:
-{"ideas": [{"n": 1, "queries": ["...", "..."]}]}
+Prefer iconic places of the countries the idea is about.
+For history, culture, flags or empire ideas ALSO give 1-2 "pictures" searches for public-domain museum pictures
+(e.g. "Ottoman miniature painting", "antique world map", "Roman mosaic"); give [] for other ideas. Return JSON:
+{"ideas": [{"n": 1, "queries": ["...", "..."], "pictures": ["..."]}]}
 
 Ideas:
 """
@@ -52,16 +54,23 @@ def main():
     have_q = {e['query'].lower() for e in (json.load(open(INDEX)) if os.path.exists(INDEX) else [])}
     text = '\n'.join(f'{k + 1}. {re.sub(r"[(][^)]*[)]", "", i)[:400]}' for k, i in enumerate(todo))
     r = chat(PROMPT + text, task='write', want_json=True, max_tokens=1500, temperature=0.4)
-    plan = {int(x.get('n', k + 1)): [q.strip() for q in x.get('queries', []) if isinstance(q, str) and q.strip()]
-            for k, x in enumerate(r['json'].get('ideas', []))}
-    queries = []
+    plan, pics = {}, {}
+    for k, x in enumerate(r['json'].get('ideas', [])):
+        n = int(x.get('n', k + 1))
+        plan[n] = [q.strip() for q in x.get('queries', []) if isinstance(q, str) and q.strip()]
+        pics[n] = [q.strip() for q in x.get('pictures', []) if isinstance(q, str) and q.strip()][:2]
+    queries, pictures = [], []
     for k, idea in enumerate(todo):
+        pictures += pics.get(k + 1, [])
         qs = [q for q in plan.get(k + 1, [])[:3] if q.lower() not in have_q and 2 <= len(q.split()) <= 5]
-        log[key(idea)] = {'idea': idea[:120], 'queries': qs, 'by': f"{r['provider']}/{r['model']}"}
+        log[key(idea)] = {'idea': idea[:120], 'queries': qs, 'pictures': pics.get(k + 1, []), 'by': f"{r['provider']}/{r['model']}"}
         queries += qs
         print(f'idea {k + 1}: {idea[:70]}... -> {qs}')
     if queries and not a.dry:
         subprocess.run([sys.executable, os.path.join(ROOT, 'pipeline', 'fetch_broll.py'), *queries, '--count', str(a.clips)], check=False)
+    if pictures and not a.dry:
+        print('pictures:', pictures)
+        subprocess.run([sys.executable, os.path.join(ROOT, 'pipeline', 'fetch_images.py'), *pictures, '--count', '3'], check=False)
     if not a.dry:
         json.dump(log, open(LOG, 'w'), indent=1, ensure_ascii=False)
 

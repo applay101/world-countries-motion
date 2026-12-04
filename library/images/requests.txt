@@ -1,0 +1,11 @@
+# Public-domain pictures for history episodes: one search per line, optional "| count" (max 8).
+# The nightly "Library grows" job turns each into Ken Burns clips (Met, Art Institute of Chicago, Wikimedia Commons; CC0 / PD / CC BY only).
+antique world map | 6
+old map of Europe | 4
+Roman Empire map | 4
+Ottoman Empire painting | 4
+Chinese imperial painting | 4
+Silk Road caravan | 3
+medieval castle painting | 3
+sailing ship painting | 4
+old flags painting | 3

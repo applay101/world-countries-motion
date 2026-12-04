@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['radar/.grow']
+    paths: ['radar/.grow', 'library/images/requests.txt']
 
 permissions:
   contents: write
@@ -24,7 +24,7 @@ concurrency:
 jobs:
   grow:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -53,6 +53,18 @@ jobs:
           ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
           GONKA_API_KEY: ${{ secrets.GONKA_API_KEY }}
         run: python3 radar/broll_prefetch.py --ideas 2 --clips 3 || echo "prefetch failed"
+      - name: Public-domain pictures
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 pipeline/fetch_images.py --file library/images/requests.txt || echo "pictures failed"
+      - name: Sound effects and music
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 radar/fetch_audio.py 2 || echo "audio failed"
+      - name: 3D models
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 radar/fetch_models.py || echo "models failed"
       - name: Describe new stickers and clips
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

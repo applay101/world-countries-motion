@@ -20,8 +20,10 @@ BROLL = os.path.join(ROOT, 'library', 'broll', 'index.json')
 
 ASK = ("These are numbered images from the media library of a world geography and history YouTube channel. "
        "For EACH image give a precise caption of what it shows (max 12 words: object, colours, era or style, country if obvious) "
-       "and 4-8 lowercase search tags (synonyms people would type). Never guess names of real people. Return JSON: "
-       '{"items": [{"k": 1, "caption": "...", "tags": ["...", "..."]}]}')
+       "and 4-8 lowercase search tags (synonyms people would type), and a quality score 1-5 for use in a polished video "
+       "(5 = sharp, well composed, beautiful; 3 = usable; 1 = blurry, ugly, watermark, burned-in text or logo, mostly empty) with short flags "
+       "like \"watermark\", \"text\", \"blurry\", \"dark\", \"logo\". Never guess names of real people. Return JSON: "
+       '{"items": [{"k": 1, "caption": "...", "tags": ["...", "..."], "quality": 4, "flags": []}]}')
 
 
 def jpeg_data_url(raw, max_side=384):
@@ -37,13 +39,15 @@ def jpeg_data_url(raw, max_side=384):
 
 def todo_items(cat):
     items = []
+    redo = lambda iid: iid not in cat or cat[iid].get('quality') is None  # new, or captioned before quality scores existed
     for f in sorted(os.listdir(STK)):
-        if f.endswith('.png') and 'lib:' + f[:-4] not in cat:
+        if f.endswith('.png') and redo('lib:' + f[:-4]):
             items.append(('lib:' + f[:-4], 'sticker', lambda f=f: open(os.path.join(STK, f), 'rb').read(), f[:-4].rsplit('-', 1)[0]))
     for e in (json.load(open(BROLL)) if os.path.exists(BROLL) else []):
-        if 'broll:' + e['id'] not in cat:
+        if redo('broll:' + e['id']):
             url = e['url'].replace('.mp4', '.jpg')
             items.append(('broll:' + e['id'], 'broll', lambda url=url: urllib.request.urlopen(url, timeout=60).read(), e.get('query', '')))
+    items.sort(key=lambda it: it[0] in cat)  # brand-new items first, re-scores after
     return items
 
 
@@ -83,7 +87,9 @@ def main():
             x = got.get(k)
             if x and x.get('caption'):
                 cat[iid] = {'kind': kind, 'caption': str(x['caption'])[:140],
-                            'tags': [str(t).lower()[:30] for t in (x.get('tags') or [])][:10], 'by': r['provider']}
+                            'tags': [str(t).lower()[:30] for t in (x.get('tags') or [])][:10], 'by': r['provider'],
+                            'quality': int(x['quality']) if str(x.get('quality', '')).isdigit() else None,
+                            'flags': [str(f).lower()[:20] for f in (x.get('flags') or [])][:5]}
                 done += 1
         json.dump(cat, open(CAT, 'w'), indent=0, ensure_ascii=False, sort_keys=True)
         print(f"batch {s // a.batch + 1}: {len(got)} captions by {r['provider']}/{r['model']}")

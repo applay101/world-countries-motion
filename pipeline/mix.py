@@ -115,12 +115,69 @@ def spanish_groove(D):
 
 MUSIC = {'spanish_guitar': spanish_groove, 'spanish_gentle': spanish_guitar, 'ambient': ambient, 'pulse': pulse}
 
+# ---------------- sound library (library/audio, CC0 / CC BY from Openverse) ----------------
+_AIDX = os.path.join(ROOT, 'library', 'audio', 'index.json')
+AUDIO = json.load(open(_AIDX)) if os.path.exists(_AIDX) else []
+CREDITS = []
+
+
+def lib_audio(e):
+    """Download (once) and decode a library sound to float32 stereo at SR."""
+    import subprocess, urllib.request
+    d = os.path.join(ROOT, 'build', 'audio_lib'); os.makedirs(d, exist_ok=True)
+    f = os.path.join(d, e['file'])
+    if not os.path.exists(f): urllib.request.urlretrieve(e['url'], f)
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
+    if e.get('credit') and e['credit'] not in CREDITS: CREDITS.append(e['credit'])
+    return np.frombuffer(raw, dtype=np.float32).reshape(-1, 2).astype(np.float64)
+
+
+def lib_music(spec, D):
+    """music "lib:<id>" or "lib:mood:<mood>": a real track, looped with a 3 s crossfade to cover the episode."""
+    key = spec[4:]
+    if key.startswith('mood:'):
+        pool = sorted([e for e in AUDIO if e['kind'] == 'music' and e.get('mood') == key[5:]], key=lambda e: e['id'])
+        e = pool[sum(map(ord, ep.get('id', ''))) % len(pool)] if pool else None
+    else:
+        e = next((x for x in AUDIO if x['id'] == key), None)
+    if not e: raise ValueError('no library music for ' + spec)
+    x = lib_audio(e); N = int((D + 4) * SR); X = int(3 * SR)
+    out = x.copy()
+    while len(out) < N:
+        fade = np.linspace(0, 1, X)[:, None]
+        out = np.concatenate([out[:-X], out[-X:] * (1 - fade) + x[:X] * fade, x[X:]])
+    print('music:', e['id'], '-', e.get('title'))
+    return out[:N]
+
+
+SFX_ROLE = {'whoosh': 'whoosh', 'whoosh_long': 'whoosh', 'swish': 'swish', 'impact': 'impact', 'boom': 'boom', 'hit': 'hit',
+            'pop_hi': 'pop', 'tick': 'tick', 'ding': 'ding', 'sparkle': 'sparkle'}
+_sfx_cache, _sfx_turn = {}, {}
+
+
+def sfx(name):
+    """A real library sample for this effect when the script says "sfx": "real" (rotating through the role), else the synth."""
+    role = SFX_ROLE.get(name)
+    pool = [e for e in AUDIO if e['kind'] == 'sfx' and e.get('role') == role] if ep.get('sfx') == 'real' and role else []
+    if pool:
+        k = _sfx_turn.get(role, 0); _sfx_turn[role] = k + 1; e = pool[k % len(pool)]
+        try:
+            if e['id'] not in _sfx_cache: _sfx_cache[e['id']] = lib_audio(e)
+            return _sfx_cache[e['id']]
+        except Exception as ex:
+            print('WARNING real sfx failed, synth used:', e['id'], ex)
+    return A.SFX[name]()
+
 if __name__ == '__main__':
     import soundfile as sf
     vo, vsr = sf.read(os.path.join(EP, 'build', 'voice.wav'), dtype='float32')
     vo = resample_poly(vo, SR, vsr).astype(np.float32)
     VO = np.zeros((n, 2)); L = min(len(vo), n); VO[:L] = vo[:L, None]
-    mus = MUSIC.get(ep.get('music', 'pulse'), pulse)(D)
+    spec = ep.get('music', 'pulse')
+    try:
+        mus = lib_music(spec, D) if str(spec).startswith('lib:') else MUSIC.get(spec, pulse)(D)
+    except Exception as ex:
+        print('WARNING library music failed, synth "pulse" used:', ex); mus = pulse(D)
     t = np.arange(n) / SR
     mus = mus[:n] * (np.clip(t / 1.5, 0, 1) * np.clip((D - t) / 1.5, 0, 1))[:, None]
 
@@ -147,7 +204,7 @@ if __name__ == '__main__':
     if sub: ev += [('pop_hi', sub - 0.1, 0.5), ('ding', sub + 0.2, 0.5)]
     fx = np.zeros((n, 2))
     for name, at, gain in ev:
-        s = A.SFX[name]() * gain; j = int(max(0, at) * SR); L = min(len(s), n - j)
+        s = sfx(name) * gain; j = int(max(0, at) * SR); L = min(len(s), n - j)
         if L > 0: fx[j:j + L] += s[:L]
 
     def rms(x): return np.sqrt(np.mean(x ** 2) + 1e-12)
@@ -158,4 +215,7 @@ if __name__ == '__main__':
     mix = VO + mus * (1 - 0.45 * ve)[:, None] + fx * (1 - 0.3 * ve)[:, None]
     mix = np.tanh(mix / np.max(np.abs(mix)) * 1.1) / np.tanh(1.1) * 0.95
     wavfile.write(os.path.join(EP, 'build', 'mix_raw.wav'), SR, (mix * 32767).astype(np.int16))
+    if CREDITS:  # CC credits of library music/effects -> episode.json -> status.json (audio_credits) -> the description
+        epj = os.path.join(ROOT, 'src', 'data', 'episode.json'); d = json.load(open(epj)); d['audioCredits'] = CREDITS
+        json.dump(d, open(epj, 'w'), ensure_ascii=False); print('audio credits:', *CREDITS, sep='\n  ')
     print('mix ok', len(ev), 'sfx')

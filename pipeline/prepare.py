@@ -79,14 +79,113 @@ for sg in data['segments']:
             else:
                 import urllib.request
                 urllib.request.urlretrieve(e['url'], dst)
-        src = {'pexels': 'Pexels', 'pixabay': 'Pixabay'}.get(e['source'], e['source'])
+        src = {'pexels': 'Pexels', 'pixabay': 'Pixabay', 'nasa': 'NASA', 'met': 'The Met', 'aic': 'Art Institute of Chicago',
+               'wikimedia': 'Wikimedia Commons'}.get(e['source'], e['source'])
         out.append({'src': 'broll/' + e['file'], 'credit': '%s / %s' % (e['author'], src) if e.get('author') else src, 'dur': e['duration']})
-        credits.append('%s by %s on %s: %s' % (cid, e.get('author') or 'unknown', src, e.get('page_url', '')))
+        lic = ' (%s)' % e['license'].split(' (')[0] if e.get('kind') == 'picture' and e.get('license') else ''
+        credits.append('%s by %s on %s%s: %s' % (cid, e.get('author') or 'unknown', src, lic, e.get('page_url', '')))
     if not out: raise SystemExit('footage scene %s has no usable clips' % sg['id'])
     sc['_clips'] = out
 if credits:
     data['footageCredits'] = credits
     print('footage credits:', *credits, sep='\n  ')
+
+# ---- real historical borders: an area {"hist": [year, "Ottoman Empire" or [names...]], "subjects"?: true, label, cue, color}
+# draws the polygons of that name from historical-basemaps (A. Ourednik, GPL-3.0; github.com/aourednik/historical-basemaps)
+# for the dataset year at or before `year`, instead of modern-country "ids". Works in areas and in frames. ----
+HB = 'https://raw.githubusercontent.com/aourednik/historical-basemaps/master/'
+_hb_cache = {}
+def _hb_json(name):
+    if name not in _hb_cache:
+        import urllib.request
+        cdir = os.path.join(ROOT, 'build', 'hb'); os.makedirs(cdir, exist_ok=True); fp = os.path.join(cdir, os.path.basename(name))
+        if not os.path.exists(fp): urllib.request.urlretrieve(HB + name, fp)
+        _hb_cache[name] = json.load(open(fp))
+    return _hb_cache[name]
+def _ring_area(r): return sum(r[i][0] * r[i + 1][1] - r[i + 1][0] * r[i][1] for i in range(len(r) - 1)) / 2
+def _rdp(pts, eps):
+    if len(pts) < 5: return pts
+    keep = [False] * len(pts); keep[0] = keep[-1] = True; stack = [(0, len(pts) - 1)]
+    while stack:
+        a, b = stack.pop(); (x1, y1), (x2, y2) = pts[a], pts[b]; dx, dy = x2 - x1, y2 - y1; L = (dx * dx + dy * dy) ** 0.5 or 1e-9
+        best, bi = 0, -1
+        for i in range(a + 1, b):
+            d = abs(dy * pts[i][0] - dx * pts[i][1] + x2 * y1 - y2 * x1) / L
+            if d > best: best, bi = d, i
+        if best > eps: keep[bi] = True; stack += [(a, bi), (bi, b)]
+    return [q for q, k in zip(pts, keep) if k]
+def _clean_poly(poly):
+    out = []
+    for j, ring in enumerate(poly):
+        r0 = [[round(x, 3), round(y, 3)] for x, y in ring]; m = len(r0) // 2  # closed ring: simplify the two halves separately
+        r = _rdp(r0[:m + 1], 0.04)[:-1] + _rdp(r0[m:], 0.04)
+        if len(r) < 4: continue
+        if r[0] != r[-1]: r.append(r[0])
+        a = _ring_area(r)
+        if (j == 0 and a > 0) or (j > 0 and a < 0): r = r[::-1]  # d3-geo: exterior rings clockwise, holes counter-clockwise
+        out.append(r)
+    return out
+def hist_features(year, names, subjects=False):
+    idx = _hb_json('index.json')['years']
+    ent = max([y for y in idx if y['year'] <= year] or [min(idx, key=lambda y: y['year'])], key=lambda y: y['year'])
+    gj = _hb_json('geojson/' + ent['filename'])
+    want = {n.lower() for n in ([names] if isinstance(names, str) else names)}
+    feats = []
+    for f in gj['features']:
+        pr_ = f.get('properties') or {}
+        if (pr_.get('NAME') or '').lower() in want or (subjects and (pr_.get('SUBJECTO') or '').lower() in want):
+            g = f['geometry']; polys = g['coordinates'] if g['type'] == 'MultiPolygon' else [g['coordinates']]
+            polys = [q for q in (_clean_poly(p) for p in polys) if q]
+            if polys: feats.append({'type': 'Feature', 'properties': {'name': pr_.get('NAME')}, 'geometry': {'type': 'MultiPolygon', 'coordinates': polys}})
+    if not feats: print('WARNING: no historical borders for', names, 'in', ent['filename'], '- names there include', ', '.join(ent['countries'][:40]))
+    return feats, ent['year']
+_hist_used = []
+def _resolve_areas(lst):
+    for a in lst or []:
+        if isinstance(a, dict) and a.get('hist'):
+            yr, nm = a['hist'][0], a['hist'][1]
+            a['geo'], used = hist_features(int(yr), nm, bool(a.get('subjects')))
+            _hist_used.append(used)
+for sg in data['segments']:
+    sc = sg['scene']
+    _resolve_areas(sc.get('areas'))
+    for fr in sc.get('frames') or []:
+        _resolve_areas(fr[1] if len(fr) > 1 else [])
+if _hist_used:
+    data['mapCredits'] = ['Historical borders: historical-basemaps by A. Ourednik (GPL-3.0), https://github.com/aourednik/historical-basemaps']
+    print('historical borders used for years', sorted(set(_hist_used)))
+
+# ---- 3D model scenes: {"type": "model", "models": [["castle-kit/tower-square", "Label", "cueWord"?], ...]} from library/models/index.json
+# (Kenney CC0 kits, one zip per kit on the "library-models" release); the GLB and its textures are copied to public/models/<kit>/ ----
+_midx_p = os.path.join(ROOT, 'library', 'models', 'index.json')
+_midx = json.load(open(_midx_p)) if os.path.exists(_midx_p) else {}
+_kits_used = set()
+for sg in data['segments']:
+    sc = sg['scene']
+    if sc.get('type') != 'model': continue
+    out = []
+    for m in sc.get('models') or []:
+        ref, label, cue_ = (list(m) + [None, None])[:3] if isinstance(m, list) else (m, None, None)
+        e = _midx.get(ref)
+        if not e: print('WARNING: 3D model not in library/models/index.json:', ref); continue
+        kit = e['kit']; kdir = os.path.join(ROOT, 'public', 'models', kit); os.makedirs(kdir, exist_ok=True)
+        zp = os.path.join(ROOT, 'build', 'models', kit + '.zip'); os.makedirs(os.path.dirname(zp), exist_ok=True)
+        if not os.path.exists(zp):
+            import urllib.request
+            urllib.request.urlretrieve(e['zip_url'], zp)
+        import zipfile
+        with zipfile.ZipFile(zp) as z:
+            names = z.namelist(); gdir = os.path.dirname(e['path'])
+            for nm in names:  # the model itself + any texture files next to it (Kenney GLBs may reference Textures/colormap.png)
+                if nm == e['path'] or (nm.startswith(gdir + '/Textures/') and not nm.endswith('/')):
+                    dst = os.path.join(kdir, os.path.relpath(nm, gdir)); os.makedirs(os.path.dirname(dst), exist_ok=True)
+                    open(dst, 'wb').write(z.read(nm))
+        out.append({'src': 'models/%s/%s' % (kit, os.path.basename(e['path'])), 'label': label, 'cue': cue_})
+        _kits_used.add(kit)
+    if not out: raise SystemExit('model scene %s has no usable models' % sg['id'])
+    sc['_models'] = out
+if _kits_used:
+    data.setdefault('mapCredits', []).append('3D models: Kenney (kenney.nl, CC0): ' + ', '.join(sorted(_kits_used)))
 
 # ---- automatic icon pops: every map/cities/stats segment gets 2-3 icons on spoken keywords (3D emoji first) ----
 AUTO = [  # (spoken word prefixes, icon)

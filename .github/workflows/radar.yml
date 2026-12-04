@@ -20,7 +20,7 @@ concurrency:
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -39,13 +39,14 @@ jobs:
           ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
           GONKA_API_KEY: ${{ secrets.GONKA_API_KEY }}
         run: |
+          python3 radar/facts.py || echo "facts failed"
           python3 radar/tools.py || echo "tools radar failed"
           python3 radar/trends.py || echo "trends radar failed"
           python3 radar/report.py
       - name: Commit report
         run: |
           git config user.name "radar-bot"; git config user.email "radar-bot@users.noreply.github.com"
-          git add RADAR.md radar/state.json radar/tools.json radar/trends.json
+          git add RADAR.md radar/state.json radar/tools.json radar/trends.json library/facts
           git diff --cached --quiet && exit 0
           git commit -q -m "radar: weekly report [skip ci]"
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i * 5)); done
