@@ -34,11 +34,15 @@ def generate_free(what, n):
            % os.environ['CF_ACCOUNT_ID'].strip())
     out = []
     for k in range(n):
-        body = json.dumps({'prompt': FREE_STYLE.format(what=what), 'steps': 8, 'seed': int(hashlib.sha1((what + str(k)).encode()).hexdigest()[:6], 16)}).encode()
+        prompt = FREE_STYLE.format(what=what) + ('' if k == 0 else ' Variation %d, different angle.' % (k + 1))
+        body = json.dumps({'prompt': prompt, 'steps': 8}).encode()
         req = urllib.request.Request(url, data=body, headers={'Authorization': 'Bearer ' + os.environ['CF_API_TOKEN'].strip(),
                                                               'Content-Type': 'application/json'})
-        with urllib.request.urlopen(req, timeout=180) as r:
-            d = json.load(r)
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r:
+                d = json.load(r)
+        except urllib.error.HTTPError as e:
+            print('WARNING: FLUX error', e.code, e.read().decode(errors='replace')[:300]); continue
         b64 = (d.get('result') or {}).get('image')
         if b64: out.append(base64.b64decode(b64))
         else: print('WARNING: no image from FLUX for', what, str(d)[:200])
