@@ -10,3 +10,4 @@ __pycache__/
 src/data/icons.json
 public/flags
 public/broll/
+free_llm/media-out/

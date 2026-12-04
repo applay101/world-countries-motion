@@ -39,6 +39,7 @@ jobs:
           KILO_API_KEY: ${{ secrets.KILO_API_KEY }}
           OVH_API_KEY: ${{ secrets.OVH_API_KEY }}
           LLM7_API_KEY: ${{ secrets.LLM7_API_KEY }}
+          POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
         run: python3 free_llm/check.py
       - name: Commit status
         run: |

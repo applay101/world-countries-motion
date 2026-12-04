@@ -1,0 +1,54 @@
+name: Free media (images & videos)
+
+# Push free_llm/media-requests/<name>.json: makes each image/video with the free providers in free_llm/media.py,
+# attaches the files to the release "free-media" and commits free_llm/media-results/<name>.json + .md.
+# Never renders an episode or publishes anything.
+on:
+  push:
+    branches: [main]
+    paths: ['free_llm/media-requests/*.json']
+  workflow_dispatch:
+    inputs:
+      request:
+        description: 'Request file name in free_llm/media-requests (without .json)'
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: free-media-${{ github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Generate
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+          POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+        run: |
+          if [ -n "${{ github.event.inputs.request }}" ]; then
+            files="free_llm/media-requests/${{ github.event.inputs.request }}.json"
+          else
+            files=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'free_llm/media-requests/*.json')
+          fi
+          [ -z "$files" ] && { echo "no request files"; exit 0; }
+          python3 free_llm/media.py $files
+      - name: Commit results
+        run: |
+          git config user.name "free-media-bot"
+          git config user.email "free-media-bot@users.noreply.github.com"
+          git add free_llm/media-results
+          git diff --cached --quiet && exit 0
+          git commit -q -m "free-media: results [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*5)); done

@@ -96,6 +96,18 @@ def main():
     if up.get('new_providers'):
         L += ['', '## سرویس‌های جدید در لیست اصلی (هنوز وصل نشده)', '']
         L += [f"- [{n['name']}]({n['url']}): {n['about']}" for n in up['new_providers']]
+    def has(*ks):
+        return all(os.environ.get(k, '').strip() for k in ks)
+    media = [('عکس', 'Cloudflare FLUX.1 schnell (~150 عکس در روز)', has('CF_API_TOKEN', 'CF_ACCOUNT_ID'), 'CF_API_TOKEN + CF_ACCOUNT_ID'),
+             ('عکس', 'Zhipu CogView-3-Flash', has('ZAI_API_KEY'), 'ZAI_API_KEY'),
+             ('عکس', 'Pollinations (بدون کلید: ۷۶۸ پیکسل، لوگوی کوچک)', True, 'POLLINATIONS_API_KEY (اختیاری)'),
+             ('ویدیو', 'Zhipu CogVideoX-Flash', has('ZAI_API_KEY'), 'ZAI_API_KEY'),
+             ('ویدیو', 'Pollinations Seedance (با pollen رایگان)', has('POLLINATIONS_API_KEY'), 'POLLINATIONS_API_KEY')]
+    status['media'] = [{'kind': k, 'name': n, 'ready': r, 'key': key} for k, n, r, key in media]
+    with open(os.path.join(HERE, 'status.json'), 'w', encoding='utf-8') as f:
+        json.dump(status, f, ensure_ascii=False, indent=1)
+    L += ['', '## عکس و ویدیو رایگان', '', '| نوع | سرویس | آماده؟ | کلید |', '|---|---|---|---|']
+    L += [f"| {k} | {n} | {'✅' if r else '🔑'} | `{key}` |" for k, n, r, key in media]
     L += ['', 'کلید جدید: Settings → Secrets and variables → Actions → New repository secret (اسم دقیق ستون بالا).',
           'بعد Actions → Free LLM status → Run workflow.']
     with open(os.path.join(HERE, 'STATUS.md'), 'w', encoding='utf-8') as f:

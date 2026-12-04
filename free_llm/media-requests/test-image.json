@@ -1,0 +1,6 @@
+{
+  "jobs": [
+    {"id": "kyoto", "type": "image", "prompt": "Cinematic wide shot of a Kyoto street at golden hour, wooden machiya houses, paper lanterns, soft haze, photorealistic, 35mm film look", "width": 1280, "height": 720},
+    {"id": "clip", "type": "video", "prompt": "Slow aerial drone shot over turquoise sea and white cliffs at sunset, cinematic"}
+  ]
+}
