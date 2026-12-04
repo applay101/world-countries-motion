@@ -51,12 +51,15 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--max', type=int, default=200)
     ap.add_argument('--batch', type=int, default=10)
+    ap.add_argument('--minutes', type=float, default=25, help='stop after this much time (free quotas are slow)')
     a = ap.parse_args()
     cat = json.load(open(CAT)) if os.path.exists(CAT) else {}
     items = todo_items(cat)[:a.max]
     print(f'{len(items)} items to caption ({len(cat)} already done)')
-    done = 0
+    done, t0 = 0, time.time()
     for s in range(0, len(items), a.batch):
+        if time.time() - t0 > a.minutes * 60:
+            print('time budget used, the rest continues tomorrow'); break
         chunk, parts = [], [{'type': 'text', 'text': ASK}]
         for iid, kind, load, hint in items[s:s + a.batch]:
             try:
