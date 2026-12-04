@@ -74,6 +74,8 @@ def wikimedia(q, n):
         lic = re.sub(r'<[^>]+>', '', (md.get('LicenseShortName') or {}).get('value', '')).strip()
         if not OK_LIC.match(lic) or ii.get('width', 0) < 900:
             continue
+        if re.search(r'every year|youtube|screenshot|thumbnail|meme', p['title'], re.I):
+            continue  # frames of other people's videos, even when tagged CC0, never enter the library
         artist = re.sub(r'<[^>]+>', '', (md.get('Artist') or {}).get('value', '')).strip()[:80] or 'Wikimedia Commons'
         out.append({'source': 'wikimedia', 'source_id': hashlib.sha1(p['title'].encode()).hexdigest()[:10], 'img': ii.get('thumburl') or ii.get('url'),
                     'title': p['title'].replace('File:', ''), 'author': artist, 'date': re.sub(r'<[^>]+>', '', (md.get('DateTimeOriginal') or {}).get('value', ''))[:30],
