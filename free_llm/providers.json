@@ -13,7 +13,7 @@
       "privacy": "Free-tier prompts may be used by Google to improve products.",
       "models": [
         {
-          "id": "gemini-3.8-flash",
+          "id": "gemini-3.6-flash",
           "tags": [
             "write",
             "translate",
@@ -22,7 +22,7 @@
           ]
         },
         {
-          "id": "gemini-3.6-flash",
+          "id": "gemini-3.8-flash",
           "tags": [
             "write",
             "translate",
@@ -34,15 +34,6 @@
           "id": "gemini-3.5-flash-lite",
           "tags": [
             "fast",
-            "translate",
-            "vision",
-            "long"
-          ]
-        },
-        {
-          "id": "gemini-2.5-flash",
-          "tags": [
-            "write",
             "translate",
             "vision",
             "long"

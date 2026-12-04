@@ -141,7 +141,10 @@ def chat(prompt=None, messages=None, system=None, task='write', max_tokens=2048,
     for p, model in candidates(task, only, commercial_only):
         if p['id'] in dead:
             continue
-        if max_tries and len(tried) >= max_tries:
+        per = [t for t in tried if t['provider'] == p['id']]
+        if len(per) >= 2:          # two models of one provider failed: move on to the next provider
+            continue
+        if max_tries and len({t['provider'] for t in tried}) >= max_tries:
             break
         try:
             try:

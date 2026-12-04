@@ -87,7 +87,7 @@ def main():
                 done += 1
         json.dump(cat, open(CAT, 'w'), indent=0, ensure_ascii=False, sort_keys=True)
         print(f"batch {s // a.batch + 1}: {len(got)} captions by {r['provider']}/{r['model']}")
-        time.sleep(4)
+        time.sleep(8)  # stay under the free per-minute limits
     print(f'captioned {done} new items; catalog has {len(cat)}')
 
 
