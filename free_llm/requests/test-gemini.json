@@ -1,0 +1,1 @@
+{"only": ["gemini"], "jobs": [{"id": "fa", "task": "translate", "prompt": "Translate to natural Persian, reply with the translation only: Your free Gemini key works. Next stop: four more free tools."}]}
