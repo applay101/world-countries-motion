@@ -8,20 +8,25 @@
   "m-bain/whisperX": "v3.8.6",
   "WyattBlue/auto-editor": "31.11.0",
   "thewh1teagle/kokoro-onnx": "model-files-v1.1",
-  "danielgatis/rembg": "v2.0.88",
+  "danielgatis/rembg": "v2.0.89",
   "Lightricks/LTX-Video": "50f0aef",
   "Wan-Video/Wan2.2": "1ea34ff",
   "black-forest-labs/flux": "802fb47",
-  "pollinations/pollinations": "9e54c1e",
+  "pollinations/pollinations": "fbe6de9",
   "mnfst/awesome-free-llm-apis": "e13062e"
  },
  "counts": {
   "stickers": 1446,
-  "broll": 3,
-  "anim": 0,
+  "broll": 21,
+  "anim": 611,
   "fluent3d": 1595,
-  "captioned": 0,
-  "ideas_with_footage": 0
+  "captioned": 16,
+  "ideas_with_footage": 2,
+  "pictures": 0,
+  "sfx": 0,
+  "music": 0,
+  "models": 0,
+  "facts": 217
  },
  "last_report": "2026-12-04"
 }

@@ -74,10 +74,10 @@
  {
   "repo": "danielgatis/rembg",
   "label": "rembg (sticker cut-out)",
-  "version": "v2.0.88",
-  "date": "2026-11-24",
-  "url": "https://github.com/danielgatis/rembg/releases/tag/v2.0.88",
-  "new": false,
+  "version": "v2.0.89",
+  "date": "2026-12-04",
+  "url": "https://github.com/danielgatis/rembg/releases/tag/v2.0.89",
+  "new": true,
   "first_seen": false
  },
  {
@@ -110,10 +110,10 @@
  {
   "repo": "pollinations/pollinations",
   "label": "Pollinations (free image/video API)",
-  "version": "9e54c1e",
+  "version": "fbe6de9",
   "date": "2026-12-04",
-  "url": "https://github.com/pollinations/pollinations/commit/9e54c1e6a6059d8f099d8bc57b8af7a9da61b9f2",
-  "new": false,
+  "url": "https://github.com/pollinations/pollinations/commit/fbe6de9ac87c7505fceb5bf1e4ecbf4ee6c61653",
+  "new": true,
   "first_seen": false
  },
  {
