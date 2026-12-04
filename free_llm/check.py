@@ -30,7 +30,7 @@ def probe(p):
     return {'ok': False, 'model': None, 'seconds': None, 'errors': errs}
 
 
-def upstream_news(providers):
+def upstream_news(providers, skipped=()):
     try:
         req = urllib.request.Request(UPSTREAM, headers={'User-Agent': 'free-llm-check'})
         data = json.loads(urllib.request.urlopen(req, timeout=30).read().decode())
@@ -44,6 +44,8 @@ def upstream_news(providers):
         host = (up.get('baseUrl') or '').split('/')[2] if up.get('baseUrl') else ''
         mine = ours.get(host)
         if not mine:
+            if up['name'] in skipped:
+                continue
             new_providers.append({'name': up['name'], 'url': up.get('url'), 'about': up.get('description', '')[:200]})
             continue
         known = {m['id'] for m in mine['models']}
@@ -56,6 +58,8 @@ def upstream_news(providers):
 
 def main():
     providers = load_providers()
+    with open(os.path.join(HERE, 'providers.json'), encoding='utf-8') as f:
+        skipped = {x['name'] for x in json.load(f).get('skipped', [])}
     rows = []
     for p in sorted(providers, key=lambda x: x['priority']):
         row = {'id': p['id'], 'name': p['name'], 'priority': p['priority'], 'key_env': p['key_env'],
@@ -70,7 +74,7 @@ def main():
         rows.append(row)
     now = datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
     status = {'checked_at': now, 'working': [r['id'] for r in rows if r.get('ok')], 'providers': rows,
-              'upstream': upstream_news(providers)}
+              'upstream': upstream_news(providers, skipped)}
     with open(os.path.join(HERE, 'status.json'), 'w', encoding='utf-8') as f:
         json.dump(status, f, ensure_ascii=False, indent=1)
 

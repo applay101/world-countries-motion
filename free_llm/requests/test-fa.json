@@ -1,0 +1,6 @@
+{
+  "jobs": [
+    {"id": "fa", "task": "translate", "prompt": "Translate to natural Persian, reply with the translation only: Forty-two million people flew to Japan last year.", "max_tokens": 400},
+    {"id": "titles", "task": "write", "json": true, "prompt": "Give 5 YouTube titles (under 60 characters) for a video 'Why No Other Country Is Like Chile' as a JSON array of strings."}
+  ]
+}

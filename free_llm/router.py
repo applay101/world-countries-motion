@@ -107,7 +107,9 @@ def call(p, model, messages, max_tokens=2048, temperature=0.7, timeout=120):
         text = ''.join(x.get('text', '') for x in text if isinstance(x, dict))
     text = re.sub(r'<think>.*?</think>', '', text, flags=re.S).strip()
     if not text:
-        raise ProviderError('empty answer')
+        cut = (data.get('choices') or [{}])[0].get('finish_reason') == 'length'
+        raise ProviderError('cut off by max_tokens (reasoning used them up)' if cut else 'empty answer',
+                            'length' if cut else None)
     return {'text': text, 'provider': p['id'], 'model': model, 'seconds': round(time.time() - t0, 1),
             'usage': data.get('usage') or {}}
 
@@ -134,12 +136,18 @@ def chat(prompt=None, messages=None, system=None, task='write', max_tokens=2048,
         system = ((system + '\n\n') if system else '') + 'Reply with valid JSON only, no prose, no code fences.'
     if system:
         messages = [{'role': 'system', 'content': system}] + messages
+    max_tokens = max(max_tokens, 1024)   # many free models reason first; small limits return nothing
     tried, dead = [], set()
     for p, model in candidates(task, only, commercial_only):
         if p['id'] in dead:
             continue
         try:
-            r = call(p, model, messages, max_tokens, temperature, timeout)
+            try:
+                r = call(p, model, messages, max_tokens, temperature, timeout)
+            except ProviderError as e:
+                if e.code != 'length':
+                    raise
+                r = call(p, model, messages, min(max_tokens * 4, 16000), temperature, timeout)
             if want_json:
                 r['json'] = extract_json(r['text'])
             r['tried'] = tried

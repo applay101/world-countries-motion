@@ -2,128 +2,373 @@
   "_about": "Free LLM providers (permanent free tiers) from github.com/mnfst/awesome-free-llm-apis. The router tries them in 'priority' order (lowest first). A provider is used when its key secret is set, or when it is keyless. Edit priorities/models here; check.py refreshes status.json every day and lists new providers from the upstream list.",
   "providers": [
     {
-      "id": "gemini", "name": "Google Gemini", "priority": 10,
+      "id": "gemini",
+      "name": "Google Gemini",
+      "priority": 10,
       "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
-      "key_env": "GEMINI_API_KEY", "signup": "https://aistudio.google.com/app/apikey",
-      "limits": "No card. Daily quota per model (see AI Studio).", "commercial": true,
+      "key_env": "GEMINI_API_KEY",
+      "signup": "https://aistudio.google.com/app/apikey",
+      "limits": "No card. Daily quota per model (see AI Studio).",
+      "commercial": true,
       "privacy": "Free-tier prompts may be used by Google to improve products.",
       "models": [
-        {"id": "gemini-3.8-flash", "tags": ["write", "translate", "vision", "long"]},
-        {"id": "gemini-3.6-flash", "tags": ["write", "translate", "vision", "long"]},
-        {"id": "gemini-3.5-flash-lite", "tags": ["fast", "translate", "vision", "long"]},
-        {"id": "gemini-2.5-flash", "tags": ["write", "translate", "vision", "long"]}
+        {
+          "id": "gemini-3.8-flash",
+          "tags": [
+            "write",
+            "translate",
+            "vision",
+            "long"
+          ]
+        },
+        {
+          "id": "gemini-3.6-flash",
+          "tags": [
+            "write",
+            "translate",
+            "vision",
+            "long"
+          ]
+        },
+        {
+          "id": "gemini-3.5-flash-lite",
+          "tags": [
+            "fast",
+            "translate",
+            "vision",
+            "long"
+          ]
+        },
+        {
+          "id": "gemini-2.5-flash",
+          "tags": [
+            "write",
+            "translate",
+            "vision",
+            "long"
+          ]
+        }
       ]
     },
     {
-      "id": "groq", "name": "Groq", "priority": 20,
+      "id": "groq",
+      "name": "Groq",
+      "priority": 20,
       "base_url": "https://api.groq.com/openai/v1",
-      "key_env": "GROQ_API_KEY", "signup": "https://console.groq.com/keys",
-      "limits": "No card. Per model: 30 RPM, 1,000 req/day, 200K tokens/day.", "commercial": true,
+      "key_env": "GROQ_API_KEY",
+      "signup": "https://console.groq.com/keys",
+      "limits": "No card. Per model: 30 RPM, 1,000 req/day, 200K tokens/day.",
+      "commercial": true,
       "models": [
-        {"id": "openai/gpt-oss-120b", "tags": ["write", "fast", "translate"]},
-        {"id": "qwen/qwen3.8-27b", "tags": ["fast", "translate", "vision"]},
-        {"id": "openai/gpt-oss-20b", "tags": ["fast"]}
+        {
+          "id": "openai/gpt-oss-120b",
+          "tags": [
+            "write",
+            "fast",
+            "translate"
+          ]
+        },
+        {
+          "id": "qwen/qwen3.8-27b",
+          "tags": [
+            "fast",
+            "translate",
+            "vision"
+          ]
+        },
+        {
+          "id": "openai/gpt-oss-20b",
+          "tags": [
+            "fast"
+          ]
+        }
       ]
     },
     {
-      "id": "runcrate", "name": "Runcrate", "priority": 30,
+      "id": "runcrate",
+      "name": "Runcrate",
+      "priority": 30,
       "base_url": "https://api.runcrate.ai/v1",
-      "key_env": "RUNCRATE_API_KEY", "signup": "https://www.runcrate.ai/dashboard/api-keys",
-      "limits": "Sign in with GitHub (account 30+ days old), no card. Weekly allowance, resets Monday.", "commercial": true,
+      "key_env": "RUNCRATE_API_KEY",
+      "signup": "https://www.runcrate.ai/dashboard/api-keys",
+      "limits": "Sign in with GitHub (account 30+ days old), no card. Weekly allowance, resets Monday.",
+      "commercial": true,
       "models": [
-        {"id": "deepseek-ai/DeepSeek-V4.1-Flash", "tags": ["write", "translate"]},
-        {"id": "zai-org/GLM-5.3-Flash", "tags": ["write", "fast"]},
-        {"id": "Qwen/Qwen3.8-Flash", "tags": ["fast", "translate"]}
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "tags": [
+            "write",
+            "translate"
+          ]
+        },
+        {
+          "id": "zai-org/GLM-5.3-Flash",
+          "tags": [
+            "write",
+            "fast"
+          ]
+        },
+        {
+          "id": "Qwen/Qwen3.8-Flash",
+          "tags": [
+            "fast",
+            "translate"
+          ]
+        }
       ]
     },
     {
-      "id": "nvidia", "name": "NVIDIA NIM", "priority": 40,
+      "id": "nvidia",
+      "name": "NVIDIA NIM",
+      "priority": 40,
       "base_url": "https://integrate.api.nvidia.com/v1",
-      "key_env": "NVIDIA_API_KEY", "signup": "https://build.nvidia.com/explore/discover",
-      "limits": "Free with NVIDIA Developer Program. Rate-limited per model.", "commercial": false,
+      "key_env": "NVIDIA_API_KEY",
+      "signup": "https://build.nvidia.com/explore/discover",
+      "limits": "Free with NVIDIA Developer Program. Rate-limited per model.",
+      "commercial": false,
       "privacy": "Trial use: no personal or confidential data; usage is logged.",
       "models": [
-        {"id": "nvidia/nemotron-3-ultra-550b-a55b", "tags": ["write", "long"]}
+        {
+          "id": "nvidia/nemotron-3-ultra-550b-a55b",
+          "tags": [
+            "write",
+            "long"
+          ]
+        }
       ]
     },
     {
-      "id": "openrouter", "name": "OpenRouter (:free models)", "priority": 50,
+      "id": "openrouter",
+      "name": "OpenRouter (:free models)",
+      "priority": 50,
       "base_url": "https://openrouter.ai/api/v1",
-      "key_env": "OPENROUTER_API_KEY", "signup": "https://openrouter.ai/keys",
-      "limits": "50 requests/day across all free models (20 RPM).", "commercial": true,
+      "key_env": "OPENROUTER_API_KEY",
+      "signup": "https://openrouter.ai/keys",
+      "limits": "50 requests/day across all free models (20 RPM).",
+      "commercial": true,
       "privacy": "Free providers may log prompts.",
       "models": [
-        {"id": "nvidia/nemotron-3-ultra-550b-a55b:free", "tags": ["write", "long"]},
-        {"id": "google/gemma-4-31b-it:free", "tags": ["write", "translate", "vision"]},
-        {"id": "openrouter/free", "tags": ["write", "fast"]}
+        {
+          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "tags": [
+            "write",
+            "long"
+          ]
+        },
+        {
+          "id": "google/gemma-4-31b-it:free",
+          "tags": [
+            "write",
+            "translate",
+            "vision"
+          ]
+        },
+        {
+          "id": "openrouter/free",
+          "tags": [
+            "write",
+            "fast"
+          ]
+        }
       ]
     },
     {
-      "id": "cloudflare", "name": "Cloudflare Workers AI", "priority": 60,
+      "id": "cloudflare",
+      "name": "Cloudflare Workers AI",
+      "priority": 60,
       "base_url": "https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT_ID}/ai/v1",
-      "key_env": "CF_API_TOKEN", "extra_env": ["CF_ACCOUNT_ID"],
+      "key_env": "CF_API_TOKEN",
+      "extra_env": [
+        "CF_ACCOUNT_ID"
+      ],
       "signup": "https://dash.cloudflare.com/profile/api-tokens",
-      "limits": "No card. 10,000 neurons/day shared by all models.", "commercial": true,
+      "limits": "No card. 10,000 neurons/day shared by all models.",
+      "commercial": true,
       "models": [
-        {"id": "@cf/openai/gpt-oss-120b", "tags": ["write"]},
-        {"id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "tags": ["fast", "translate"]},
-        {"id": "@cf/google/gemma-4-26b-a4b-it", "tags": ["translate", "vision"]}
+        {
+          "id": "@cf/openai/gpt-oss-120b",
+          "tags": [
+            "write"
+          ]
+        },
+        {
+          "id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "tags": [
+            "fast",
+            "translate"
+          ]
+        },
+        {
+          "id": "@cf/google/gemma-4-26b-a4b-it",
+          "tags": [
+            "translate",
+            "vision"
+          ]
+        }
       ]
     },
     {
-      "id": "zai", "name": "Z AI (Zhipu)", "priority": 70,
+      "id": "zai",
+      "name": "Z AI (Zhipu)",
+      "priority": 70,
       "base_url": "https://open.bigmodel.cn/api/paas/v4",
-      "key_env": "ZAI_API_KEY", "signup": "https://open.bigmodel.cn/usercenter/apikeys",
-      "limits": "No card. 1 request at a time.", "commercial": true,
+      "key_env": "ZAI_API_KEY",
+      "signup": "https://open.bigmodel.cn/usercenter/apikeys",
+      "limits": "No card. 1 request at a time.",
+      "commercial": true,
       "models": [
-        {"id": "glm-4.7-flash", "tags": ["write", "long"]}
+        {
+          "id": "glm-4.7-flash",
+          "tags": [
+            "write",
+            "long"
+          ]
+        }
       ]
     },
     {
-      "id": "gonka", "name": "Gonka Broker", "priority": 75,
+      "id": "gonka",
+      "name": "Gonka Broker",
+      "priority": 75,
       "base_url": "https://proxy.gonkabroker.com/v1",
-      "key_env": "GONKA_API_KEY", "signup": "https://app.gonkabroker.com/signup",
-      "limits": "No card, phone check. About 1M tokens/month.", "commercial": true,
+      "key_env": "GONKA_API_KEY",
+      "signup": "https://app.gonkabroker.com/signup",
+      "limits": "No card, phone check. About 1M tokens/month.",
+      "commercial": true,
       "models": [
-        {"id": "deepseek-ai/DeepSeek-V4-Flash-0731", "tags": ["write"]},
-        {"id": "MiniMaxAI/MiniMax-M2.7", "tags": ["write"]}
+        {
+          "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+          "tags": [
+            "write"
+          ]
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-M2.7",
+          "tags": [
+            "write"
+          ]
+        }
       ]
     },
     {
-      "id": "kilo", "name": "Kilo Code (no key)", "priority": 80,
+      "id": "kilo",
+      "name": "Kilo Code (no key)",
+      "priority": 80,
       "base_url": "https://api.kilo.ai/api/gateway",
-      "key_env": "KILO_API_KEY", "keyless": true, "anon_key": "anonymous",
+      "key_env": "KILO_API_KEY",
+      "keyless": true,
+      "anon_key": "anonymous",
       "signup": "https://app.kilo.ai/profile",
-      "limits": "No signup. 200 requests/hour per IP.", "commercial": true,
+      "limits": "No signup. 200 requests/hour per IP.",
+      "commercial": true,
       "privacy": "The free router may send prompts to providers that log them.",
       "models": [
-        {"id": "nvidia/nemotron-3-ultra-550b-a55b:free", "tags": ["write", "long"]},
-        {"id": "kilo-auto/free", "tags": ["write", "fast"]},
-        {"id": "nvidia/nemotron-3.5-super-vl:free", "tags": ["vision", "long"]},
-        {"id": "nvidia/nemotron-3.5-lightning:free", "tags": ["fast", "long"]}
+        {
+          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "tags": [
+            "long",
+            "translate",
+            "write"
+          ]
+        },
+        {
+          "id": "kilo-auto/free",
+          "tags": [
+            "fast",
+            "translate",
+            "write"
+          ]
+        },
+        {
+          "id": "nvidia/nemotron-3.5-super-vl:free",
+          "tags": [
+            "vision",
+            "long"
+          ]
+        },
+        {
+          "id": "nvidia/nemotron-3.5-lightning:free",
+          "tags": [
+            "fast",
+            "long"
+          ]
+        }
       ]
     },
     {
-      "id": "ovh", "name": "OVHcloud AI Endpoints (no key)", "priority": 85,
+      "id": "ovh",
+      "name": "OVHcloud AI Endpoints (no key)",
+      "priority": 85,
       "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
-      "key_env": "OVH_API_KEY", "keyless": true, "no_bearer": true,
+      "key_env": "OVH_API_KEY",
+      "keyless": true,
+      "no_bearer": true,
       "signup": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
-      "limits": "No signup. 2 requests/minute per IP per model.", "commercial": true,
+      "limits": "No signup. 2 requests/minute per IP per model.",
+      "commercial": true,
       "models": [
-        {"id": "Qwen3.5-397B-A17B", "tags": ["write", "translate"]},
-        {"id": "gpt-oss-120b", "tags": ["write"]},
-        {"id": "Qwen2.5-VL-72B-Instruct", "tags": ["vision"]}
+        {
+          "id": "Qwen3.5-397B-A17B",
+          "tags": [
+            "write",
+            "translate"
+          ]
+        },
+        {
+          "id": "gpt-oss-120b",
+          "tags": [
+            "fast",
+            "write"
+          ]
+        },
+        {
+          "id": "Qwen2.5-VL-72B-Instruct",
+          "tags": [
+            "vision"
+          ]
+        }
       ]
     },
     {
-      "id": "llm7", "name": "LLM7.io (no key)", "priority": 90,
+      "id": "llm7",
+      "name": "LLM7.io (no key)",
+      "priority": 90,
       "base_url": "https://api.llm7.io/v1",
-      "key_env": "LLM7_API_KEY", "keyless": true,
+      "key_env": "LLM7_API_KEY",
+      "keyless": true,
       "signup": "https://token.llm7.io",
-      "limits": "No signup. Undocumented, can stop any time.", "commercial": true,
+      "limits": "No signup. Undocumented, can stop any time.",
+      "commercial": true,
       "models": [
-        {"id": "gpt-oss:20b", "tags": ["fast"]}
+        {
+          "id": "gpt-oss:20b",
+          "tags": [
+            "fast"
+          ]
+        }
       ]
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Aion Labs",
+      "why": "needs a payment card check; roleplay models"
+    },
+    {
+      "name": "Cohere",
+      "why": "non-commercial use only (the channel is commercial)"
+    },
+    {
+      "name": "AxForge",
+      "why": "needs a payment card check (add AXFORGE_API_KEY later if Hossein wants)"
+    },
+    {
+      "name": "ModelScope",
+      "why": "needs Alibaba Cloud real-name verification"
+    },
+    {
+      "name": "SiliconFlow",
+      "why": "needs Chinese identity verification"
     }
   ]
 }
