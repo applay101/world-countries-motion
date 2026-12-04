@@ -61,7 +61,7 @@ jobs:
           pip install -q -r pipeline/requirements.txt
 
       - name: Cache voice models
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             models
