@@ -1,0 +1,41 @@
+{
+ "request": "test-image",
+ "results": [
+  {
+   "id": "kyoto",
+   "type": "image",
+   "prompt": "Cinematic wide shot of a Kyoto street at golden hour, wooden machiya houses, paper lanterns, soft haze, photorealistic, 35mm film look",
+   "ok": true,
+   "provider": "pollinations",
+   "file": "test-image-kyoto.jpg",
+   "tried": [
+    {
+     "provider": "cloudflare",
+     "error": "no key"
+    },
+    {
+     "provider": "zhipu",
+     "error": "no key"
+    }
+   ],
+   "url": "https://github.com/applay101/world-countries-motion/releases/download/free-media/test-image-kyoto.jpg"
+  },
+  {
+   "id": "clip",
+   "type": "video",
+   "prompt": "Slow aerial drone shot over turquoise sea and white cliffs at sunset, cinematic",
+   "ok": false,
+   "error": "no free provider produced it",
+   "tried": [
+    {
+     "provider": "zhipu",
+     "error": "no key"
+    },
+    {
+     "provider": "pollinations",
+     "error": "no key"
+    }
+   ]
+  }
+ ]
+}
