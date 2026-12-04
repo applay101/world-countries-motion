@@ -1,0 +1,15 @@
+{
+ "request": "test-cloudflare",
+ "results": [
+  {
+   "id": "santorini",
+   "type": "image",
+   "prompt": "Cinematic golden-hour photo of Santorini white houses and blue domes above the Aegean sea, ultra detailed, photorealistic, 35mm film look",
+   "ok": true,
+   "provider": "cloudflare",
+   "file": "test-cloudflare-santorini.jpg",
+   "tried": [],
+   "url": "https://github.com/applay101/world-countries-motion/releases/download/free-media/test-cloudflare-santorini.jpg"
+  }
+ ]
+}
