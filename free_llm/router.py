@@ -127,7 +127,7 @@ def extract_json(text):
 
 
 def chat(prompt=None, messages=None, system=None, task='write', max_tokens=2048, temperature=0.7,
-         want_json=False, only=None, commercial_only=False, timeout=120, verbose=True):
+         want_json=False, only=None, commercial_only=False, timeout=120, verbose=True, max_tries=None):
     """Ask the best free model that answers. Returns {text, provider, model, seconds, usage, tried[, json]}."""
     if messages is None:
         messages = [{'role': 'user', 'content': prompt}]
@@ -141,6 +141,8 @@ def chat(prompt=None, messages=None, system=None, task='write', max_tokens=2048,
     for p, model in candidates(task, only, commercial_only):
         if p['id'] in dead:
             continue
+        if max_tries and len(tried) >= max_tries:
+            break
         try:
             try:
                 r = call(p, model, messages, max_tokens, temperature, timeout)

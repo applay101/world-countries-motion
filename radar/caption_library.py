@@ -50,13 +50,13 @@ def todo_items(cat):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--max', type=int, default=200)
-    ap.add_argument('--batch', type=int, default=10)
+    ap.add_argument('--batch', type=int, default=8)
     ap.add_argument('--minutes', type=float, default=25, help='stop after this much time (free quotas are slow)')
     a = ap.parse_args()
     cat = json.load(open(CAT)) if os.path.exists(CAT) else {}
     items = todo_items(cat)[:a.max]
     print(f'{len(items)} items to caption ({len(cat)} already done)')
-    done, t0 = 0, time.time()
+    done, t0, fails = 0, time.time(), 0
     for s in range(0, len(items), a.batch):
         if time.time() - t0 > a.minutes * 60:
             print('time budget used, the rest continues tomorrow'); break
@@ -71,9 +71,13 @@ def main():
         if not chunk:
             continue
         try:
-            r = chat(messages=[{'role': 'user', 'content': parts}], task='vision', want_json=True, max_tokens=2500, temperature=0.2, verbose=False)
+            r = chat(messages=[{'role': 'user', 'content': parts}], task='vision', want_json=True, max_tokens=2500, temperature=0.2, timeout=90, max_tries=4)
         except Exception as e:
-            print('batch failed, stopping for today:', str(e)[:300]); break
+            fails += 1
+            print('batch failed:', str(e)[:300])
+            if fails >= 2:
+                print('two failed batches, stopping for today'); break
+            continue
         got = {int(x.get('k', 0)): x for x in r['json'].get('items', []) if isinstance(x, dict)}
         for k, (iid, kind, hint) in enumerate(chunk, 1):
             x = got.get(k)
