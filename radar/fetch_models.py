@@ -16,7 +16,7 @@ REPO = os.environ.get('GITHUB_REPOSITORY', 'applay101/world-countries-motion')
 TAG = 'library-models'
 UA = {'User-Agent': 'Mozilla/5.0 (world-countries-motion model library; github.com/applay101)'}
 KITS = ['castle-kit', 'pirate-kit', 'car-kit', 'city-kit-commercial', 'city-kit-suburban', 'city-kit-roads', 'space-kit', 'train-kit',
-        'nature-kit', 'fantasy-town-kit', 'holiday-kit', 'survival-kit', 'tower-defense-kit', 'graveyard-kit', 'mini-market']
+        'nature-kit', 'fantasy-town-kit', 'holiday-kit', 'survival-kit', 'tower-defense-kit', 'graveyard-kit']
 
 
 import http.cookiejar
@@ -80,20 +80,25 @@ def main():
     for kit in KITS:
         if kit in have:
             continue
+        url = f'https://github.com/{REPO}/releases/download/{TAG}/kenney-{kit}.zip'
+        fresh = False
         try:
-            link = zip_link(kit)
-            if not link:
-                print('no zip link for', kit); continue
-            data = fetch(link if link.startswith('http') else 'https://kenney.nl' + link, referer=f'https://kenney.nl/assets/{kit}')
-            time.sleep(2)
-        except Exception as e:
-            print('skip', kit, e); continue
+            data = fetch(url)  # already stored on our release: just rebuild its index entries
+        except Exception:
+            try:
+                link = zip_link(kit)
+                if not link:
+                    print('no zip link for', kit); continue
+                data = fetch(link if link.startswith('http') else 'https://kenney.nl' + link, referer=f'https://kenney.nl/assets/{kit}')
+                fresh = True; time.sleep(2)
+            except Exception as e:
+                print('skip', kit, e); continue
         z = zipfile.ZipFile(io.BytesIO(data))
         glbs = [nm for nm in z.namelist() if nm.lower().endswith('.glb')]
         if not glbs:
             print('no GLB models in', kit); continue
-        zp = os.path.join(WORK, f'kenney-{kit}.zip'); open(zp, 'wb').write(data); uploads.append(zp)
-        url = f'https://github.com/{REPO}/releases/download/{TAG}/kenney-{kit}.zip'
+        if fresh:
+            zp = os.path.join(WORK, f'kenney-{kit}.zip'); open(zp, 'wb').write(data); uploads.append(zp)
         models = []
         for nm in glbs:
             key = f'{kit}/' + os.path.splitext(os.path.basename(nm))[0]

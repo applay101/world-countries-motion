@@ -12,3 +12,5 @@ public/flags
 public/broll/
 free_llm/media-out/
 src/data/anims.json
+!library/models/
+!library/models/**
