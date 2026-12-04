@@ -42,5 +42,28 @@
    "antique country borders"
   ],
   "by": "groq/openai/gpt-oss-120b"
+ },
+ "f39cbec40dbc": {
+  "idea": "Countries You Can Move to in 24 Hours: no visa in advance, no income proof (2.3M \"5 countries Americans can move in 24 h",
+  "queries": [
+   "panama city skyline",
+   "tbilisi old town",
+   "costa rica coastline"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.6-flash"
+ },
+ "879aab3482d1": {
+  "idea": "Why No Other Country Is Like Switzerland (3.4M Johnny Harris / 1.7M Chile: mountains, 4 languages, 26 cantons, neutralit",
+  "queries": [
+   "swiss alps landscape",
+   "matterhorn mountain peak",
+   "zurich lake aerial"
+  ],
+  "pictures": [
+   "vintage swiss map",
+   "alpine oil painting"
+  ],
+  "by": "gemini/gemini-3.6-flash"
  }
 }

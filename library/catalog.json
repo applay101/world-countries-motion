@@ -2340,6 +2340,135 @@
 "icon"
 ]
 },
+"lib:armor-137": {
+"by": "gemini",
+"caption": "Ornate golden metallic greaves or arm guards, historical illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"armor",
+"gold",
+"greaves",
+"vambraces",
+"metal",
+"ancient",
+"warrior"
+]
+},
+"lib:armor-138": {
+"by": "gemini",
+"caption": "Red ornate square tile with jeweled pattern, medieval style",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"tile",
+"pattern",
+"red",
+"jewels",
+"medieval",
+"ornament",
+"byzantine"
+]
+},
+"lib:armor-139": {
+"by": "gemini",
+"caption": "Beige canvas military backpack with rolled sleeping bag, vintage style",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"backpack",
+"bag",
+"canvas",
+"military",
+"traveler",
+"gear",
+"explorer"
+]
+},
+"lib:armor-140": {
+"by": "gemini",
+"caption": "Small brown leather chest or satchel with golden straps",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"chest",
+"pouch",
+"satchel",
+"leather",
+"bag",
+"container",
+"brown"
+]
+},
+"lib:armor-141": {
+"by": "gemini",
+"caption": "Brown cloth military field cap or hat, vintage style",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cap",
+"hat",
+"military",
+"cloth",
+"headwear",
+"uniform",
+"vintage"
+]
+},
+"lib:armor-142": {
+"by": "gemini",
+"caption": "Open parchment map or document with brown details",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"map",
+"parchment",
+"paper",
+"scroll",
+"document",
+"history",
+"ancient"
+]
+},
+"lib:armor-143": {
+"by": "gemini",
+"caption": "Small brown wooden crate or chest illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"chest",
+"crate",
+"box",
+"wood",
+"wooden",
+"storage",
+"container"
+]
+},
+"lib:armor-144": {
+"by": "gemini",
+"caption": "Metallic steel helmet with gold trim and cheek guards, ancient style",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"helmet",
+"armor",
+"steel",
+"gold",
+"roman",
+"ancient",
+"warrior",
+"headgear"
+]
+},
 "lib:armor-145": {
 "by": "cloudflare",
 "caption": "Silver viking helmet with large gold horns",
@@ -2712,6 +2841,1643 @@
 "tribal",
 "culture",
 "bonnet"
+]
+},
+"lib:culture-006": {
+"by": "cloudflare",
+"caption": "Man in traditional Scottish kilt and black vest",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"scottish",
+"kilt",
+"tartan",
+"scotland",
+"highland",
+"costume"
+]
+},
+"lib:culture-007": {
+"by": "cloudflare",
+"caption": "Man in colorful patterned Andean poncho and hat",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"andean",
+"poncho",
+"peru",
+"bolivia",
+"traditional",
+"south america"
+]
+},
+"lib:culture-008": {
+"by": "cloudflare",
+"caption": "Man in ornate golden traditional robe",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"robe",
+"golden",
+"traditional",
+"middle eastern",
+"central asian",
+"costume"
+]
+},
+"lib:culture-009": {
+"by": "cloudflare",
+"caption": "Woman in traditional Slavic folk dress with red apron",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"slavic",
+"folk",
+"traditional",
+"costume",
+"eastern europe",
+"dress"
+]
+},
+"lib:culture-010": {
+"by": "cloudflare",
+"caption": "Woman in blue traditional Korean hanbok",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"hanbok",
+"korean",
+"korea",
+"traditional",
+"dress",
+"asia"
+]
+},
+"lib:culture-011": {
+"by": "cloudflare",
+"caption": "Woman in long dark blue traditional robe with orange trim",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"robe",
+"traditional",
+"middle eastern",
+"north african",
+"costume",
+"blue"
+]
+},
+"lib:culture-012": {
+"by": "cloudflare",
+"caption": "Woman in blue traditional folk dress with orange accents",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"folk",
+"traditional",
+"dress",
+"blue",
+"costume",
+"mediterranean"
+]
+},
+"lib:culture-013": {
+"by": "cloudflare",
+"caption": "Man in black traditional vest with red trim",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"vest",
+"traditional",
+"costume",
+"balkan",
+"greek",
+"turkish",
+"black"
+]
+},
+"lib:culture-014": {
+"by": "cloudflare",
+"caption": "Blue and red traditional ethnic costumes",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"clothing",
+"costume",
+"ethnic",
+"traditional",
+"folk",
+"apparel"
+]
+},
+"lib:culture-015": {
+"by": "cloudflare",
+"caption": "Black and white traditional male ethnic costume",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"clothing",
+"costume",
+"male",
+"ethnic",
+"traditional",
+"folk"
+]
+},
+"lib:culture-016": {
+"by": "cloudflare",
+"caption": "Red and blue ornate traditional male clothing",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"clothing",
+"costume",
+"male",
+"ethnic",
+"traditional",
+"folk"
+]
+},
+"lib:culture-017": {
+"by": "cloudflare",
+"caption": "Wooden violin and small percussion drum",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"violin",
+"musical instrument",
+"drum",
+"percussion",
+"music"
+]
+},
+"lib:culture-018": {
+"by": "cloudflare",
+"caption": "Golden pan flute musical instrument",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"pan flute",
+"panpipes",
+"musical instrument",
+"woodwind",
+"music"
+]
+},
+"lib:culture-019": {
+"by": "cloudflare",
+"caption": "Traditional wooden hand drum",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"drum",
+"percussion",
+"musical instrument",
+"djembe",
+"folk"
+]
+},
+"lib:culture-020": {
+"by": "cloudflare",
+"caption": "Red decorative folding hand fan",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"fan",
+"folding fan",
+"accessory",
+"red",
+"traditional"
+]
+},
+"lib:culture-021": {
+"by": "cloudflare",
+"caption": "Bronze tribal mask sculpture",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"mask",
+"tribal",
+"ethnic",
+"sculpture",
+"face",
+"culture"
+]
+},
+"lib:culture-022": {
+"by": "gemini",
+"caption": "Ornate red and navy blue oriental carpet illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"carpet",
+"rug",
+"tapestry",
+"textile",
+"pattern",
+"oriental",
+"persian"
+]
+},
+"lib:culture-023": {
+"by": "gemini",
+"caption": "Traditional Japanese kimono and Korean hanbok dresses illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"kimono",
+"hanbok",
+"dress",
+"costume",
+"traditional",
+"japan",
+"korea",
+"clothing"
+]
+},
+"lib:culture-024": {
+"by": "gemini",
+"caption": "Man wearing traditional Scottish tartan kilt illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"kilt",
+"scottish",
+"scotland",
+"tartan",
+"highland",
+"costume",
+"traditional",
+"clothing"
+]
+},
+"lib:culture-025": {
+"by": "gemini",
+"caption": "Woman wearing traditional European folk dress illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"folk costume",
+"dress",
+"traditional",
+"slavic",
+"european",
+"clothing",
+"bodice"
+]
+},
+"lib:culture-026": {
+"by": "gemini",
+"caption": "Traditional Central Asian gold kaftan robe illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"kaftan",
+"robe",
+"costume",
+"traditional",
+"clothing",
+"silk road",
+"oriental"
+]
+},
+"lib:culture-027": {
+"by": "gemini",
+"caption": "Woman wearing traditional green and yellow Indian sari illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"saree",
+"sari",
+"india",
+"indian",
+"traditional",
+"costume",
+"clothing",
+"dress"
+]
+},
+"lib:culture-028": {
+"by": "gemini",
+"caption": "Traditional dark green embroidered oriental robe illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"kaftan",
+"robe",
+"coat",
+"traditional",
+"embroidered",
+"oriental",
+"clothing"
+]
+},
+"lib:culture-029": {
+"by": "gemini",
+"caption": "Traditional blue embroidered kaftan robe with hat illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"kaftan",
+"robe",
+"costume",
+"traditional",
+"oriental",
+"clothing",
+"coat"
+]
+},
+"lib:culture-030": {
+"by": "cloudflare",
+"caption": "Traditional Slavic folk costume with red and black embroidery",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"folk dress",
+"slavic costume",
+"traditional clothing",
+"peasant outfit",
+"ethnic wear"
+]
+},
+"lib:culture-031": {
+"by": "cloudflare",
+"caption": "Ornate red and gold historical caftan with green accents",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"caftan",
+"traditional robe",
+"historical clothing",
+"oriental dress",
+"ethnic attire"
+]
+},
+"lib:culture-032": {
+"by": "cloudflare",
+"caption": "Long green historical robe with gold patterns",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"kaftan",
+"traditional robe",
+"green garment",
+"historical dress",
+"oriental clothing"
+]
+},
+"lib:culture-033": {
+"by": "cloudflare",
+"caption": "Ornate blue and gold ceremonial three-handled vessel",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"vessel",
+"ceremonial bowl",
+"antique pottery",
+"ornate container",
+"decorative bowl"
+]
+},
+"lib:culture-034": {
+"by": "cloudflare",
+"caption": "Single golden quill feather",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"feather",
+"quill",
+"golden feather",
+"writing tool",
+"plume"
+]
+},
+"lib:culture-035": {
+"by": "cloudflare",
+"caption": "Traditional wooden stringed musical instrument",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"lute",
+"mandolin",
+"musical instrument",
+"string instrument",
+"folk music"
+]
+},
+"lib:culture-036": {
+"by": "cloudflare",
+"caption": "Classic wooden violin",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"violin",
+"musical instrument",
+"string instrument",
+"classical music",
+"wooden violin"
+]
+},
+"lib:culture-037": {
+"by": "cloudflare",
+"caption": "Golden historical ewer and long ceremonial spoon",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"ewer",
+"pitcher",
+"golden vessel",
+"ceremonial spoon",
+"antique tableware"
+]
+},
+"lib:culture-038": {
+"by": "gemini",
+"caption": "Colorful patterned ornamental ceramic bowl with lid",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"bowl",
+"porcelain",
+"pottery",
+"ornamental",
+"decorative",
+"vessel",
+"ceramic"
+]
+},
+"lib:culture-039": {
+"by": "gemini",
+"caption": "Golden ornamental jar with blue floral patterns",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"jar",
+"vase",
+"golden",
+"ornamental",
+"decorative",
+"ceramic",
+"vessel"
+]
+},
+"lib:culture-040": {
+"by": "gemini",
+"caption": "Vintage brass lantern with lit interior lamp",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"lantern",
+"lamp",
+"light",
+"vintage",
+"brass",
+"candle",
+"oil lamp"
+]
+},
+"lib:culture-041": {
+"by": "gemini",
+"caption": "Golden engraved decorative vessel with lid",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"urn",
+"vase",
+"golden",
+"vessel",
+"engraved",
+"decorative",
+"jar"
+]
+},
+"lib:culture-042": {
+"by": "gemini",
+"caption": "Golden carved mask sculpture of ancient face",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"mask",
+"golden",
+"sculpture",
+"statue",
+"ancient",
+"carving",
+"face"
+]
+},
+"lib:culture-043": {
+"by": "gemini",
+"caption": "Ancient golden manuscript scroll with illustrations",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"scroll",
+"manuscript",
+"papyrus",
+"ancient",
+"parchment",
+"document",
+"history"
+]
+},
+"lib:culture-044": {
+"by": "gemini",
+"caption": "Desktop world globe on golden stand",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"globe",
+"world",
+"earth",
+"map",
+"geography",
+"planet",
+"stand"
+]
+},
+"lib:culture-045": {
+"by": "gemini",
+"caption": "Golden decorative chalice with lid and handles",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"cup",
+"trophy",
+"urn",
+"golden",
+"chalice",
+"vessel",
+"ornamental"
+]
+},
+"lib:culture-046": {
+"by": "cloudflare",
+"caption": "Blue and white patterned ceramic teapot sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"teapot",
+"ceramic",
+"pottery",
+"blue and white",
+"tea",
+"china"
+]
+},
+"lib:culture-047": {
+"by": "cloudflare",
+"caption": "Red and orange patterned oriental rug sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"rug",
+"carpet",
+"oriental",
+"persian",
+"pattern",
+"textile"
+]
+},
+"lib:culture-048": {
+"by": "cloudflare",
+"caption": "Red and gold patterned decorative textile sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"pattern",
+"red",
+"gold",
+"textile",
+"ornament",
+"decorative"
+]
+},
+"lib:culture-049": {
+"by": "cloudflare",
+"caption": "Blue face with red and yellow feathered headdress sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"mask",
+"indigenous",
+"tribal",
+"headdress",
+"feathers",
+"culture"
+]
+},
+"lib:culture-050": {
+"by": "cloudflare",
+"caption": "Golden ritual staff with ringed segments sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"gold",
+"staff",
+"ritual",
+"ceremonial",
+"ancient",
+"artifact"
+]
+},
+"lib:culture-051": {
+"by": "cloudflare",
+"caption": "Golden ceremonial staff with ringed segments sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"gold",
+"staff",
+"ritual",
+"ceremonial",
+"ancient",
+"artifact"
+]
+},
+"lib:culture-052": {
+"by": "cloudflare",
+"caption": "Golden telescope on a tripod sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"telescope",
+"astronomy",
+"science",
+"golden",
+"tripod",
+"spyglass"
+]
+},
+"lib:culture-053": {
+"by": "cloudflare",
+"caption": "Wooden hourglass with sand sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"hourglass",
+"sand",
+"time",
+"timer",
+"wood",
+"vintage"
+]
+},
+"lib:culture-054": {
+"by": "gemini",
+"caption": "Ornate gold-embossed ancient leather book icon",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"book",
+"tome",
+"grimoire",
+"manuscript",
+"gold",
+"leather",
+"literature",
+"history"
+]
+},
+"lib:culture-055": {
+"by": "gemini",
+"caption": "Golden armillary sphere astronomical navigation instrument icon",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"armillary sphere",
+"globe",
+"astronomy",
+"navigation",
+"gold",
+"renaissance",
+"science",
+"instrument"
+]
+},
+"lib:culture-056": {
+"by": "gemini",
+"caption": "Folded paper hand fan with orange and green patterns",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"fan",
+"hand fan",
+"folding fan",
+"oriental",
+"traditional",
+"accessory",
+"culture",
+"craft"
+]
+},
+"lib:culture-057": {
+"by": "gemini",
+"caption": "Golden bamboo panpipes musical instrument icon",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"pan flute",
+"panpipes",
+"syrinx",
+"musical instrument",
+"woodwind",
+"folk",
+"music",
+"bamboo"
+]
+},
+"lib:culture-058": {
+"by": "gemini",
+"caption": "Small closed ancient leather book illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"book",
+"tome",
+"journal",
+"leather",
+"ancient",
+"small",
+"history",
+"reading"
+]
+},
+"lib:culture-059": {
+"by": "gemini",
+"caption": "Golden Greek Corinthian helmet with red transverse plume",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"helmet",
+"greece",
+"spartan",
+"corinthian",
+"roman",
+"armor",
+"warrior",
+"crest"
+]
+},
+"lib:culture-060": {
+"by": "gemini",
+"caption": "Bronze ancient Greek helmet with large red horsehair crest",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"helmet",
+"greece",
+"spartan",
+"plume",
+"crest",
+"armor",
+"warrior",
+"ancient"
+]
+},
+"lib:culture-061": {
+"by": "gemini",
+"caption": "Ornate golden Roman centurion helmet with red crest and ear guards",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"helmet",
+"roman",
+"centurion",
+"legionnaire",
+"rome",
+"armor",
+"warrior",
+"plume"
+]
+},
+"lib:culture-062": {
+"by": "kilo",
+"caption": "Blue samurai helmet with gold trim and face guard.",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"samurai helmet",
+"japanese armor",
+"kabuto",
+"menpo",
+"warrior headgear",
+"ancient japan"
+]
+},
+"lib:culture-063": {
+"by": "kilo",
+"caption": "Silver medieval knight helmet with narrow eye slits.",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"knight helmet",
+"medieval armor",
+"great helm",
+"visor",
+"metal headgear",
+"european warrior"
+]
+},
+"lib:culture-064": {
+"by": "kilo",
+"caption": "Bearded ruler wearing ornate golden crown and ear flaps.",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"ancient king",
+"crown",
+"beard",
+"ruler portrait",
+"royal headgear",
+"historical figure"
+]
+},
+"lib:culture-065": {
+"by": "kilo",
+"caption": "Samurai helmet with golden horns and red neck guard.",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"samurai helmet",
+"japanese armor",
+"kabuto",
+"horns",
+"war mask",
+"ancient japan"
+]
+},
+"lib:culture-066": {
+"by": "kilo",
+"caption": "Golden pharaoh mask with striped royal headdress.",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"pharaoh mask",
+"egyptian king",
+"nemes headdress",
+"gold face",
+"ancient egypt",
+"ruler"
+]
+},
+"lib:culture-067": {
+"by": "kilo",
+"caption": "Blue faced crowned figure with ornate headdress.",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"blue king",
+"crown",
+"ancient ruler",
+"portrait",
+"royal illustration",
+"deity"
+]
+},
+"lib:culture-068": {
+"by": "kilo",
+"caption": "King wearing jeweled crown with red accents.",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king crown",
+"royalty",
+"monarch",
+"jewels",
+"ancient ruler",
+"portrait"
+]
+},
+"lib:culture-069": {
+"by": "kilo",
+"caption": "Crowned man in red robes with gold embroidery.",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"emperor",
+"crown",
+"medieval king",
+"red robe",
+"royalty",
+"historical portrait"
+]
+},
+"lib:culture-070": {
+"by": "kilo",
+"caption": "Medieval king portrait with gold crown and red robe.",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"king",
+"crown",
+"medieval",
+"monarch",
+"ruler",
+"beard",
+"portrait",
+"royalty"
+]
+},
+"lib:culture-071": {
+"by": "kilo",
+"caption": "Profile portrait of crowned man in green tunic.",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"king",
+"crown",
+"profile",
+"ancient",
+"monarch",
+"ruler",
+"beard",
+"illustration"
+]
+},
+"lib:culture-072": {
+"by": "kilo",
+"caption": "Silver medieval knight helmet with visor.",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"helmet",
+"knight",
+"medieval",
+"armor",
+"metal",
+"visor",
+"headgear"
+]
+},
+"lib:culture-073": {
+"by": "kilo",
+"caption": "Golden pharaoh mask with striped headdress.",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"pharaoh",
+"mask",
+"egypt",
+"gold",
+"ancient",
+"headdress",
+"king",
+"artifact"
+]
+},
+"lib:culture-074": {
+"by": "kilo",
+"caption": "Golden onion dome with blue windows and cross.",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"dome",
+"church",
+"russia",
+"orthodox",
+"gold",
+"architecture",
+"roof",
+"building"
+]
+},
+"lib:culture-075": {
+"by": "kilo",
+"caption": "Red kimono and black traditional robe with yellow sash.",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"kimono",
+"japan",
+"traditional",
+"clothing",
+"robe",
+"dress",
+"outfit",
+"fashion"
+]
+},
+"lib:culture-076": {
+"by": "kilo",
+"caption": "Yellow sari with purple drape on mannequin.",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"sari",
+"india",
+"traditional",
+"clothing",
+"dress",
+"yellow",
+"purple",
+"fabric"
+]
+},
+"lib:culture-077": {
+"by": "kilo",
+"caption": "White thobe and red ghutra traditional arab clothing.",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"thobe",
+"arab",
+"middle east",
+"traditional",
+"clothing",
+"white",
+"robe",
+"headscarf"
+]
+},
+"lib:culture-086": {
+"by": "cloudflare",
+"caption": "wooden lute or mandolin stringed instrument sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"lute",
+"mandolin",
+"music",
+"instrument",
+"string",
+"wood"
+]
+},
+"lib:culture-087": {
+"by": "cloudflare",
+"caption": "ancient golden bronze tribal mask sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"mask",
+"tribal",
+"bronze",
+"gold",
+"african",
+"sculpture",
+"ancient"
+]
+},
+"lib:culture-088": {
+"by": "cloudflare",
+"caption": "wooden mandolin musical instrument sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"mandolin",
+"lute",
+"music",
+"instrument",
+"string",
+"wood"
+]
+},
+"lib:culture-089": {
+"by": "cloudflare",
+"caption": "brown wooden lute musical instrument sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"lute",
+"mandolin",
+"music",
+"instrument",
+"string",
+"wood"
+]
+},
+"lib:culture-090": {
+"by": "cloudflare",
+"caption": "wooden djembe percussion drum sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"djembe",
+"drum",
+"percussion",
+"african",
+"music",
+"wood"
+]
+},
+"lib:culture-091": {
+"by": "cloudflare",
+"caption": "djembe drum and clay pottery vessel sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"drum",
+"djembe",
+"pottery",
+"vase",
+"clay",
+"african",
+"percussion"
+]
+},
+"lib:culture-092": {
+"by": "cloudflare",
+"caption": "ornate gold and brown patterned textile sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"pattern",
+"textile",
+"rug",
+"ornament",
+"gold",
+"fabric",
+"decorative"
+]
+},
+"lib:culture-093": {
+"by": "cloudflare",
+"caption": "man in traditional scottish kilt and hat sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"scotland",
+"kilt",
+"highland",
+"traditional",
+"man",
+"costume",
+"scottish"
+]
+},
+"lib:culture-094": {
+"by": "cloudflare",
+"caption": "Woman in traditional orange and red Indian saree",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"india",
+"saree",
+"traditional",
+"clothing",
+"culture",
+"ethnic",
+"woman"
+]
+},
+"lib:culture-095": {
+"by": "cloudflare",
+"caption": "Traditional Korean hanbok and Mexican charro clothing",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"korea",
+"mexico",
+"traditional",
+"clothing",
+"culture",
+"hanbok",
+"charro",
+"sombrero"
+]
+},
+"lib:culture-096": {
+"by": "cloudflare",
+"caption": "Woman in red Japanese kimono with parasol",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"japan",
+"kimono",
+"parasol",
+"traditional",
+"clothing",
+"culture",
+"oriental"
+]
+},
+"lib:culture-097": {
+"by": "cloudflare",
+"caption": "Man in traditional German lederhosen and hat",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"germany",
+"bavaria",
+"lederhosen",
+"traditional",
+"clothing",
+"culture",
+"alpine"
+]
+},
+"lib:culture-098": {
+"by": "cloudflare",
+"caption": "Men in traditional Greek fustanella and vests",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"greece",
+"balkans",
+"traditional",
+"clothing",
+"culture",
+"fustanella",
+"men"
+]
+},
+"lib:culture-099": {
+"by": "cloudflare",
+"caption": "Woman in traditional red and patterned tribal attire",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"tribal",
+"traditional",
+"clothing",
+"culture",
+"ethnic",
+"africa",
+"pattern"
+]
+},
+"lib:culture-100": {
+"by": "cloudflare",
+"caption": "Native American person in traditional feathered headdress",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"native american",
+"headdress",
+"tribal",
+"traditional",
+"culture",
+"feathers",
+"indigenous"
+]
+},
+"lib:culture-101": {
+"by": "cloudflare",
+"caption": "Traditional wooden banjo musical instrument",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"banjo",
+"instrument",
+"music",
+"stringed",
+"wooden",
+"traditional",
+"folk"
+]
+},
+"lib:culture-102": {
+"by": "gemini",
+"caption": "Brown wooden violin icon illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"violin",
+"fiddle",
+"instrument",
+"music",
+"string",
+"classical"
+]
+},
+"lib:culture-103": {
+"by": "gemini",
+"caption": "Ancient wooden plucked string instrument illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"lute",
+"instrument",
+"string",
+"ancient",
+"music",
+"traditional"
+]
+},
+"lib:culture-104": {
+"by": "gemini",
+"caption": "Yellow bamboo pan flute icon illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"pan flute",
+"panpipes",
+"instrument",
+"flute",
+"bamboo",
+"music",
+"folk"
+]
+},
+"lib:culture-105": {
+"by": "gemini",
+"caption": "Wooden goblet drum or djembe icon illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"drum",
+"djembe",
+"bongo",
+"percussion",
+"instrument",
+"music",
+"tribal"
+]
+},
+"lib:culture-106": {
+"by": "gemini",
+"caption": "Three decorative ceramic vases with patterns illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"vases",
+"pottery",
+"ceramics",
+"urns",
+"vessels",
+"crafts",
+"art"
+]
+},
+"lib:culture-107": {
+"by": "gemini",
+"caption": "Red and gold patterned square rug illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"rug",
+"carpet",
+"tapestry",
+"pattern",
+"textile",
+"persian",
+"oriental"
+]
+},
+"lib:culture-108": {
+"by": "gemini",
+"caption": "Carved wooden tribal face mask illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"mask",
+"tribal",
+"carving",
+"wood",
+"african",
+"ceremonial",
+"culture"
+]
+},
+"lib:culture-109": {
+"by": "gemini",
+"caption": "Colorful folded hand fan illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"fan",
+"hand fan",
+"folding fan",
+"oriental",
+"traditional",
+"accessory"
+]
+},
+"lib:culture-110": {
+"by": "cloudflare",
+"caption": "Two ornate golden ceramic vases with lids",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"vases",
+"jars",
+"pottery",
+"gold",
+"antique",
+"ceramic",
+"vessels"
+]
+},
+"lib:culture-111": {
+"by": "cloudflare",
+"caption": "Golden hourglass and an armillary sphere",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"hourglass",
+"armillary sphere",
+"time",
+"astronomy",
+"navigation",
+"antique",
+"gold"
+]
+},
+"lib:culture-112": {
+"by": "cloudflare",
+"caption": "Three antique golden ceramic jars",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"jars",
+"pottery",
+"gold",
+"antique",
+"vessels",
+"ceramics",
+"ancient"
+]
+},
+"lib:culture-113": {
+"by": "cloudflare",
+"caption": "Wooden chessboard with dark and light pieces",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"chess",
+"chessboard",
+"game",
+"wood",
+"strategy",
+"board game",
+"antique"
+]
+},
+"lib:culture-114": {
+"by": "cloudflare",
+"caption": "Old leather-bound antique book with ornate cover",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"book",
+"antique",
+"leather",
+"old",
+"literature",
+"history",
+"library"
+]
+},
+"lib:culture-115": {
+"by": "cloudflare",
+"caption": "Rolled old parchment paper or ancient scroll",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"parchment",
+"scroll",
+"paper",
+"old",
+"ancient",
+"document",
+"manuscript"
+]
+},
+"lib:culture-116": {
+"by": "cloudflare",
+"caption": "Woman wearing a traditional yellow and red Indian sari",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"woman",
+"sari",
+"india",
+"traditional",
+"clothing",
+"culture",
+"ethnic"
+]
+},
+"lib:culture-117": {
+"by": "cloudflare",
+"caption": "Two men in traditional historical attire",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"men",
+"traditional",
+"clothing",
+"historical",
+"costume",
+"culture",
+"ethnic"
 ]
 }
 }
