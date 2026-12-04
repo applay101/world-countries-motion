@@ -1,0 +1,78 @@
+{
+ "request": "test-fa",
+ "started": "2026-12-04 17:18 UTC",
+ "results": [
+  {
+   "id": "fa",
+   "ok": true,
+   "text": "سال گذشته چهل و دو میلیون نفر به ژاپن پرواز کردند.",
+   "provider": "kilo",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "seconds": 5.7,
+   "usage": {
+    "prompt_tokens": 37,
+    "completion_tokens": 219,
+    "total_tokens": 256,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0,
+     "upstream_inference_prompt_cost": 0,
+     "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 203,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "tried": []
+  },
+  {
+   "id": "titles",
+   "ok": true,
+   "text": "[\"Why Chile Is One of a Kind\",\"Chile: The World's Most Unique Nation\",\"What Makes Chile Unlike Any Other Country\",\"Discover Chile's Unmatched Geography & Culture\",\"Chile Explained: No Other Country Compares\"]",
+   "provider": "kilo",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "seconds": 13.9,
+   "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 913,
+    "total_tokens": 975,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0,
+     "upstream_inference_prompt_cost": 0,
+     "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 865,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "json": [
+    "Why Chile Is One of a Kind",
+    "Chile: The World's Most Unique Nation",
+    "What Makes Chile Unlike Any Other Country",
+    "Discover Chile's Unmatched Geography & Culture",
+    "Chile Explained: No Other Country Compares"
+   ],
+   "tried": []
+  }
+ ],
+ "finished": "2026-12-04 17:18 UTC"
+}
