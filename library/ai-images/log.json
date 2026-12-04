@@ -1,0 +1,10 @@
+{
+ "f22dba330e49": {
+  "category": "travel",
+  "prompt": "a vintage brown leather suitcase covered in colourful travel stickers",
+  "stickers": [
+   "travel-059"
+  ],
+  "model": "cloudflare/flux-1-schnell (free)"
+ }
+}
