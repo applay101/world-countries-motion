@@ -68,7 +68,7 @@ def main():
                               'lon': float(m['longitude']) if m.get('longitude') else None, 'lat': float(m['latitude']) if m.get('latitude') else None,
                               'values': {}}
     try:
-        rc = get('https://restcountries.com/v3.1/all?fields=name,cca2,cca3,ccn3,capital,languages,currencies,borders,latlng,area,landlocked')
+        rc = get('https://restcountries.com/v3.1/all?fields=name,cca2,cca3,ccn3,capital,languages,currencies,borders,latlng,landlocked')
         for c in rc:
             x = countries.get(c.get('cca3'))
             if not x:

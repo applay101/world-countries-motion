@@ -7,6 +7,7 @@ Every number comes with its year and source, ready for a `note` field and the de
     python3 pipeline/facts.py --keys                          # the value keys
 
 Always say the year ("in 2023") in the script: the latest World Bank year differs by indicator and country.
+Values older than 4 years are marked OLD (e.g. World Bank tourism arrivals stop around 2020): use a newer official source then.
 """
 import argparse, json, os, sys
 
@@ -27,6 +28,11 @@ def find(cs, q):
         if q in (c['iso3'].lower(), (c.get('iso2') or '').lower()) or q == c['name'].lower() or q == (c.get('common_name') or '').lower():
             return c
     return next((c for c in cs.values() if q in c['name'].lower() or q in (c.get('common_name') or '').lower()), None)
+
+
+import datetime
+OLD = datetime.date.today().year - 4
+def age(v): return '  <- OLD DATA, find a newer official source' if v['year'] < OLD else ''
 
 
 def fmt(v):
@@ -53,7 +59,7 @@ def main():
         src = rows[0][1]['values'][a.rank] if rows else {}
         print(f"{src.get('label', a.rank)} - {src.get('source', '')} {src.get('url', '')}")
         for k, (v, c) in enumerate(rows[:a.n], 1):
-            print(f"{k:3}. {c['name']:32} {fmt(v):>18}  ({c['values'][a.rank]['year']})  iso2={c['iso2']} isoNum={c.get('isoNum')}")
+            print(f"{k:3}. {c['name']:32} {fmt(v):>18}  ({c['values'][a.rank]['year']})  iso2={c['iso2']} isoNum={c.get('isoNum')}{age(c['values'][a.rank])}")
         return
     if a.race:
         s = json.load(open(os.path.join(F, 'series', a.race + '.json')))
@@ -71,7 +77,7 @@ def main():
     if c.get('languages'):
         print('languages:', ', '.join(c['languages']), '| currencies:', ', '.join(c.get('currencies', [])), '| borders:', ', '.join(c.get('borders', [])))
     for k, v in sorted(c['values'].items()):
-        print(f"  {k:22} {fmt(v['value']):>18}  ({v['year']})  {v['source']}")
+        print(f"  {k:22} {fmt(v['value']):>18}  ({v['year']})  {v['source']}{age(v)}")
     print('library updated', lib.get('updated'))
 
 
