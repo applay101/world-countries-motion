@@ -6,7 +6,7 @@ release never hits GitHub's asset limit), lists every GLB model in library/model
 and builds a numbered preview sheet per kit from the kit's own preview images (library/models/previews/<kit>.jpg).
 Use in a script: {"type": "model", "models": [["castle-kit/tower-square", "Medieval tower", "tower"]]}.
 """
-import io, json, os, re, subprocess, sys, urllib.request, zipfile
+import io, json, os, re, subprocess, sys, time, urllib.request, zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIB = os.path.join(ROOT, 'library', 'models')
@@ -16,18 +16,30 @@ REPO = os.environ.get('GITHUB_REPOSITORY', 'applay101/world-countries-motion')
 TAG = 'library-models'
 UA = {'User-Agent': 'Mozilla/5.0 (world-countries-motion model library; github.com/applay101)'}
 KITS = ['castle-kit', 'pirate-kit', 'car-kit', 'city-kit-commercial', 'city-kit-suburban', 'city-kit-roads', 'space-kit', 'train-kit',
-        'watercraft-pack', 'nature-kit', 'fantasy-town-kit', 'market-kit', 'holiday-kit', 'survival-kit', 'tower-defense-kit', 'graveyard-kit']
+        'nature-kit', 'fantasy-town-kit', 'holiday-kit', 'survival-kit', 'tower-defense-kit', 'graveyard-kit', 'mini-market']
 
 
-def fetch(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r:
+import http.cookiejar
+_OPENER = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+
+
+def fetch(url, referer=None):
+    h = dict(UA)
+    if referer: h['Referer'] = referer
+    with _OPENER.open(urllib.request.Request(url, headers=h), timeout=120) as r:
         return r.read()
 
 
 def zip_link(kit):
-    html = fetch(f'https://kenney.nl/assets/{kit}').decode('utf-8', 'replace')
-    links = re.findall(r'href="([^"]+\.zip)"', html)
-    return links[0] if links else None
+    """kenney.nl hands out a fresh signed link: the page carries data-download-id, /download-link/<id> answers {"url": ...}."""
+    page = f'https://kenney.nl/assets/{kit}'
+    html = fetch(page).decode('utf-8', 'replace')
+    m = re.search(r'data-download-id="([^"]+)"', html)
+    if not m:
+        links = re.findall(r'href="([^"]+\.zip)"', html)
+        return links[0] if links else None
+    d = json.loads(fetch(f'https://kenney.nl/download-link/{m.group(1)}', referer=page).decode())
+    return d.get('url')
 
 
 def preview_sheet(kit, z, models):
@@ -66,7 +78,8 @@ def main():
             link = zip_link(kit)
             if not link:
                 print('no zip link for', kit); continue
-            data = fetch(link if link.startswith('http') else 'https://kenney.nl' + link)
+            data = fetch(link if link.startswith('http') else 'https://kenney.nl' + link, referer=f'https://kenney.nl/assets/{kit}')
+            time.sleep(2)
         except Exception as e:
             print('skip', kit, e); continue
         z = zipfile.ZipFile(io.BytesIO(data))

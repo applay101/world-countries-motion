@@ -41,7 +41,7 @@ def get_json(url):
 
 
 def search(q, category, length, n):
-    params = {'q': q, 'license_type': 'commercial,modification', 'page_size': max(10, n * 4), 'mature': 'false'}
+    params = {'q': q, 'license_type': 'commercial,modification', 'page_size': min(20, max(10, n * 4)), 'mature': 'false'}
     if category: params['category'] = category
     if length: params['length'] = length
     return get_json('https://api.openverse.org/v1/audio/?' + urllib.parse.urlencode(params)).get('results', [])
