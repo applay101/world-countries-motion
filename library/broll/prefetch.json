@@ -16,5 +16,31 @@
    "canadian rocky mountains"
   ],
   "by": "gemini/gemini-3.6-flash"
+ },
+ "f818f068dcec": {
+  "idea": "FOLLOW-UP (best performer 11–13 Nov: \"The ENTIRE History of the World in 10 Minutes\", 85 views in 2.5 days, about 3× the",
+  "queries": [
+   "Roman Colosseum exterior",
+   "Great Wall sunrise",
+   "Mongolian steppe landscape"
+  ],
+  "pictures": [
+   "ancient world map",
+   "imperial atlas illustration"
+  ],
+  "by": "groq/openai/gpt-oss-120b"
+ },
+ "b22a4ab9cb51": {
+  "idea": "FOLLOW-UP (same world-history theme): Countries That No Longer Exist: 10 lost countries on a map (USSR, Yugoslavia, Czec",
+  "queries": [
+   "Prussian castle ruins",
+   "Yugoslavian coastline drone",
+   "Ottoman Istanbul skyline"
+  ],
+  "pictures": [
+   "historical political map",
+   "antique country borders"
+  ],
+  "by": "groq/openai/gpt-oss-120b"
  }
 }

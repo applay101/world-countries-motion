@@ -1,0 +1,53 @@
+[
+ {
+  "id": "music-upbeat-01",
+  "kind": "music",
+  "mood": "upbeat",
+  "title": "Set Sail",
+  "creator": "Densle",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "page_url": "https://www.jamendo.com/track/1200112",
+  "source": "jamendo",
+  "source_id": "0e5ae417-f11c-4730-a00f-548203f9d912",
+  "duration": 240.0,
+  "file": "music-upbeat-01.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/music-upbeat-01.mp3",
+  "credit": "\"Set Sail\" by Densle, licensed CC BY 3.0 (https://www.jamendo.com/track/1200112)",
+  "tags": [
+   "adventure",
+   "happy",
+   "instrumental",
+   "nature",
+   "orchestra",
+   "speed_medium",
+   "traveling",
+   "upbeat"
+  ]
+ },
+ {
+  "id": "music-upbeat-02",
+  "kind": "music",
+  "mood": "upbeat",
+  "title": "Late Nights",
+  "creator": "Lyvo",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "page_url": "https://www.jamendo.com/track/1763109",
+  "source": "jamendo",
+  "source_id": "7a21cf0a-9eba-4012-a2b0-93c994a18c89",
+  "duration": 197.49,
+  "file": "music-upbeat-02.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/music-upbeat-02.mp3",
+  "credit": "\"Late Nights\" by Lyvo, licensed CC BY 3.0 (https://www.jamendo.com/track/1763109)",
+  "tags": [
+   "drummachine",
+   "happy",
+   "instrumental",
+   "speed_high",
+   "synthesizer",
+   "travel",
+   "upbeat"
+  ]
+ }
+]

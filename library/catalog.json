@@ -214,5 +214,2504 @@
 "medieval",
 "bolt"
 ]
+},
+"lib:armor-017": {
+"by": "gemini",
+"caption": "Two ancient breastplates, silver and green fantasy lorica armor cutouts",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"armor",
+"cuirass",
+"breastplate",
+"roman",
+"fantasy",
+"lorica",
+"chestpiece"
+]
+},
+"lib:armor-018": {
+"by": "gemini",
+"caption": "Two scale mail cuirasses, metallic and red leather accent cutouts",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"armor",
+"scale mail",
+"cuirass",
+"lamellar",
+"ancient armor",
+"chestpiece"
+]
+},
+"lib:armor-019": {
+"by": "gemini",
+"caption": "Two lamellar armor cuirasses, golden bronze and silver cutouts",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"armor",
+"scale mail",
+"cuirass",
+"lamellar",
+"bronze armor",
+"chestpiece"
+]
+},
+"lib:armor-020": {
+"by": "gemini",
+"caption": "Curved ancient dagger illustration with dark blade and golden handle",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"dagger",
+"knife",
+"blade",
+"weapon",
+"curved knife",
+"ancient weapon"
+]
+},
+"lib:armor-021": {
+"by": "gemini",
+"caption": "Oval golden shield with central boss illustration cutout",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"shield",
+"golden shield",
+"oval shield",
+"roman shield",
+"armor",
+"defense"
+]
+},
+"lib:armor-022": {
+"by": "gemini",
+"caption": "Straight ancient gladius sword illustration cutout",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"sword",
+"gladius",
+"shortsword",
+"weapon",
+"blade",
+"ancient weapon"
+]
+},
+"lib:armor-023": {
+"by": "gemini",
+"caption": "Two crossed double-headed battle axes with wooden handles cutout",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"axe",
+"battleaxe",
+"weapon",
+"double axe",
+"viking axe",
+"ancient weapon"
+]
+},
+"lib:armor-024": {
+"by": "gemini",
+"caption": "Two long double-headed battle axes cutout illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"axe",
+"battleaxe",
+"weapon",
+"poleaxe",
+"double axe",
+"ancient weapon"
+]
+},
+"lib:armor-025": {
+"by": "cloudflare",
+"caption": "Medieval wooden crossbow, brown and tan colors",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"crossbow",
+"weapon",
+"medieval",
+"archery",
+"siege",
+"antique"
+]
+},
+"lib:armor-026": {
+"by": "cloudflare",
+"caption": "Wooden quiver filled with arrows, brown tones",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"quiver",
+"arrows",
+"archery",
+"weapon",
+"medieval",
+"ancient"
+]
+},
+"lib:armor-027": {
+"by": "cloudflare",
+"caption": "Medieval crossbow and wooden siege catapult on wheels",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"catapult",
+"ballista",
+"crossbow",
+"siege engine",
+"weapon",
+"medieval"
+]
+},
+"lib:armor-028": {
+"by": "cloudflare",
+"caption": "Tan medieval canvas military tent with peaked roof",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"tent",
+"camp",
+"medieval",
+"canvas",
+"military",
+"shelter"
+]
+},
+"lib:armor-029": {
+"by": "cloudflare",
+"caption": "Ancient beige military tent, canvas style",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"tent",
+"camp",
+"canvas",
+"military",
+"shelter",
+"ancient"
+]
+},
+"lib:armor-030": {
+"by": "cloudflare",
+"caption": "Red and gold medieval military banner on a pole",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"banner",
+"flag",
+"standard",
+"medieval",
+"red",
+"gold",
+"military"
+]
+},
+"lib:armor-031": {
+"by": "cloudflare",
+"caption": "Two medieval shields, gold and dark metal colors",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"shield",
+"armor",
+"protection",
+"medieval",
+"gold",
+"metal",
+"warfare"
+]
+},
+"lib:armor-032": {
+"by": "cloudflare",
+"caption": "Golden ancient Greek hoplite helmet with red crest",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"helmet",
+"greek",
+"spartan",
+"armor",
+"gold",
+"red",
+"ancient"
+]
+},
+"lib:armor-033": {
+"by": "gemini",
+"caption": "Steel plate armor suit illustration on grey background",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"armor",
+"plate armor",
+"medieval",
+"steel",
+"knight",
+"chestplate",
+"cuirass"
+]
+},
+"lib:armor-034": {
+"by": "gemini",
+"caption": "Plate armor and scale armor suits illustration side by side",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"armor",
+"plate armor",
+"scale armor",
+"lamellar",
+"medieval",
+"knight",
+"suit of armor"
+]
+},
+"lib:armor-035": {
+"by": "gemini",
+"caption": "Medieval heraldic shield and knight plate armor illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"shield",
+"heraldry",
+"armor",
+"knight",
+"medieval",
+"cross",
+"coat of arms"
+]
+},
+"lib:armor-036": {
+"by": "gemini",
+"caption": "Bronze Corinthian helmet with red crest illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"helmet",
+"corinthian",
+"spartan",
+"greek",
+"roman",
+"crest",
+"plume",
+"antiquity"
+]
+},
+"lib:armor-037": {
+"by": "gemini",
+"caption": "Ancient metal helmet and Japanese samurai kabuto helmet illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"helmet",
+"samurai",
+"kabuto",
+"japanese",
+"roman",
+"warrior",
+"antiquity"
+]
+},
+"lib:armor-038": {
+"by": "gemini",
+"caption": "Medieval steel great helm knight helmet illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"helmet",
+"great helm",
+"knight",
+"medieval",
+"steel",
+"crusader",
+"armor"
+]
+},
+"lib:armor-039": {
+"by": "gemini",
+"caption": "Roman galea soldier helmet illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"helmet",
+"roman",
+"galea",
+"legionnaire",
+"antiquity",
+"soldier",
+"armor"
+]
+},
+"lib:armor-040": {
+"by": "gemini",
+"caption": "Red heraldic shield with golden lion rampant illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"shield",
+"lion",
+"heraldry",
+"medieval",
+"coat of arms",
+"lion rampant",
+"knight"
+]
+},
+"lib:armor-041": {
+"by": "cloudflare",
+"caption": "Gold and black medieval shield with mace sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"shield",
+"mace",
+"medieval",
+"weapon",
+"armor",
+"gold",
+"combat"
+]
+},
+"lib:armor-042": {
+"by": "cloudflare",
+"caption": "Double-headed battle axe sticker in silver and gold",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"axe",
+"labrys",
+"weapon",
+"medieval",
+"battle",
+"double axe",
+"armor"
+]
+},
+"lib:armor-043": {
+"by": "cloudflare",
+"caption": "Medieval sword sticker with gold hilt and silver blade",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"sword",
+"weapon",
+"medieval",
+"blade",
+"gold",
+"steel",
+"knight"
+]
+},
+"lib:armor-044": {
+"by": "cloudflare",
+"caption": "Curved golden saber or scimitar weapon sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"saber",
+"scimitar",
+"sword",
+"curved",
+"weapon",
+"gold",
+"medieval"
+]
+},
+"lib:armor-045": {
+"by": "cloudflare",
+"caption": "Medieval sword sticker with gold hilt and silver blade",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"sword",
+"weapon",
+"medieval",
+"blade",
+"gold",
+"knight",
+"steel"
+]
+},
+"lib:armor-046": {
+"by": "cloudflare",
+"caption": "Ornate gold and silver medieval sword sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"sword",
+"weapon",
+"medieval",
+"gold",
+"blade",
+"knight",
+"combat"
+]
+},
+"lib:armor-047": {
+"by": "cloudflare",
+"caption": "Single-headed battle axe sticker with gold hilt",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"axe",
+"battle axe",
+"weapon",
+"medieval",
+"gold",
+"combat",
+"armor"
+]
+},
+"lib:armor-048": {
+"by": "cloudflare",
+"caption": "Antique flintlock pistol sticker in silver and gold",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"pistol",
+"handgun",
+"flintlock",
+"antique",
+"weapon",
+"firearm",
+"old"
+]
+},
+"lib:armor-049": {
+"by": "cloudflare",
+"caption": "Wooden longbow with string, brown and tan colors",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bow",
+"archery",
+"weapon",
+"medieval",
+"wood",
+"hunting",
+"longbow"
+]
+},
+"lib:armor-050": {
+"by": "cloudflare",
+"caption": "Medieval wooden crossbow, brown and tan colors",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"crossbow",
+"weapon",
+"archery",
+"siege",
+"medieval",
+"wood"
+]
+},
+"lib:armor-051": {
+"by": "cloudflare",
+"caption": "Medieval steel sword with gold hilt, silver and gold",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"sword",
+"blade",
+"weapon",
+"knight",
+"medieval",
+"steel",
+"combat"
+]
+},
+"lib:armor-052": {
+"by": "cloudflare",
+"caption": "Golden spiked morning star mace on a stand",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"mace",
+"morning star",
+"spiked",
+"weapon",
+"medieval",
+"gold",
+"combat"
+]
+},
+"lib:armor-053": {
+"by": "cloudflare",
+"caption": "Antique black cannon on a wooden wheeled carriage",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cannon",
+"artillery",
+"weapon",
+"warfare",
+"gunpowder",
+"siege",
+"military"
+]
+},
+"lib:armor-054": {
+"by": "cloudflare",
+"caption": "Ancient Greek style silver helmet with red crest",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helmet",
+"spartan",
+"greek",
+"roman",
+"warrior",
+"armor",
+"ancient",
+"crest"
+]
+},
+"lib:armor-055": {
+"by": "cloudflare",
+"caption": "Medieval silver plate armor with red accents",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"armor",
+"knight",
+"plate armor",
+"medieval",
+"suit",
+"protection",
+"steel"
+]
+},
+"lib:armor-056": {
+"by": "cloudflare",
+"caption": "Ancient Greek style silver and gold helmet",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helmet",
+"spartan",
+"greek",
+"roman",
+"warrior",
+"armor",
+"ancient",
+"gold"
+]
+},
+"lib:armor-057": {
+"by": "gemini",
+"caption": "Red and silver steel plate breastplate armor icon cutout",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"armor",
+"breastplate",
+"cuirass",
+"medieval",
+"knight",
+"steel",
+"red"
+]
+},
+"lib:armor-058": {
+"by": "gemini",
+"caption": "Steel medieval helmet with nasal guard and gold trim icon cutout",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"helmet",
+"helm",
+"medieval",
+"knight",
+"steel",
+"headgear",
+"armor"
+]
+},
+"lib:armor-059": {
+"by": "gemini",
+"caption": "Japanese samurai kabuto helmet with gold horns icon cutout",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"samurai",
+"kabuto",
+"helmet",
+"japan",
+"japanese",
+"armor",
+"gold"
+]
+},
+"lib:armor-060": {
+"by": "gemini",
+"caption": "Horned steel and bronze Viking helmet icon cutout",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"viking",
+"helmet",
+"horned",
+"warrior",
+"medieval",
+"bronze",
+"steel"
+]
+},
+"lib:armor-061": {
+"by": "gemini",
+"caption": "Conical silver helmet with top spike icon cutout",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"helmet",
+"conical",
+"spike",
+"medieval",
+"eastern",
+"steel",
+"armor"
+]
+},
+"lib:armor-062": {
+"by": "gemini",
+"caption": "Silver steel breastplate armor with gold trim icon cutout",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"armor",
+"cuirass",
+"plate armor",
+"knight",
+"medieval",
+"silver",
+"gold"
+]
+},
+"lib:armor-063": {
+"by": "gemini",
+"caption": "Silver plate armor cuirass and chainmail coat icons cutout",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"armor",
+"chainmail",
+"cuirass",
+"knight",
+"medieval",
+"hauberk",
+"steel"
+]
+},
+"lib:armor-064": {
+"by": "gemini",
+"caption": "Golden bronze plate suit of body armor icon cutout",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"armor",
+"gold",
+"bronze",
+"plate armor",
+"cuirass",
+"knight",
+"medieval"
+]
+},
+"lib:armor-065": {
+"by": "cloudflare",
+"caption": "Red heater shield with gold spokes and silver boss, medieval",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"shield",
+"medieval",
+"armor",
+"red",
+"gold",
+"knight",
+"heraldry"
+]
+},
+"lib:armor-066": {
+"by": "cloudflare",
+"caption": "Round and heater shields, red, silver, and gold, medieval",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"shields",
+"medieval",
+"armor",
+"round shield",
+"heater shield",
+"combat"
+]
+},
+"lib:armor-067": {
+"by": "cloudflare",
+"caption": "Oval red shield with gold spokes and central boss",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"shield",
+"oval shield",
+"medieval",
+"red",
+"gold",
+"armor",
+"heraldry"
+]
+},
+"lib:armor-068": {
+"by": "cloudflare",
+"caption": "Red heater shield with gold lion rampant, medieval heraldry",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"shield",
+"lion",
+"heraldry",
+"medieval",
+"red",
+"gold",
+"emblem"
+]
+},
+"lib:armor-069": {
+"by": "cloudflare",
+"caption": "Round red shield with gold spokes and central boss",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"shield",
+"round shield",
+"medieval",
+"red",
+"gold",
+"armor",
+"buckler"
+]
+},
+"lib:armor-070": {
+"by": "cloudflare",
+"caption": "Long medieval sword and wooden ladder",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"sword",
+"ladder",
+"medieval",
+"weapon",
+"wood",
+"steel",
+"siege"
+]
+},
+"lib:armor-071": {
+"by": "cloudflare",
+"caption": "Medieval wooden crossbow with string",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"crossbow",
+"weapon",
+"medieval",
+"wood",
+"archery",
+"siege",
+"bow"
+]
+},
+"lib:armor-072": {
+"by": "cloudflare",
+"caption": "Medieval spear with wooden shaft and steel tip",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"spear",
+"polearm",
+"weapon",
+"medieval",
+"wood",
+"steel",
+"combat"
+]
+},
+"lib:armor-073": {
+"by": "gemini",
+"caption": "Brown wooden and metal crossbow weapon icon on grey background",
+"flags": [
+"blurry",
+"cutout"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"crossbow",
+"weapon",
+"ballista",
+"medieval",
+"archery",
+"siege",
+"icon"
+]
+},
+"lib:armor-074": {
+"by": "gemini",
+"caption": "Brown wooden siege frame icon on grey background",
+"flags": [
+"blurry",
+"cutout"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"siege",
+"catapult",
+"ballista",
+"wooden",
+"medieval",
+"engine",
+"icon"
+]
+},
+"lib:armor-075": {
+"by": "gemini",
+"caption": "Brown and black wooden wheeled cannon icon on grey background",
+"flags": [
+"blurry",
+"cutout"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"cannon",
+"artillery",
+"weapon",
+"wheel",
+"medieval",
+"siege",
+"icon"
+]
+},
+"lib:armor-076": {
+"by": "gemini",
+"caption": "Brown wooden heavy cannon icon on grey background",
+"flags": [
+"blurry",
+"cutout"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"cannon",
+"artillery",
+"siege",
+"weapon",
+"wheeled",
+"icon",
+"medieval"
+]
+},
+"lib:armor-077": {
+"by": "gemini",
+"caption": "Brown wooden trebuchet catapult icon on grey background",
+"flags": [
+"blurry",
+"cutout"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"trebuchet",
+"catapult",
+"siege",
+"engine",
+"wooden",
+"medieval",
+"icon"
+]
+},
+"lib:armor-078": {
+"by": "gemini",
+"caption": "Brown wooden field cannon icon on grey background",
+"flags": [
+"blurry",
+"cutout"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"cannon",
+"artillery",
+"siege",
+"wooden",
+"weapon",
+"icon",
+"medieval"
+]
+},
+"lib:armor-079": {
+"by": "gemini",
+"caption": "Brown wooden siege mortar cannon icon on grey background",
+"flags": [
+"blurry",
+"cutout"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"mortar",
+"cannon",
+"artillery",
+"siege",
+"weapon",
+"icon",
+"medieval"
+]
+},
+"lib:armor-080": {
+"by": "gemini",
+"caption": "Brown wooden wheeled siege tower icon on grey background",
+"flags": [
+"blurry",
+"cutout"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"siege tower",
+"battering ram",
+"siege",
+"engine",
+"wooden",
+"medieval",
+"icon"
+]
+},
+"lib:armor-081": {
+"by": "cloudflare",
+"caption": "antique bronze cannon with wheels, historical artillery",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cannon",
+"artillery",
+"weapon",
+"bronze",
+"war",
+"military"
+]
+},
+"lib:armor-082": {
+"by": "cloudflare",
+"caption": "ornate silver and gold medieval knight helmet",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helmet",
+"armor",
+"knight",
+"medieval",
+"silver",
+"gold"
+]
+},
+"lib:armor-083": {
+"by": "cloudflare",
+"caption": "highly decorative gold ornate medieval helmet",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helmet",
+"armor",
+"gold",
+"ornate",
+"medieval",
+"headgear"
+]
+},
+"lib:armor-084": {
+"by": "cloudflare",
+"caption": "two historical helmets, silver and gold with red crest",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helmets",
+"armor",
+"historical",
+"gold",
+"silver",
+"crest"
+]
+},
+"lib:armor-085": {
+"by": "cloudflare",
+"caption": "golden roman style helmet with large red crest",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helmet",
+"roman",
+"crest",
+"gold",
+"armor",
+"ancient"
+]
+},
+"lib:armor-086": {
+"by": "cloudflare",
+"caption": "silver ancient helmet with large red crest",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helmet",
+"roman",
+"crest",
+"silver",
+"armor",
+"ancient"
+]
+},
+"lib:armor-087": {
+"by": "cloudflare",
+"caption": "ornate gold helmet featuring a lion design",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helmet",
+"lion",
+"gold",
+"ornate",
+"armor",
+"decorative"
+]
+},
+"lib:armor-088": {
+"by": "cloudflare",
+"caption": "detailed silver medieval knight helmet",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helmet",
+"armor",
+"knight",
+"medieval",
+"silver",
+"steel"
+]
+},
+"lib:armor-089": {
+"by": "cloudflare",
+"caption": "Japanese samurai kabuto helmet with gold horns, black and gold",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"samurai",
+"kabuto",
+"japanese",
+"helmet",
+"shogun",
+"warrior",
+"bushido"
+]
+},
+"lib:armor-090": {
+"by": "cloudflare",
+"caption": "Golden muscle cuirass plate armor, medieval fantasy style",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"gold",
+"armor",
+"cuirass",
+"knight",
+"fantasy",
+"warrior",
+"metal"
+]
+},
+"lib:armor-091": {
+"by": "cloudflare",
+"caption": "Dark bronze lamellar armor, ancient warrior style",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"lamellar",
+"scale",
+"bronze",
+"ancient",
+"armor",
+"warrior",
+"medieval"
+]
+},
+"lib:armor-092": {
+"by": "cloudflare",
+"caption": "Silver steel plate armor, medieval knight style",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"silver",
+"steel",
+"plate armor",
+"knight",
+"medieval",
+"warrior",
+"metal"
+]
+},
+"lib:armor-093": {
+"by": "cloudflare",
+"caption": "Silver plate armor with gold trim, medieval knight style",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"silver",
+"gold",
+"plate armor",
+"knight",
+"medieval",
+"warrior",
+"royal"
+]
+},
+"lib:armor-094": {
+"by": "cloudflare",
+"caption": "Ornate blue and gold patterned armor, fantasy style",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"blue",
+"gold",
+"ornate",
+"fantasy",
+"armor",
+"pattern",
+"warrior"
+]
+},
+"lib:armor-095": {
+"by": "cloudflare",
+"caption": "Blue and silver plate armor, medieval knight style",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"blue",
+"silver",
+"plate armor",
+"knight",
+"medieval",
+"warrior",
+"steel"
+]
+},
+"lib:armor-096": {
+"by": "cloudflare",
+"caption": "Dark bronze scale armor, ancient warrior style",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"scale",
+"bronze",
+"ancient",
+"armor",
+"warrior",
+"medieval",
+"protection"
+]
+},
+"lib:armor-097": {
+"by": "gemini",
+"caption": "Ornate silver and gold knight cuirass plate armor",
+"flags": [
+"blurry",
+"low-res"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"armor",
+"cuirass",
+"breastplate",
+"knight",
+"medieval",
+"plate armor"
+]
+},
+"lib:armor-098": {
+"by": "gemini",
+"caption": "Black and gold decorated medieval cuirass armor",
+"flags": [
+"blurry",
+"low-res"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"armor",
+"cuirass",
+"breastplate",
+"knight",
+"medieval",
+"gold"
+]
+},
+"lib:armor-099": {
+"by": "gemini",
+"caption": "Engraved silver and gold knight cuirass armor",
+"flags": [
+"blurry",
+"low-res"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"armor",
+"cuirass",
+"breastplate",
+"knight",
+"medieval",
+"engraved"
+]
+},
+"lib:armor-100": {
+"by": "gemini",
+"caption": "Silver and gold plate armor breastplate icon",
+"flags": [
+"blurry",
+"low-res"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"armor",
+"cuirass",
+"breastplate",
+"knight",
+"medieval",
+"steel"
+]
+},
+"lib:armor-101": {
+"by": "gemini",
+"caption": "Dark blue and gold decorated knight breastplate armor",
+"flags": [
+"blurry",
+"low-res"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"armor",
+"cuirass",
+"breastplate",
+"knight",
+"medieval",
+"blue"
+]
+},
+"lib:armor-102": {
+"by": "gemini",
+"caption": "Wooden battle axe and mace weapon icons",
+"flags": [
+"blurry",
+"low-res"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"axe",
+"mace",
+"club",
+"weapon",
+"medieval",
+"battle axe"
+]
+},
+"lib:armor-103": {
+"by": "gemini",
+"caption": "Round bronze and red patterned medieval shield",
+"flags": [
+"blurry",
+"low-res"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"shield",
+"round shield",
+"bronze",
+"red",
+"medieval",
+"defense"
+]
+},
+"lib:armor-104": {
+"by": "gemini",
+"caption": "Round golden bronze patterned medieval shield",
+"flags": [
+"blurry",
+"low-res"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"shield",
+"round shield",
+"bronze",
+"gold",
+"medieval",
+"defense"
+]
+},
+"lib:armor-105": {
+"by": "gemini",
+"caption": "Silver medieval heater shield with red cross ornament",
+"flags": [
+"blurry",
+"sticker",
+"low resolution"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"shield",
+"crusader",
+"medieval",
+"knight",
+"cross",
+"armor",
+"heraldry"
+]
+},
+"lib:armor-106": {
+"by": "gemini",
+"caption": "Ornate round metal shield with gold spokes and central boss",
+"flags": [
+"blurry",
+"sticker",
+"low resolution"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"shield",
+"round shield",
+"viking",
+"greek",
+"hoplite",
+"armor",
+"bronze"
+]
+},
+"lib:armor-107": {
+"by": "gemini",
+"caption": "Ancient decorated bronze blade or short sword artifact",
+"flags": [
+"blurry",
+"sticker",
+"low resolution"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"weapon",
+"bronze",
+"sword",
+"dagger",
+"ancient",
+"artifact",
+"china"
+]
+},
+"lib:armor-108": {
+"by": "gemini",
+"caption": "Olive green shoulder fired rocket launcher weapon icon",
+"flags": [
+"blurry",
+"sticker",
+"low resolution"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"rocket launcher",
+"bazooka",
+"rpg",
+"weapon",
+"military",
+"modern war"
+]
+},
+"lib:armor-109": {
+"by": "gemini",
+"caption": "Olive green military missile projectile with pointed tip",
+"flags": [
+"blurry",
+"sticker",
+"low resolution"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"missile",
+"rocket",
+"weapon",
+"warhead",
+"military",
+"artillery"
+]
+},
+"lib:armor-110": {
+"by": "gemini",
+"caption": "Vintage wooden flintlock musket rifle with silver metal barrel",
+"flags": [
+"blurry",
+"sticker",
+"low resolution"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"musket",
+"rifle",
+"gun",
+"flintlock",
+"gunpowder",
+"antique",
+"weapon"
+]
+},
+"lib:armor-111": {
+"by": "gemini",
+"caption": "Silver Roman helmet with prominent red crested plume",
+"flags": [
+"sticker",
+"low resolution"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"roman",
+"helmet",
+"centurion",
+"galea",
+"plume",
+"ancient",
+"armor"
+]
+},
+"lib:armor-112": {
+"by": "gemini",
+"caption": "Golden crowned medieval knight helmet icon",
+"flags": [
+"blurry",
+"sticker",
+"low resolution"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"helmet",
+"crown",
+"medieval",
+"knight",
+"king",
+"armor",
+"helm"
+]
+},
+"lib:armor-113": {
+"by": "cloudflare",
+"caption": "Black and gold Japanese samurai kabuto helmet sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"samurai",
+"helmet",
+"kabuto",
+"japan",
+"armor",
+"warrior"
+]
+},
+"lib:armor-114": {
+"by": "cloudflare",
+"caption": "Silver medieval knight plate armor torso sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"knight",
+"armor",
+"plate",
+"medieval",
+"steel",
+"suit"
+]
+},
+"lib:armor-115": {
+"by": "cloudflare",
+"caption": "Silver medieval knight plate armor torso sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"knight",
+"armor",
+"plate",
+"medieval",
+"steel",
+"warrior"
+]
+},
+"lib:armor-116": {
+"by": "cloudflare",
+"caption": "Orange and grey lamellar armor sets sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"lamellar",
+"armor",
+"medieval",
+"warrior",
+"protection",
+"historical"
+]
+},
+"lib:armor-117": {
+"by": "cloudflare",
+"caption": "Gold colored lamellar armor sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"lamellar",
+"armor",
+"gold",
+"medieval",
+"warrior",
+"protection"
+]
+},
+"lib:armor-118": {
+"by": "cloudflare",
+"caption": "Tan colored lamellar armor sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"lamellar",
+"armor",
+"tan",
+"medieval",
+"warrior",
+"protection"
+]
+},
+"lib:armor-119": {
+"by": "cloudflare",
+"caption": "Long grey and gold scale armor sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"scale",
+"armor",
+"medieval",
+"warrior",
+"protection",
+"historical"
+]
+},
+"lib:armor-120": {
+"by": "cloudflare",
+"caption": "Red and white ceremonial oriental armor robe sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"robe",
+"armor",
+"red",
+"white",
+"oriental",
+"ceremonial",
+"historical"
+]
+},
+"lib:armor-121": {
+"by": "cloudflare",
+"caption": "long blue and gold historical robe sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"robe",
+"clothing",
+"costume",
+"historical",
+"blue",
+"gold",
+"garment"
+]
+},
+"lib:armor-122": {
+"by": "cloudflare",
+"caption": "long brown and gold historical robe sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"robe",
+"clothing",
+"costume",
+"historical",
+"brown",
+"gold",
+"garment"
+]
+},
+"lib:armor-123": {
+"by": "cloudflare",
+"caption": "long green and gold historical robe sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"robe",
+"clothing",
+"costume",
+"historical",
+"green",
+"gold",
+"garment"
+]
+},
+"lib:armor-124": {
+"by": "cloudflare",
+"caption": "long blue and bright gold historical robe sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"robe",
+"clothing",
+"costume",
+"historical",
+"blue",
+"gold",
+"garment"
+]
+},
+"lib:armor-125": {
+"by": "cloudflare",
+"caption": "tan safari explorer shirt and shorts sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"safari",
+"explorer",
+"outfit",
+"tan",
+"beige",
+"clothing",
+"shorts",
+"shirt"
+]
+},
+"lib:armor-126": {
+"by": "cloudflare",
+"caption": "yellow patterned tropical shirt and shorts sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"tropical",
+"pattern",
+"yellow",
+"gold",
+"clothing",
+"shorts",
+"shirt",
+"outfit"
+]
+},
+"lib:armor-127": {
+"by": "cloudflare",
+"caption": "olive green safari shirt and shorts sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"safari",
+"military",
+"olive",
+"green",
+"clothing",
+"shorts",
+"shirt",
+"outfit"
+]
+},
+"lib:armor-128": {
+"by": "cloudflare",
+"caption": "tan patterned tropical shirt and shorts sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"tropical",
+"pattern",
+"tan",
+"gold",
+"clothing",
+"shorts",
+"shirt",
+"outfit"
+]
+},
+"lib:armor-129": {
+"by": "gemini",
+"caption": "Pair of brown leather high combat boots game icon sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"boots",
+"footwear",
+"combat",
+"leather",
+"military",
+"gear",
+"icon"
+]
+},
+"lib:armor-130": {
+"by": "gemini",
+"caption": "Pair of brown leather military boots game icon sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"boots",
+"footwear",
+"military",
+"leather",
+"shoes",
+"gear",
+"icon"
+]
+},
+"lib:armor-131": {
+"by": "gemini",
+"caption": "Brown clay water flask canteen vessel game icon sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"flask",
+"canteen",
+"jug",
+"water",
+"pottery",
+"vessel",
+"icon"
+]
+},
+"lib:armor-132": {
+"by": "gemini",
+"caption": "Pair of brown leather ankle boots game icon sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"boots",
+"shoes",
+"footwear",
+"leather",
+"short boots",
+"gear",
+"icon"
+]
+},
+"lib:armor-133": {
+"by": "gemini",
+"caption": "Brown leather waist belt with pouches game icon sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"belt",
+"pouch",
+"waistband",
+"leather",
+"utility",
+"inventory",
+"icon"
+]
+},
+"lib:armor-134": {
+"by": "gemini",
+"caption": "Red fabric cloak with gold fringe game icon sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"cloak",
+"cape",
+"drape",
+"red",
+"fabric",
+"garment",
+"icon"
+]
+},
+"lib:armor-135": {
+"by": "gemini",
+"caption": "Blue and yellow patterned cloak tabard game icon sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"cloak",
+"robe",
+"tabard",
+"blue",
+"pattern",
+"garment",
+"icon"
+]
+},
+"lib:armor-136": {
+"by": "gemini",
+"caption": "Beige conical thatch hut structure game icon sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"hut",
+"tent",
+"shelter",
+"thatch",
+"building",
+"structure",
+"icon"
+]
+},
+"lib:armor-145": {
+"by": "cloudflare",
+"caption": "Silver viking helmet with large gold horns",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"viking",
+"helmet",
+"horns",
+"nordic",
+"warrior",
+"armor",
+"medieval"
+]
+},
+"lib:armor-146": {
+"by": "cloudflare",
+"caption": "Silver roman style helmet with gold trim",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helmet",
+"armor",
+"roman",
+"silver",
+"gold",
+"ancient",
+"warrior"
+]
+},
+"lib:armor-147": {
+"by": "cloudflare",
+"caption": "Silver medieval knight helmet with visor",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helmet",
+"knight",
+"armor",
+"visor",
+"silver",
+"medieval",
+"warrior"
+]
+},
+"lib:armor-148": {
+"by": "cloudflare",
+"caption": "Golden ancient ceremonial helmet",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helmet",
+"gold",
+"ancient",
+"armor",
+"ceremonial",
+"warrior",
+"roman"
+]
+},
+"lib:armor-149": {
+"by": "cloudflare",
+"caption": "Silver roman centurion helmet with gold trim",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helmet",
+"armor",
+"roman",
+"silver",
+"gold",
+"centurion",
+"warrior"
+]
+},
+"lib:armor-150": {
+"by": "cloudflare",
+"caption": "Ornate circular gold shield with patterns",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"shield",
+"gold",
+"circular",
+"armor",
+"pattern",
+"ancient",
+"warrior"
+]
+},
+"lib:armor-151": {
+"by": "cloudflare",
+"caption": "White crusader shield with brown cross",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"shield",
+"crusader",
+"cross",
+"white",
+"medieval",
+"knight",
+"armor"
+]
+},
+"lib:armor-152": {
+"by": "cloudflare",
+"caption": "Black shield with gold cross and swords",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"shield",
+"black",
+"gold",
+"cross",
+"swords",
+"medieval",
+"knight",
+"armor"
+]
+},
+"lib:armor-153": {
+"by": "cloudflare",
+"caption": "Circular gold and black patterned shield emblem",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"shield",
+"emblem",
+"gold",
+"black",
+"circular",
+"armor",
+"icon",
+"medieval"
+]
+},
+"lib:armor-154": {
+"by": "cloudflare",
+"caption": "Red and gold shield emblem with spoke design",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"shield",
+"emblem",
+"red",
+"gold",
+"heraldry",
+"icon",
+"medieval",
+"armor"
+]
+},
+"lib:armor-155": {
+"by": "cloudflare",
+"caption": "Gold heater shield with intricate spoke pattern",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"shield",
+"gold",
+"heater shield",
+"armor",
+"emblem",
+"medieval",
+"icon"
+]
+},
+"lib:armor-156": {
+"by": "cloudflare",
+"caption": "Circular black and gold sunburst emblem",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"emblem",
+"sunburst",
+"gold",
+"black",
+"circular",
+"icon",
+"medieval",
+"armor"
+]
+},
+"lib:armor-157": {
+"by": "cloudflare",
+"caption": "Dark green banner with gold eagle emblem",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"banner",
+"flag",
+"eagle",
+"gold",
+"green",
+"heraldry",
+"medieval",
+"icon"
+]
+},
+"lib:armor-158": {
+"by": "cloudflare",
+"caption": "Red banner with gold lion emblem",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"banner",
+"flag",
+"lion",
+"red",
+"gold",
+"heraldry",
+"medieval",
+"icon"
+]
+},
+"lib:armor-159": {
+"by": "cloudflare",
+"caption": "Red banner with gold circular heraldic emblem",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"banner",
+"flag",
+"red",
+"gold",
+"heraldry",
+"emblem",
+"medieval",
+"icon"
+]
+},
+"lib:armor-160": {
+"by": "cloudflare",
+"caption": "Olive and tan military style uniform jackets",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"uniform",
+"jacket",
+"military",
+"tunic",
+"olive",
+"tan",
+"clothing",
+"apparel"
+]
+},
+"lib:armor-161": {
+"by": "cloudflare",
+"caption": "Green military officer tunic with belt and medals",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"military",
+"uniform",
+"army",
+"officer",
+"green",
+"jacket",
+"historical"
+]
+},
+"lib:culture-001": {
+"by": "cloudflare",
+"caption": "Person in traditional Arab clothing and red headscarf",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"arab",
+"middle east",
+"traditional",
+"clothing",
+"ghutra",
+"shemagh",
+"culture"
+]
+},
+"lib:culture-002": {
+"by": "cloudflare",
+"caption": "Woman in traditional red and gold Indian saree",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"india",
+"saree",
+"traditional",
+"clothing",
+"woman",
+"ethnic",
+"red",
+"sari"
+]
+},
+"lib:culture-003": {
+"by": "cloudflare",
+"caption": "Person in traditional Mexican clothing and large sombrero",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"mexico",
+"sombrero",
+"traditional",
+"clothing",
+"mexican",
+"folk",
+"costume"
+]
+},
+"lib:culture-004": {
+"by": "cloudflare",
+"caption": "Person wearing a traditional red Japanese kimono",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"japan",
+"kimono",
+"traditional",
+"clothing",
+"japanese",
+"red",
+"ethnic",
+"asian"
+]
+},
+"lib:culture-005": {
+"by": "cloudflare",
+"caption": "Native American person in large feathered headdress",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"native american",
+"headdress",
+"feathers",
+"indigenous",
+"tribal",
+"culture",
+"bonnet"
+]
 }
 }
