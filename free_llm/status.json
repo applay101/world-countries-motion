@@ -1,0 +1,365 @@
+{
+ "checked_at": "2026-12-04 17:16 UTC",
+ "working": [
+  "kilo",
+  "ovh"
+ ],
+ "providers": [
+  {
+   "id": "gemini",
+   "name": "Google Gemini",
+   "priority": 10,
+   "key_env": "GEMINI_API_KEY",
+   "extra_env": [],
+   "keyless": false,
+   "signup": "https://aistudio.google.com/app/apikey",
+   "limits": "No card. Daily quota per model (see AI Studio).",
+   "commercial": true,
+   "available": false,
+   "ok": null
+  },
+  {
+   "id": "groq",
+   "name": "Groq",
+   "priority": 20,
+   "key_env": "GROQ_API_KEY",
+   "extra_env": [],
+   "keyless": false,
+   "signup": "https://console.groq.com/keys",
+   "limits": "No card. Per model: 30 RPM, 1,000 req/day, 200K tokens/day.",
+   "commercial": true,
+   "available": false,
+   "ok": null
+  },
+  {
+   "id": "runcrate",
+   "name": "Runcrate",
+   "priority": 30,
+   "key_env": "RUNCRATE_API_KEY",
+   "extra_env": [],
+   "keyless": false,
+   "signup": "https://www.runcrate.ai/dashboard/api-keys",
+   "limits": "Sign in with GitHub (account 30+ days old), no card. Weekly allowance, resets Monday.",
+   "commercial": true,
+   "available": false,
+   "ok": null
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA NIM",
+   "priority": 40,
+   "key_env": "NVIDIA_API_KEY",
+   "extra_env": [],
+   "keyless": false,
+   "signup": "https://build.nvidia.com/explore/discover",
+   "limits": "Free with NVIDIA Developer Program. Rate-limited per model.",
+   "commercial": false,
+   "available": false,
+   "ok": null
+  },
+  {
+   "id": "openrouter",
+   "name": "OpenRouter (:free models)",
+   "priority": 50,
+   "key_env": "OPENROUTER_API_KEY",
+   "extra_env": [],
+   "keyless": false,
+   "signup": "https://openrouter.ai/keys",
+   "limits": "50 requests/day across all free models (20 RPM).",
+   "commercial": true,
+   "available": false,
+   "ok": null
+  },
+  {
+   "id": "cloudflare",
+   "name": "Cloudflare Workers AI",
+   "priority": 60,
+   "key_env": "CF_API_TOKEN",
+   "extra_env": [
+    "CF_ACCOUNT_ID"
+   ],
+   "keyless": false,
+   "signup": "https://dash.cloudflare.com/profile/api-tokens",
+   "limits": "No card. 10,000 neurons/day shared by all models.",
+   "commercial": true,
+   "available": false,
+   "ok": null
+  },
+  {
+   "id": "zai",
+   "name": "Z AI (Zhipu)",
+   "priority": 70,
+   "key_env": "ZAI_API_KEY",
+   "extra_env": [],
+   "keyless": false,
+   "signup": "https://open.bigmodel.cn/usercenter/apikeys",
+   "limits": "No card. 1 request at a time.",
+   "commercial": true,
+   "available": false,
+   "ok": null
+  },
+  {
+   "id": "gonka",
+   "name": "Gonka Broker",
+   "priority": 75,
+   "key_env": "GONKA_API_KEY",
+   "extra_env": [],
+   "keyless": false,
+   "signup": "https://app.gonkabroker.com/signup",
+   "limits": "No card, phone check. About 1M tokens/month.",
+   "commercial": true,
+   "available": false,
+   "ok": null
+  },
+  {
+   "id": "kilo",
+   "name": "Kilo Code (no key)",
+   "priority": 80,
+   "key_env": "KILO_API_KEY",
+   "extra_env": [],
+   "keyless": true,
+   "signup": "https://app.kilo.ai/profile",
+   "limits": "No signup. 200 requests/hour per IP.",
+   "commercial": true,
+   "available": true,
+   "ok": true,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "seconds": 2.1,
+   "errors": []
+  },
+  {
+   "id": "ovh",
+   "name": "OVHcloud AI Endpoints (no key)",
+   "priority": 85,
+   "key_env": "OVH_API_KEY",
+   "extra_env": [],
+   "keyless": true,
+   "signup": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+   "limits": "No signup. 2 requests/minute per IP per model.",
+   "commercial": true,
+   "available": true,
+   "ok": true,
+   "model": "Qwen3.5-397B-A17B",
+   "seconds": 2.2,
+   "errors": []
+  },
+  {
+   "id": "llm7",
+   "name": "LLM7.io (no key)",
+   "priority": 90,
+   "key_env": "LLM7_API_KEY",
+   "extra_env": [],
+   "keyless": true,
+   "signup": "https://token.llm7.io",
+   "limits": "No signup. Undocumented, can stop any time.",
+   "commercial": true,
+   "available": true,
+   "ok": false,
+   "model": null,
+   "seconds": null,
+   "errors": [
+    "gpt-oss:20b: HTTP 429: {\"error\":{\"message\":\"Your free token allowance has been reached. Please retry in 3600 seconds. To continue with pay-as-you-go, add funds to your accou"
+   ]
+  }
+ ],
+ "upstream": {
+  "last_updated": "2026-11-15",
+  "new_providers": [
+   {
+    "name": "Aion Labs",
+    "url": "https://www.aionlabs.ai/app/api-keys/",
+    "about": "Permanent free tier. API access requires verifying a payment card, which is never charged. 15 RPM, 20K tokens/day. Specialized for roleplay and storytelling."
+   },
+   {
+    "name": "Cohere",
+    "url": "https://dashboard.cohere.com/api-keys",
+    "about": "Free \"Trial\" API key, no credit card. 1,000 API calls/month. Non-commercial use only."
+   },
+   {
+    "name": "AxForge",
+    "url": "https://console.axforge.ai/",
+    "about": "Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible."
+   },
+   {
+    "name": "ModelScope",
+    "url": "https://modelscope.cn/my/myaccesstoken",
+    "about": "Free API-Inference for registered users. Requires Alibaba Cloud account binding + real-name verification."
+   },
+   {
+    "name": "SiliconFlow",
+    "url": "https://cloud.siliconflow.cn/account/ak",
+    "about": "Permanently free models, no credit card required. Identity verification required. 100+ models in the catalog, most of them paid."
+   }
+  ],
+  "other_models": [
+   {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "modality": "Text + Image + Audio + Video",
+    "limit": "—"
+   },
+   {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash-lite",
+    "modality": "Text + Image + Audio + Video",
+    "limit": "—"
+   },
+   {
+    "provider": "gemini",
+    "model": "gemma-4-31b-it",
+    "modality": "Text + Image",
+    "limit": "—"
+   },
+   {
+    "provider": "gemini",
+    "model": "gemma-4-26b-a4b-it",
+    "modality": "Text + Image",
+    "limit": "—"
+   },
+   {
+    "provider": "zai",
+    "model": "glm-4.5-flash",
+    "modality": "Text (reasoning)",
+    "limit": "1 concurrent request"
+   },
+   {
+    "provider": "zai",
+    "model": "glm-4.6v-flash",
+    "modality": "Multimodal",
+    "limit": "1 concurrent request"
+   },
+   {
+    "provider": "cloudflare",
+    "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "modality": "Multimodal",
+    "limit": "10K neurons/day (shared)"
+   },
+   {
+    "provider": "cloudflare",
+    "model": "@cf/zai-org/glm-4.7-flash",
+    "modality": "Text",
+    "limit": "10K neurons/day (shared)"
+   },
+   {
+    "provider": "cloudflare",
+    "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+    "modality": "Text + Vision",
+    "limit": "10K neurons/day (shared)"
+   },
+   {
+    "provider": "gonka",
+    "model": "zai-org/GLM-5.3-Flash",
+    "modality": "Text (reasoning)",
+    "limit": "~1M tokens/month (shared, varies by model)"
+   },
+   {
+    "provider": "gonka",
+    "model": "BAAI/bge-m3",
+    "modality": "Embeddings",
+    "limit": "~1M tokens/month (shared, varies by model)"
+   },
+   {
+    "provider": "kilo",
+    "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "modality": "Multimodal",
+    "limit": "200 req/hr"
+   },
+   {
+    "provider": "kilo",
+    "model": "openrouter/free",
+    "modality": "Text",
+    "limit": "200 req/hr"
+   },
+   {
+    "provider": "kilo",
+    "model": "stealth/glyph-cluster",
+    "modality": "Text (code)",
+    "limit": "200 req/hr"
+   },
+   {
+    "provider": "llm7",
+    "model": "codestral-latest",
+    "modality": "Text",
+    "limit": "Not published"
+   },
+   {
+    "provider": "openrouter",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "modality": "Text + Image + Video",
+    "limit": "20 RPM, 50 RPD"
+   },
+   {
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "modality": "Text",
+    "limit": "20 RPM, 50 RPD"
+   },
+   {
+    "provider": "openrouter",
+    "model": "recursive/flint-v1.0:free",
+    "modality": "Text",
+    "limit": "20 RPM, 50 RPD"
+   },
+   {
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "modality": "Text + Image + Video",
+    "limit": "20 RPM, 50 RPD"
+   },
+   {
+    "provider": "openrouter",
+    "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "modality": "Text + Image + Audio + Video",
+    "limit": "20 RPM, 50 RPD"
+   },
+   {
+    "provider": "ovh",
+    "model": "gpt-oss-20b",
+    "modality": "Text",
+    "limit": "2 RPM (anonymous)"
+   },
+   {
+    "provider": "ovh",
+    "model": "Meta-Llama-3_3-70B-Instruct",
+    "modality": "Text",
+    "limit": "2 RPM (anonymous)"
+   },
+   {
+    "provider": "ovh",
+    "model": "Qwen3.8-27B",
+    "modality": "Text + Vision",
+    "limit": "2 RPM (anonymous)"
+   },
+   {
+    "provider": "ovh",
+    "model": "Qwen3.6-27B",
+    "modality": "Text + Vision",
+    "limit": "2 RPM (anonymous)"
+   },
+   {
+    "provider": "ovh",
+    "model": "Qwen3.5-9B",
+    "modality": "Text + Vision",
+    "limit": "2 RPM (anonymous)"
+   },
+   {
+    "provider": "ovh",
+    "model": "Mistral-Small-3.2-24B-Instruct-2506",
+    "modality": "Text + Vision",
+    "limit": "2 RPM (anonymous)"
+   },
+   {
+    "provider": "runcrate",
+    "model": "zai-org/GLM-5.3",
+    "modality": "Text (reasoning)",
+    "limit": "Weekly allowance (shared)"
+   },
+   {
+    "provider": "runcrate",
+    "model": "openai/gpt-oss-120b",
+    "modality": "Text (reasoning)",
+    "limit": "Weekly allowance (shared)"
+   }
+  ]
+ }
+}
