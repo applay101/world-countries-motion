@@ -1,6 +1,9 @@
 {
- "checked_at": "2026-12-04 17:25 UTC",
+ "checked_at": "2026-12-04 17:58 UTC",
  "working": [
+  "gemini",
+  "groq",
+  "cloudflare",
   "kilo",
   "ovh"
  ],
@@ -15,8 +18,13 @@
    "signup": "https://aistudio.google.com/app/apikey",
    "limits": "No card. Daily quota per model (see AI Studio).",
    "commercial": true,
-   "available": false,
-   "ok": null
+   "available": true,
+   "ok": true,
+   "model": "gemini-3.6-flash",
+   "seconds": 28.4,
+   "errors": [
+    "gemini-3.8-flash: TimeoutError: The read operation timed out"
+   ]
   },
   {
    "id": "groq",
@@ -28,8 +36,11 @@
    "signup": "https://console.groq.com/keys",
    "limits": "No card. Per model: 30 RPM, 1,000 req/day, 200K tokens/day.",
    "commercial": true,
-   "available": false,
-   "ok": null
+   "available": true,
+   "ok": true,
+   "model": "openai/gpt-oss-120b",
+   "seconds": 0.5,
+   "errors": []
   },
   {
    "id": "runcrate",
@@ -82,8 +93,11 @@
    "signup": "https://dash.cloudflare.com/profile/api-tokens",
    "limits": "No card. 10,000 neurons/day shared by all models.",
    "commercial": true,
-   "available": false,
-   "ok": null
+   "available": true,
+   "ok": true,
+   "model": "@cf/openai/gpt-oss-120b",
+   "seconds": 1.8,
+   "errors": []
   },
   {
    "id": "zai",
@@ -124,7 +138,7 @@
    "available": true,
    "ok": true,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "seconds": 1.8,
+   "seconds": 1.9,
    "errors": []
   },
   {
@@ -140,7 +154,7 @@
    "available": true,
    "ok": true,
    "model": "Qwen3.5-397B-A17B",
-   "seconds": 2.2,
+   "seconds": 3.1,
    "errors": []
   },
   {
@@ -340,7 +354,7 @@
   {
    "kind": "عکس",
    "name": "Cloudflare FLUX.1 schnell (~150 عکس در روز)",
-   "ready": false,
+   "ready": true,
    "key": "CF_API_TOKEN + CF_ACCOUNT_ID"
   },
   {
