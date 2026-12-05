@@ -65,5 +65,25 @@
    "alpine oil painting"
   ],
   "by": "gemini/gemini-3.6-flash"
+ },
+ "9a7660c7537c": {
+  "idea": "[tutorial] Schengen visa: how to apply step by step (home-affairs.ec.europa.eu + the embassy site; documents checklist, ",
+  "queries": [
+   "Paris skyline aerial",
+   "Rome colosseum sunset",
+   "Amsterdam canal bridge"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.8-flash"
+ },
+ "874eca476a16": {
+  "idea": "The World's Most Powerful Passports 2026: All 199 Countries Ranked (1.3M; latest Henley Passport Index; `morph` countdow",
+  "queries": [
+   "Singapore marina skyline",
+   "Tokyo city aerial",
+   "Earth rotating space"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.8-flash"
  }
 }

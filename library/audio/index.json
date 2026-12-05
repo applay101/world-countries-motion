@@ -52,6 +52,32 @@
   ]
  },
  {
+  "id": "music-asia-03",
+  "kind": "music",
+  "mood": "asia",
+  "title": "240224_2647-2_FR_Traditional_Chinese_orchestra_with_walla",
+  "creator": "kevp888",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page_url": "https://freesound.org/people/kevp888/sounds/725442",
+  "source": "freesound",
+  "source_id": "c0ba1f8f-8170-437c-a364-d6338aa8a11e",
+  "duration": 240.0,
+  "file": "music-asia-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/music-asia-03.mp3",
+  "credit": "\"240224_2647-2_FR_Traditional_Chinese_orchestra_with_walla\" by kevp888, licensed CC BY 4.0 (https://freesound.org/people/kevp888/sounds/725442)",
+  "tags": [
+   "Asia",
+   "Asian",
+   "China",
+   "Chinese",
+   "France",
+   "Rueil-Malmaison",
+   "ambience",
+   "atmosphere"
+  ]
+ },
+ {
   "id": "music-documentary-01",
   "kind": "music",
   "mood": "documentary",
@@ -91,6 +117,58 @@
    "documentaries",
    "emotional",
    "expressive",
+   "films"
+  ]
+ },
+ {
+  "id": "music-documentary-03",
+  "kind": "music",
+  "mood": "documentary",
+  "title": "Meditative Background Music Space Travel",
+  "creator": "Muyo5438",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page_url": "https://freesound.org/people/Muyo5438/sounds/712109",
+  "source": "freesound",
+  "source_id": "7abf36ed-c3b1-4367-bbf9-94124e30548a",
+  "duration": 141.73,
+  "file": "music-documentary-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/music-documentary-03.mp3",
+  "credit": "\"Meditative Background Music Space Travel\" by Muyo5438, licensed CC BY 4.0 (https://freesound.org/people/Muyo5438/sounds/712109)",
+  "tags": [
+   "ambient",
+   "astronomy",
+   "celestial",
+   "documentary",
+   "earth",
+   "explorer",
+   "galaxy",
+   "meditation"
+  ]
+ },
+ {
+  "id": "music-documentary-04",
+  "kind": "music",
+  "mood": "documentary",
+  "title": "Soft Ambient Atmosphere for Nature Documentaries",
+  "creator": "UNIVERSFIELD",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page_url": "https://freesound.org/people/UNIVERSFIELD/sounds/726894",
+  "source": "freesound",
+  "source_id": "7d03449e-6ddc-4660-8997-ac00f5430d03",
+  "duration": 132.85,
+  "file": "music-documentary-04.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/music-documentary-04.mp3",
+  "credit": "\"Soft Ambient Atmosphere for Nature Documentaries\" by UNIVERSFIELD, licensed CC BY 4.0 (https://freesound.org/people/UNIVERSFIELD/sounds/726894)",
+  "tags": [
+   "ambience",
+   "ambient",
+   "atmospheric",
+   "calm",
+   "documentary",
+   "emotional",
+   "film",
    "films"
   ]
  },
@@ -144,6 +222,58 @@
    "atmosphere",
    "cinematic",
    "covenent"
+  ]
+ },
+ {
+  "id": "music-epic-03",
+  "kind": "music",
+  "mood": "epic",
+  "title": "Suspense Orchestral Soundtrack - Hurricane",
+  "creator": "MusicByMisterbates",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/MusicByMisterbates/sounds/608813",
+  "source": "freesound",
+  "source_id": "c58b126c-aa99-4596-a8c6-fc08b53a24a6",
+  "duration": 116.45,
+  "file": "music-epic-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/music-epic-03.mp3",
+  "credit": "\"Suspense Orchestral Soundtrack - Hurricane\" by MusicByMisterbates (CC0)",
+  "tags": [
+   "ambient",
+   "atmosphere",
+   "background",
+   "best",
+   "cinematic",
+   "classical-music",
+   "drama",
+   "dramatic"
+  ]
+ },
+ {
+  "id": "music-epic-04",
+  "kind": "music",
+  "mood": "epic",
+  "title": "Eflat Minor Synth Pad.wav",
+  "creator": "BuytheField",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/BuytheField/sounds/437220",
+  "source": "freesound",
+  "source_id": "d4212ca3-c420-4d6e-8a1c-1624ddac7dc7",
+  "duration": 80.11,
+  "file": "music-epic-04.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/music-epic-04.mp3",
+  "credit": "\"Eflat Minor Synth Pad.wav\" by BuytheField (CC0)",
+  "tags": [
+   "Rachmaninoff",
+   "Synth",
+   "attention-getting",
+   "booming",
+   "brass",
+   "cinematic",
+   "classical",
+   "deep"
   ]
  },
  {
@@ -251,6 +381,58 @@
   ]
  },
  {
+  "id": "music-tension-03",
+  "kind": "music",
+  "mood": "tension",
+  "title": "Suspenseful Strings Music 01",
+  "creator": "Magmi.Soundtracks",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/Magmi.Soundtracks/sounds/475737",
+  "source": "freesound",
+  "source_id": "b22c3e69-5781-4abd-b2de-4a529b2e6aa2",
+  "duration": 192.98,
+  "file": "music-tension-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/music-tension-03.mp3",
+  "credit": "\"Suspenseful Strings Music 01\" by Magmi.Soundtracks (CC0)",
+  "tags": [
+   "Amb",
+   "Ambient",
+   "Atmosphere",
+   "Atmospheric",
+   "Cinematic",
+   "Dark",
+   "Eerie",
+   "Film"
+  ]
+ },
+ {
+  "id": "music-tension-04",
+  "kind": "music",
+  "mood": "tension",
+  "title": "Enter a World of Suspense with “Darkest Thursday”, A Cinematic Electronic Track",
+  "creator": "kjartan_abel",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page_url": "https://freesound.org/people/kjartan_abel/sounds/558271",
+  "source": "freesound",
+  "source_id": "b7a1c919-c325-4c04-80a1-c3c72291f36b",
+  "duration": 240.0,
+  "file": "music-tension-04.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/music-tension-04.mp3",
+  "credit": "\"Enter a World of Suspense with “Darkest Thursday”, A Cinematic Electronic Track\" by kjartan_abel, licensed CC BY 4.0 (https://freesound.org/people/kjartan_abel/sounds/558271)",
+  "tags": [
+   "ambience",
+   "ambient",
+   "atmosphere",
+   "bakground",
+   "cinematic",
+   "dark",
+   "deep",
+   "drone"
+  ]
+ },
+ {
   "id": "music-upbeat-01",
   "kind": "music",
   "mood": "upbeat",
@@ -354,6 +536,58 @@
   ]
  },
  {
+  "id": "music-world-03",
+  "kind": "music",
+  "mood": "world",
+  "title": "The Fujara - A MakeNoise Morphagene Reel.wav",
+  "creator": "nlux",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page_url": "https://freesound.org/people/nlux/sounds/641291",
+  "source": "freesound",
+  "source_id": "d3719b7a-642d-4ee8-b1b3-0b76618054f7",
+  "duration": 86.67,
+  "file": "music-world-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/music-world-03.mp3",
+  "credit": "\"The Fujara - A MakeNoise Morphagene Reel.wav\" by nlux, licensed CC BY 4.0 (https://freesound.org/people/nlux/sounds/641291)",
+  "tags": [
+   "contrabass",
+   "contrabass-flute",
+   "ethnic-instruments",
+   "fipple-flute",
+   "flute",
+   "folk-instruments",
+   "fujara",
+   "harmonics"
+  ]
+ },
+ {
+  "id": "music-world-04",
+  "kind": "music",
+  "mood": "world",
+  "title": "Ambient Myst",
+  "creator": "TheoJT",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page_url": "https://freesound.org/people/TheoJT/sounds/569774",
+  "source": "freesound",
+  "source_id": "f19b28b2-f8da-4b29-ad02-92e046eda278",
+  "duration": 80.0,
+  "file": "music-world-04.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/music-world-04.mp3",
+  "credit": "\"Ambient Myst\" by TheoJT, licensed CC BY 4.0 (https://freesound.org/people/TheoJT/sounds/569774)",
+  "tags": [
+   "ambient",
+   "ancient",
+   "captivating",
+   "culture",
+   "drums",
+   "epic",
+   "ethnic",
+   "exciting"
+  ]
+ },
+ {
   "id": "sfx-battle-01",
   "kind": "sfx",
   "role": "battle",
@@ -395,6 +629,32 @@
    "cling",
    "hit",
    "metal"
+  ]
+ },
+ {
+  "id": "sfx-battle-03",
+  "kind": "sfx",
+  "role": "battle",
+  "title": "Swords Clash - High Quality #2",
+  "creator": "Christopherderp",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/Christopherderp/sounds/364530",
+  "source": "freesound",
+  "source_id": "a9fe37d9-1231-4acc-be19-fcab7dc71207",
+  "duration": 1.84,
+  "file": "sfx-battle-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-battle-03.mp3",
+  "credit": "\"Swords Clash - High Quality #2\" by Christopherderp (CC0)",
+  "tags": [
+   "Battle",
+   "Clash",
+   "Claymore",
+   "Fight",
+   "Hit",
+   "Medieval",
+   "Sabre",
+   "Swing"
   ]
  },
  {
@@ -447,6 +707,58 @@
    "game",
    "games",
    "hit"
+  ]
+ },
+ {
+  "id": "sfx-boom-03",
+  "kind": "sfx",
+  "role": "boom",
+  "title": "Deep Cinematic Impact",
+  "creator": "MeijstroAudio",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page_url": "https://freesound.org/people/MeijstroAudio/sounds/377303",
+  "source": "freesound",
+  "source_id": "4eefa3d1-d85b-422a-91dc-3ae12ee26d03",
+  "duration": 1.99,
+  "file": "sfx-boom-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-boom-03.mp3",
+  "credit": "\"Deep Cinematic Impact\" by MeijstroAudio, licensed CC BY 4.0 (https://freesound.org/people/MeijstroAudio/sounds/377303)",
+  "tags": [
+   "Boom",
+   "Cinematic",
+   "Dark",
+   "Deep",
+   "Effect",
+   "Film",
+   "Hit",
+   "Impact"
+  ]
+ },
+ {
+  "id": "sfx-boom-04",
+  "kind": "sfx",
+  "role": "boom",
+  "title": "ExplosionBombBlastDistantMuffled_LikeCinematicBoom_3.wav",
+  "creator": "zimbot",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page_url": "https://freesound.org/people/zimbot/sounds/120956",
+  "source": "freesound",
+  "source_id": "86b0e726-69fa-406c-be2f-997f8bcd18ef",
+  "duration": 3.18,
+  "file": "sfx-boom-04.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-boom-04.mp3",
+  "credit": "\"ExplosionBombBlastDistantMuffled_LikeCinematicBoom_3.wav\" by zimbot, licensed CC BY 4.0 (https://freesound.org/people/zimbot/sounds/120956)",
+  "tags": [
+   "ambient",
+   "big",
+   "boom",
+   "cinematic",
+   "dark",
+   "explosion",
+   "large",
+   "rumble"
   ]
  },
  {
@@ -599,6 +911,32 @@
   ]
  },
  {
+  "id": "sfx-city-03",
+  "kind": "sfx",
+  "role": "city",
+  "title": "Walking Across London Bridge",
+  "creator": "JoeDinesSound",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/JoeDinesSound/sounds/341272",
+  "source": "freesound",
+  "source_id": "4a92229f-71cd-4ac1-91c1-003f3fb9785c",
+  "duration": 4.0,
+  "file": "sfx-city-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-city-03.mp3",
+  "credit": "\"Walking Across London Bridge\" by JoeDinesSound (CC0)",
+  "tags": [
+   "Bridge",
+   "London",
+   "ambiance",
+   "ambience",
+   "ambient",
+   "atmos",
+   "atmosphere",
+   "atom"
+  ]
+ },
+ {
   "id": "sfx-crowd-01",
   "kind": "sfx",
   "role": "crowd",
@@ -701,6 +1039,30 @@
   ]
  },
  {
+  "id": "sfx-ding-03",
+  "kind": "sfx",
+  "role": "ding",
+  "title": "Soft-Notifications - Bell - Ding-Dong.mp3",
+  "creator": "LegitCheese",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/LegitCheese/sounds/571513",
+  "source": "freesound",
+  "source_id": "c66607e4-8323-4d81-afd6-c0dbf06686e3",
+  "duration": 0.76,
+  "file": "sfx-ding-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-ding-03.mp3",
+  "credit": "\"Soft-Notifications - Bell - Ding-Dong.mp3\" by LegitCheese (CC0)",
+  "tags": [
+   "Bell",
+   "ding",
+   "Notification",
+   "SFX",
+   "Soft",
+   "UI"
+  ]
+ },
+ {
   "id": "sfx-hit-01",
   "kind": "sfx",
   "role": "hit",
@@ -750,6 +1112,56 @@
    "Punch",
    "Short",
    "Sound-Design"
+  ]
+ },
+ {
+  "id": "sfx-hit-03",
+  "kind": "sfx",
+  "role": "hit",
+  "title": "Vibrating Thud",
+  "creator": "Jerimee",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/Jerimee/sounds/527525",
+  "source": "freesound",
+  "source_id": "731e0669-0571-45ac-ae9c-4023cca5ea3f",
+  "duration": 0.53,
+  "file": "sfx-hit-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-hit-03.mp3",
+  "credit": "\"Vibrating Thud\" by Jerimee (CC0)",
+  "tags": [
+   "8-bit",
+   "arcade",
+   "bang",
+   "bash",
+   "bleep",
+   "blip",
+   "crash",
+   "explosion"
+  ]
+ },
+ {
+  "id": "sfx-hit-04",
+  "kind": "sfx",
+  "role": "hit",
+  "title": "hard-punch.wav",
+  "creator": "Lesmash",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/Lesmash/sounds/380616",
+  "source": "freesound",
+  "source_id": "4f1a0eee-efb2-495b-b8bf-80b408777f4b",
+  "duration": 0.64,
+  "file": "sfx-hit-04.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-hit-04.mp3",
+  "credit": "\"hard-punch.wav\" by Lesmash (CC0)",
+  "tags": [
+   "clap",
+   "fast",
+   "hard",
+   "hit",
+   "punch",
+   "short"
   ]
  },
  {
@@ -853,6 +1265,57 @@
   ]
  },
  {
+  "id": "sfx-impact-03",
+  "kind": "sfx",
+  "role": "impact",
+  "title": "Impacts.wav",
+  "creator": "Anuj_Shrestha1",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/Anuj_Shrestha1/sounds/555637",
+  "source": "freesound",
+  "source_id": "efe82137-5775-444f-9696-1cfe6a43da8a",
+  "duration": 4.0,
+  "file": "sfx-impact-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-impact-03.mp3",
+  "credit": "\"Impacts.wav\" by Anuj_Shrestha1 (CC0)",
+  "tags": [
+   "Hit",
+   "Impact",
+   "bang",
+   "boom",
+   "cinematic-hit",
+   "impact",
+   "impulse"
+  ]
+ },
+ {
+  "id": "sfx-impact-04",
+  "kind": "sfx",
+  "role": "impact",
+  "title": "[Drums] Crash cymbol",
+  "creator": "waveplaySFX",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/waveplaySFX/sounds/187535",
+  "source": "freesound",
+  "source_id": "2f945336-2b6c-4817-9875-3fcf3c0d9957",
+  "duration": 4.0,
+  "file": "sfx-impact-04.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-impact-04.mp3",
+  "credit": "\"[Drums] Crash cymbol\" by waveplaySFX (CC0)",
+  "tags": [
+   "ambient",
+   "club",
+   "crash",
+   "dance",
+   "drop",
+   "dub",
+   "dub-step",
+   "dubstep"
+  ]
+ },
+ {
   "id": "sfx-ocean-01",
   "kind": "sfx",
   "role": "ocean",
@@ -900,6 +1363,32 @@
    "bugs",
    "ocean",
    "waves"
+  ]
+ },
+ {
+  "id": "sfx-ocean-03",
+  "kind": "sfx",
+  "role": "ocean",
+  "title": "wave hydrophone 001.wav",
+  "creator": "klankbeeld",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page_url": "https://freesound.org/people/klankbeeld/sounds/267245",
+  "source": "freesound",
+  "source_id": "1da3358e-09a7-4f13-a251-63cfdf9138be",
+  "duration": 3.16,
+  "file": "sfx-ocean-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-ocean-03.mp3",
+  "credit": "\"wave hydrophone 001.wav\" by klankbeeld, licensed CC BY 4.0 (https://freesound.org/people/klankbeeld/sounds/267245)",
+  "tags": [
+   "H2A-xlr",
+   "ambience",
+   "ambient",
+   "aquatic",
+   "beach",
+   "breaking-waves",
+   "bubbles",
+   "coast"
   ]
  },
  {
@@ -981,6 +1470,58 @@
   ]
  },
  {
+  "id": "sfx-pop-03",
+  "kind": "sfx",
+  "role": "pop",
+  "title": "UIClick_clay pop various basic UI_Funky Audio_FASS.wav",
+  "creator": "Funky_Audio",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/Funky_Audio/sounds/696560",
+  "source": "freesound",
+  "source_id": "3dbdff75-cbb4-4727-b0f5-0720ba2f2ccc",
+  "duration": 4.0,
+  "file": "sfx-pop-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-pop-03.mp3",
+  "credit": "\"UIClick_clay pop various basic UI_Funky Audio_FASS.wav\" by Funky_Audio (CC0)",
+  "tags": [
+   "bubble",
+   "button",
+   "clack",
+   "click",
+   "menu",
+   "plop",
+   "pop",
+   "tactile"
+  ]
+ },
+ {
+  "id": "sfx-pop-04",
+  "kind": "sfx",
+  "role": "pop",
+  "title": "UIClick_clay plop various positive UI_Funky Audio_FASS.wav",
+  "creator": "Funky_Audio",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/Funky_Audio/sounds/703000",
+  "source": "freesound",
+  "source_id": "c3fc610f-8110-4483-8186-3f636b39da14",
+  "duration": 4.0,
+  "file": "sfx-pop-04.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-pop-04.mp3",
+  "credit": "\"UIClick_clay plop various positive UI_Funky Audio_FASS.wav\" by Funky_Audio (CC0)",
+  "tags": [
+   "UI",
+   "bubble",
+   "button",
+   "clay",
+   "click",
+   "plop",
+   "pop",
+   "positive"
+  ]
+ },
+ {
   "id": "sfx-riser-01",
   "kind": "sfx",
   "role": "riser",
@@ -1030,6 +1571,58 @@
    "fx",
    "increase",
    "noise"
+  ]
+ },
+ {
+  "id": "sfx-riser-03",
+  "kind": "sfx",
+  "role": "riser",
+  "title": "rise5.wav",
+  "creator": "soneproject",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/soneproject/sounds/334525",
+  "source": "freesound",
+  "source_id": "a9465347-1486-4925-8d4b-f1f6af385044",
+  "duration": 4.0,
+  "file": "sfx-riser-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-riser-03.mp3",
+  "credit": "\"rise5.wav\" by soneproject (CC0)",
+  "tags": [
+   "appear",
+   "build",
+   "crescendo",
+   "cymbal",
+   "effect",
+   "fx",
+   "increase",
+   "noise"
+  ]
+ },
+ {
+  "id": "sfx-riser-04",
+  "kind": "sfx",
+  "role": "riser",
+  "title": "Vocal Chop Riser .wav",
+  "creator": "rubenrox",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/rubenrox/sounds/487697",
+  "source": "freesound",
+  "source_id": "f437ac48-7fdd-4739-9013-5717a79be3cc",
+  "duration": 4.0,
+  "file": "sfx-riser-04.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-riser-04.mp3",
+  "credit": "\"Vocal Chop Riser .wav\" by rubenrox (CC0)",
+  "tags": [
+   "build",
+   "dance",
+   "drop",
+   "dubstep",
+   "edm",
+   "house",
+   "riser",
+   "suspense"
   ]
  },
  {
@@ -1085,6 +1678,58 @@
   ]
  },
  {
+  "id": "sfx-sparkle-03",
+  "kind": "sfx",
+  "role": "sparkle",
+  "title": "Fantasy_ui_Button_6.wav",
+  "creator": "ZenithInfinitiveStudios",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/ZenithInfinitiveStudios/sounds/376748",
+  "source": "freesound",
+  "source_id": "c141d3f4-84d9-4ea7-9bd6-3939e22ac231",
+  "duration": 1.42,
+  "file": "sfx-sparkle-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-sparkle-03.mp3",
+  "credit": "\"Fantasy_ui_Button_6.wav\" by ZenithInfinitiveStudios (CC0)",
+  "tags": [
+   "Button",
+   "Fantasy",
+   "airy",
+   "bell",
+   "chime",
+   "chimes",
+   "crystal",
+   "ethereal"
+  ]
+ },
+ {
+  "id": "sfx-sparkle-04",
+  "kind": "sfx",
+  "role": "sparkle",
+  "title": "Fantasy SFX 003.wav",
+  "creator": "tec_studio",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/tec_studio/sounds/360830",
+  "source": "freesound",
+  "source_id": "ceb31b03-fd32-42e2-95b7-ee5dcde443d1",
+  "duration": 2.55,
+  "file": "sfx-sparkle-04.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-sparkle-04.mp3",
+  "credit": "\"Fantasy SFX 003.wav\" by tec_studio (CC0)",
+  "tags": [
+   "chimes",
+   "magic",
+   "bell",
+   "spell",
+   "sparkly",
+   "tinkle",
+   "fantasy",
+   "sparkle"
+  ]
+ },
+ {
   "id": "sfx-swish-01",
   "kind": "sfx",
   "role": "swish",
@@ -1133,6 +1778,56 @@
   ]
  },
  {
+  "id": "sfx-swish-03",
+  "kind": "sfx",
+  "role": "swish",
+  "title": "Fast Sword Swing Sound",
+  "creator": "qubodup",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/qubodup/sounds/60004",
+  "source": "freesound",
+  "source_id": "518ead89-8e89-4614-b954-bb7a844f3c42",
+  "duration": 0.37,
+  "file": "sfx-swish-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-swish-03.mp3",
+  "credit": "\"Fast Sword Swing Sound\" by qubodup (CC0)",
+  "tags": [
+   "air",
+   "attack",
+   "bamboo",
+   "cut",
+   "domain",
+   "flup",
+   "h2",
+   "luft"
+  ]
+ },
+ {
+  "id": "sfx-swish-04",
+  "kind": "sfx",
+  "role": "swish",
+  "title": "Quick Swhooshing Noise",
+  "creator": "FairhavenCollection",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/FairhavenCollection/sounds/372899",
+  "source": "freesound",
+  "source_id": "feccfea6-b2dc-4b10-b3f4-b9dcf58e8dfa",
+  "duration": 0.7,
+  "file": "sfx-swish-04.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-swish-04.mp3",
+  "credit": "\"Quick Swhooshing Noise\" by FairhavenCollection (CC0)",
+  "tags": [
+   "fast",
+   "quick",
+   "speedy",
+   "swoosh",
+   "whip",
+   "woosh"
+  ]
+ },
+ {
   "id": "sfx-tick-01",
   "kind": "sfx",
   "role": "tick",
@@ -1178,6 +1873,30 @@
    "tick",
    "tick-tock",
    "ticking",
+   "time",
+   "timepiece"
+  ]
+ },
+ {
+  "id": "sfx-tick-03",
+  "kind": "sfx",
+  "role": "tick",
+  "title": "Clock Ticking",
+  "creator": "BenjaminNelan",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/BenjaminNelan/sounds/321084",
+  "source": "freesound",
+  "source_id": "7a1bb8c4-4bb1-4edf-8abc-9b59920850ad",
+  "duration": 3.99,
+  "file": "sfx-tick-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-tick-03.mp3",
+  "credit": "\"Clock Ticking\" by BenjaminNelan (CC0)",
+  "tags": [
+   "clock",
+   "pocket-watch",
+   "ticking",
+   "tick-tock",
    "time",
    "timepiece"
   ]
@@ -1274,6 +1993,56 @@
    "woosh",
    "air",
    "slide"
+  ]
+ },
+ {
+  "id": "sfx-whoosh-03",
+  "kind": "sfx",
+  "role": "whoosh",
+  "title": "wipe2.wav",
+  "creator": "Sclolex",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/Sclolex/sounds/179779",
+  "source": "freesound",
+  "source_id": "bf5f3ccf-e1f9-479f-aa86-aa0845f01979",
+  "duration": 0.92,
+  "file": "sfx-whoosh-03.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-whoosh-03.mp3",
+  "credit": "\"wipe2.wav\" by Sclolex (CC0)",
+  "tags": [
+   "cinematic",
+   "movie",
+   "panning",
+   "scene",
+   "transition",
+   "video",
+   "whoosh",
+   "wipe"
+  ]
+ },
+ {
+  "id": "sfx-whoosh-04",
+  "kind": "sfx",
+  "role": "whoosh",
+  "title": "Impact",
+  "creator": "chriskalos",
+  "license": "CC CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page_url": "https://freesound.org/people/chriskalos/sounds/172779",
+  "source": "freesound",
+  "source_id": "210a2965-2408-40d4-a1fc-97caed05f251",
+  "duration": 2.6,
+  "file": "sfx-whoosh-04.mp3",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-audio/sfx-whoosh-04.mp3",
+  "credit": "\"Impact\" by chriskalos (CC0)",
+  "tags": [
+   "fast",
+   "impact",
+   "move",
+   "transition",
+   "whoosh",
+   "woosh"
   ]
  },
  {
