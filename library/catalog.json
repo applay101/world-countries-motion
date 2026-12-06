@@ -6905,5 +6905,2114 @@
 "icon",
 "sticker"
 ]
+},
+"lib:food-120": {
+"by": "gemini",
+"caption": "Wooden mandolin instrument sticker cutout with pear-shaped body",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"mandolin",
+"lute",
+"instrument",
+"music",
+"acoustic",
+"wooden",
+"stringed"
+]
+},
+"lib:food-121": {
+"by": "gemini",
+"caption": "Ornate woven carpet sticker with geometric patterns in red and yellow",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"rug",
+"carpet",
+"textile",
+"tapestry",
+"pattern",
+"ornamental",
+"oriental"
+]
+},
+"lib:food-122": {
+"by": "gemini",
+"caption": "Golden illuminated manuscript diptych scroll sticker cutout",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"manuscript",
+"codex",
+"gold",
+"scroll",
+"ancient",
+"script",
+"book"
+]
+},
+"lib:food-123": {
+"by": "gemini",
+"caption": "Red Japanese Shinto torii gate sticker icon with black bases",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"torii",
+"gate",
+"japan",
+"shinto",
+"red",
+"shrine",
+"architecture"
+]
+},
+"lib:food-124": {
+"by": "gemini",
+"caption": "White Japanese Maneki-neko beckoning lucky cat figurine sticker cutout",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"manekineko",
+"cat",
+"japan",
+"fortune",
+"lucky",
+"figurine",
+"statue"
+]
+},
+"lib:food-125": {
+"by": "gemini",
+"caption": "Classic wooden violin string instrument sticker cutout",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"violin",
+"fiddle",
+"instrument",
+"music",
+"classical",
+"orchestra",
+"wooden"
+]
+},
+"lib:food-126": {
+"by": "gemini",
+"caption": "Acoustic wooden violin sticker cutout with chinrest detail",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"violin",
+"fiddle",
+"instrument",
+"music",
+"classical",
+"orchestra",
+"stringed"
+]
+},
+"lib:food-127": {
+"by": "gemini",
+"caption": "Ornate ceramic amphora vase sticker with intricate painted patterns",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"vase",
+"amphora",
+"pottery",
+"ceramic",
+"urn",
+"ancient",
+"antique"
+]
+},
+"lib:food-128": {
+"by": "gemini",
+"caption": "Ornate golden treasure chest with latch",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"chest",
+"treasure",
+"gold",
+"coffer",
+"wooden",
+"box",
+"pirate"
+]
+},
+"lib:food-129": {
+"by": "gemini",
+"caption": "Red and yellow folding hand fan in traditional style",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"fan",
+"handfan",
+"folding",
+"asian",
+"red",
+"yellow",
+"traditional"
+]
+},
+"lib:kings-001": {
+"by": "gemini",
+"caption": "Golden Faravahar winged symbol of ancient Persian empire",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"faravahar",
+"persian",
+"symbol",
+"gold",
+"winged",
+"zoroastrian",
+"ancient"
+]
+},
+"lib:kings-002": {
+"by": "gemini",
+"caption": "Stone relief depicting an ancient Greek or Roman temple facade",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"temple",
+"greek",
+"roman",
+"columns",
+"relief",
+"architecture",
+"ancient",
+"stone"
+]
+},
+"lib:kings-003": {
+"by": "gemini",
+"caption": "Golden royal scepter with ornate filigree top",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"scepter",
+"sceptre",
+"gold",
+"royal",
+"king",
+"monarchy",
+"staff"
+]
+},
+"lib:kings-004": {
+"by": "gemini",
+"caption": "Golden laurel wreath crown symbol of victory and royalty",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"laurel",
+"wreath",
+"crown",
+"gold",
+"roman",
+"greek",
+"victory"
+]
+},
+"lib:kings-005": {
+"by": "gemini",
+"caption": "Ancient Mesopotamian stone relief of a winged figure",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"relief",
+"persian",
+"assyrian",
+"mesopotamia",
+"winged",
+"carving",
+"ancient",
+"stone"
+]
+},
+"lib:kings-006": {
+"by": "gemini",
+"caption": "Ancient Persian stone relief of a winged sphinx creature",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"relief",
+"persian",
+"sphinx",
+"lamassu",
+"winged",
+"carving",
+"ancient",
+"stone"
+]
+},
+"lib:kings-007": {
+"by": "gemini",
+"caption": "Ancient relief sculpture of two kings, brown stone, Mesopotamia",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"mesopotamia",
+"relief",
+"carving",
+"assyrian",
+"persian",
+"king",
+"ancient"
+]
+},
+"lib:kings-008": {
+"by": "gemini",
+"caption": "Illustration of a turbaned eastern king, red and gold dress",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"turban",
+"king",
+"persian",
+"sultan",
+"ruler",
+"portrait",
+"illustration"
+]
+},
+"lib:kings-009": {
+"by": "gemini",
+"caption": "Illustration of an ancient monarch with white headscarf crown, golden robes",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"crown",
+"persian",
+"emperor",
+"ancient",
+"monarch",
+"illustration"
+]
+},
+"lib:kings-010": {
+"by": "gemini",
+"caption": "Illustration of a bearded king wearing a gold crown, red robes",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"crown",
+"monarch",
+"medieval",
+"emperor",
+"ruler",
+"illustration"
+]
+},
+"lib:kings-011": {
+"by": "gemini",
+"caption": "Illustration of a medieval king wearing a tall gold crown, profile",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"crown",
+"monarch",
+"medieval",
+"ruler",
+"emperor",
+"illustration"
+]
+},
+"lib:kings-012": {
+"by": "gemini",
+"caption": "Illustration of a Roman emperor wearing a golden laurel wreath, red toga",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"roman",
+"emperor",
+"laurel",
+"caesar",
+"rome",
+"toga",
+"ancient",
+"illustration"
+]
+},
+"lib:kings-013": {
+"by": "gemini",
+"caption": "Illustration of a Roman soldier in crested helmet, red cloak",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"roman",
+"soldier",
+"helmet",
+"centurion",
+"general",
+"ancient",
+"rome",
+"illustration"
+]
+},
+"lib:kings-014": {
+"by": "gemini",
+"caption": "Illustration of a bearded king wearing a crown, colorful robes",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"crown",
+"monarch",
+"ruler",
+"ancient",
+"emperor",
+"illustration"
+]
+},
+"lib:kings-015": {
+"by": "cloudflare",
+"caption": "Bearded king wearing gold crown and red royal robes",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"monarch",
+"ruler",
+"ancient",
+"royalty",
+"crown",
+"beard"
+]
+},
+"lib:kings-016": {
+"by": "cloudflare",
+"caption": "Bearded king with tall gold crown and blue clothing",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"emperor",
+"monarch",
+"ruler",
+"ancient",
+"royalty",
+"crown",
+"beard"
+]
+},
+"lib:kings-017": {
+"by": "cloudflare",
+"caption": "Bearded king with tall blue and gold crown",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"monarch",
+"ruler",
+"ancient",
+"royalty",
+"crown",
+"beard"
+]
+},
+"lib:kings-018": {
+"by": "cloudflare",
+"caption": "Bearded king wearing gold crown and red robes",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"monarch",
+"ruler",
+"ancient",
+"royalty",
+"crown",
+"beard"
+]
+},
+"lib:kings-019": {
+"by": "cloudflare",
+"caption": "Bearded king with gold crown and green leaf wreath",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"laurel",
+"wreath",
+"king",
+"monarch",
+"ruler",
+"ancient",
+"crown",
+"beard"
+]
+},
+"lib:kings-020": {
+"by": "cloudflare",
+"caption": "Bearded king with gold crown and blue attire",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"emperor",
+"monarch",
+"ruler",
+"ancient",
+"royalty",
+"crown",
+"beard"
+]
+},
+"lib:kings-021": {
+"by": "cloudflare",
+"caption": "Bearded king wearing a gold laurel wreath",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"laurel",
+"wreath",
+"king",
+"monarch",
+"ruler",
+"ancient",
+"crown",
+"beard"
+]
+},
+"lib:kings-022": {
+"by": "cloudflare",
+"caption": "Bearded king wearing gold crown and red robes",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"monarch",
+"ruler",
+"ancient",
+"royalty",
+"crown",
+"beard"
+]
+},
+"lib:kings-023": {
+"by": "gemini",
+"caption": "Illustration of ancient Roman ruler with golden laurel wreath and red toga",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"roman emperor",
+"laurel wreath",
+"caesar",
+"ruler",
+"ancient rome",
+"king",
+"toga"
+]
+},
+"lib:kings-024": {
+"by": "gemini",
+"caption": "Illustration of a medieval king with ornate golden crown and long hair",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"medieval king",
+"crown",
+"monarch",
+"ruler",
+"royal",
+"sovereign",
+"portrait"
+]
+},
+"lib:kings-025": {
+"by": "gemini",
+"caption": "Illustration of medieval monarch with red-lined gold crown and red cape",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"monarch",
+"medieval",
+"ruler",
+"crown",
+"royal",
+"red cape"
+]
+},
+"lib:kings-026": {
+"by": "gemini",
+"caption": "Illustration of a bearded king wearing a golden crown and blue sash",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"crown",
+"medieval",
+"monarch",
+"blue sash",
+"ruler",
+"royal"
+]
+},
+"lib:kings-027": {
+"by": "gemini",
+"caption": "Illustration of a bearded medieval king with gold crown and purple tunic",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"crown",
+"bearded",
+"monarch",
+"ruler",
+"purple robe",
+"medieval"
+]
+},
+"lib:kings-028": {
+"by": "gemini",
+"caption": "Illustration of a medieval king with crown, blue toga, and red sleeves",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"crown",
+"monarch",
+"ruler",
+"blue robe",
+"royal",
+"medieval"
+]
+},
+"lib:kings-029": {
+"by": "gemini",
+"caption": "Illustration of a king in white cloak and blue tunic wearing crown",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"crown",
+"royal",
+"monarch",
+"ruler",
+"white cloak",
+"medieval"
+]
+},
+"lib:kings-030": {
+"by": "gemini",
+"caption": "Illustration of a bearded king wearing a red crown and red robe",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"crown",
+"red cape",
+"monarch",
+"ruler",
+"medieval",
+"royal"
+]
+},
+"lib:kings-031": {
+"by": "cloudflare",
+"caption": "profile of a bearded king wearing a gold crown",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"king",
+"monarch",
+"royalty",
+"crown",
+"ancient",
+"ruler"
+]
+},
+"lib:kings-032": {
+"by": "cloudflare",
+"caption": "bearded king wearing a gold crown and blue robes",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"king",
+"monarch",
+"royalty",
+"crown",
+"ancient",
+"ruler"
+]
+},
+"lib:kings-033": {
+"by": "cloudflare",
+"caption": "golden royal throne with red velvet cushions",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"throne",
+"chair",
+"gold",
+"royal",
+"king",
+"palace"
+]
+},
+"lib:kings-034": {
+"by": "cloudflare",
+"caption": "ornate golden scepter with a green gemstone",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"scepter",
+"staff",
+"gold",
+"royal",
+"symbol",
+"authority"
+]
+},
+"lib:kings-035": {
+"by": "cloudflare",
+"caption": "golden royal scepter with a red orb",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"scepter",
+"staff",
+"gold",
+"royal",
+"orb",
+"symbol"
+]
+},
+"lib:kings-036": {
+"by": "cloudflare",
+"caption": "golden scepter with an eagle motif",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"scepter",
+"staff",
+"gold",
+"eagle",
+"royal",
+"symbol"
+]
+},
+"lib:kings-037": {
+"by": "cloudflare",
+"caption": "golden winged lion mythical creature",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"lion",
+"wings",
+"gold",
+"mythical",
+"creature",
+"statue"
+]
+},
+"lib:kings-038": {
+"by": "cloudflare",
+"caption": "ornate golden crown with red velvet and blue gems",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"crown",
+"royalty",
+"king",
+"gold",
+"jewel",
+"monarch"
+]
+},
+"lib:kings-039": {
+"by": "cloudflare",
+"caption": "King's head illustration with a jeweled gold crown",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"monarch",
+"royalty",
+"crown",
+"king",
+"ruler",
+"medieval",
+"head"
+]
+},
+"lib:kings-040": {
+"by": "cloudflare",
+"caption": "Gold ring featuring a large red and teal gemstone",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"jewelry",
+"ring",
+"gemstone",
+"gold",
+"jewel",
+"accessory",
+"precious"
+]
+},
+"lib:kings-041": {
+"by": "cloudflare",
+"caption": "Stone carving of a winged human-headed lion lamassu",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"assyrian",
+"mesopotamia",
+"sculpture",
+"ancient",
+"mythical",
+"creature",
+"stone"
+]
+},
+"lib:kings-042": {
+"by": "cloudflare",
+"caption": "Ancient stone temple structure with carved pillars",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"architecture",
+"ruins",
+"temple",
+"ancient",
+"stone",
+"monument",
+"structure"
+]
+},
+"lib:kings-043": {
+"by": "cloudflare",
+"caption": "Stone relief carving of ancient animals and figures",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"relief",
+"carving",
+"sculpture",
+"ancient",
+"history",
+"stone",
+"art"
+]
+},
+"lib:kings-044": {
+"by": "cloudflare",
+"caption": "Ancient mud-brick fortress with two towers",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"castle",
+"fortress",
+"sand",
+"mud",
+"ancient",
+"architecture",
+"towers"
+]
+},
+"lib:kings-045": {
+"by": "cloudflare",
+"caption": "Sandcastle or ancient mud-brick fortification with towers",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"castle",
+"fortification",
+"sand",
+"desert",
+"ancient",
+"architecture",
+"towers"
+]
+},
+"lib:kings-046": {
+"by": "cloudflare",
+"caption": "Gold chalice and carved stone pedestal",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"goblet",
+"chalice",
+"altar",
+"gold",
+"stone",
+"ritual",
+"ancient",
+"vessel"
+]
+},
+"lib:kings-047": {
+"by": "gemini",
+"caption": "Two red heraldic banners with gold symbols on poles",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"banner",
+"heraldry",
+"flag",
+"medieval",
+"byzantine",
+"gold",
+"red"
+]
+},
+"lib:kings-048": {
+"by": "gemini",
+"caption": "Red heraldic banner with gold eagle symbol",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"banner",
+"heraldry",
+"flag",
+"medieval",
+"byzantine",
+"gold",
+"red"
+]
+},
+"lib:kings-049": {
+"by": "gemini",
+"caption": "Set of six medieval heraldic banners on poles",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"banners",
+"heraldry",
+"flags",
+"medieval",
+"byzantine",
+"symbols",
+"red"
+]
+},
+"lib:kings-050": {
+"by": "gemini",
+"caption": "Ornate golden royal throne with horse head carving",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"throne",
+"gold",
+"royal",
+"king",
+"chair",
+"seat",
+"banner"
+]
+},
+"lib:kings-051": {
+"by": "gemini",
+"caption": "Two ornate golden royal thrones with red velvet cushions",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"throne",
+"gold",
+"royal",
+"king",
+"chair",
+"seat",
+"scepter"
+]
+},
+"lib:kings-052": {
+"by": "gemini",
+"caption": "Medieval king standing next to mounted cavalry warrior",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"cavalry",
+"horse",
+"warrior",
+"ruler",
+"medieval",
+"knight"
+]
+},
+"lib:kings-053": {
+"by": "gemini",
+"caption": "Armored medieval warrior with spear and shield sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"warrior",
+"knight",
+"armor",
+"shield",
+"spear",
+"medieval",
+"soldier"
+]
+},
+"lib:kings-054": {
+"by": "gemini",
+"caption": "Medieval king on horseback beside a standing nobleman",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"horse",
+"cavalry",
+"medieval",
+"ruler",
+"nobleman",
+"rider"
+]
+},
+"lib:kings-055": {
+"by": "cloudflare",
+"caption": "Golden royal scepter illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"scepter",
+"mace",
+"staff",
+"gold",
+"royalty",
+"king",
+"symbol",
+"emblem"
+]
+},
+"lib:kings-056": {
+"by": "cloudflare",
+"caption": "Small thatched hut illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"hut",
+"tent",
+"shelter",
+"primitive",
+"thatch",
+"dwelling",
+"cottage",
+"ancient"
+]
+},
+"lib:kings-057": {
+"by": "cloudflare",
+"caption": "Small wooden hut with thatched roof",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"hut",
+"cottage",
+"shelter",
+"wooden",
+"thatch",
+"primitive",
+"dwelling",
+"house"
+]
+},
+"lib:kings-058": {
+"by": "cloudflare",
+"caption": "Two bearded kings wearing golden crowns",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"royalty",
+"crown",
+"monarch",
+"ruler",
+"medieval",
+"empire",
+"man"
+]
+},
+"lib:kings-059": {
+"by": "cloudflare",
+"caption": "Bearded king wearing a golden crown",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"monarch",
+"crown",
+"royalty",
+"ruler",
+"bearded",
+"man",
+"empire"
+]
+},
+"lib:kings-060": {
+"by": "cloudflare",
+"caption": "Two ancient kings wearing ornate crowns",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"monarch",
+"royalty",
+"crown",
+"ruler",
+"ancient",
+"empire",
+"man"
+]
+},
+"lib:kings-061": {
+"by": "cloudflare",
+"caption": "Ancient emperor wearing a golden helmet",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"emperor",
+"king",
+"ruler",
+"helmet",
+"ancient",
+"royalty",
+"monarch",
+"empire"
+]
+},
+"lib:kings-062": {
+"by": "cloudflare",
+"caption": "King and queen wearing golden crowns",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"king",
+"queen",
+"royalty",
+"monarch",
+"crown",
+"ruler",
+"royal",
+"empire"
+]
+},
+"lib:kings-063": {
+"by": "gemini",
+"caption": "Two ancient bearded kings wearing gold crowns, colorful sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"king",
+"monarch",
+"crown",
+"royalty",
+"ancient",
+"persia",
+"ruler"
+]
+},
+"lib:kings-064": {
+"by": "gemini",
+"caption": "Ornate golden royal throne chair with dark backrest, sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"throne",
+"chair",
+"gold",
+"king",
+"royal",
+"monarch",
+"furniture"
+]
+},
+"lib:kings-065": {
+"by": "gemini",
+"caption": "Golden royal crown surrounded by a laurel wreath, sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"crown",
+"laurel",
+"wreath",
+"gold",
+"royalty",
+"emperor",
+"symbol"
+]
+},
+"lib:kings-066": {
+"by": "gemini",
+"caption": "Golden royal throne chair with red cushion, sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"throne",
+"chair",
+"king",
+"royal",
+"monarch",
+"gold",
+"palace"
+]
+},
+"lib:kings-067": {
+"by": "gemini",
+"caption": "Golden royal crown with red velvet top, sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"crown",
+"king",
+"queen",
+"royalty",
+"gold",
+"monarch",
+"imperial"
+]
+},
+"lib:landmarks-001": {
+"by": "gemini",
+"caption": "Oriental Pearl Tower in red and silver, Shanghai China sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"shanghai",
+"china",
+"oriental pearl",
+"tower",
+"landmark",
+"skyscraper"
+]
+},
+"lib:landmarks-002": {
+"by": "gemini",
+"caption": "Christ the Redeemer statue in beige stone, Rio de Janeiro Brazil sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"christ the redeemer",
+"brazil",
+"rio de janeiro",
+"statue",
+"landmark",
+"monument"
+]
+},
+"lib:landmarks-003": {
+"by": "gemini",
+"caption": "Leaning Tower of Pisa, skyscraper, and Oriental Pearl Tower sticker group",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"landmarks",
+"pisa",
+"leaning tower",
+"shanghai",
+"skyscraper",
+"architecture"
+]
+},
+"lib:landmarks-004": {
+"by": "gemini",
+"caption": "Empire State Building skyscraper illustration, blue and silver, USA",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"empire state building",
+"skyscraper",
+"new york",
+"art deco",
+"landmark",
+"usa"
+]
+},
+"lib:landmarks-005": {
+"by": "gemini",
+"caption": "Beige military battle tank illustration with long cannon",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"tank",
+"military",
+"vehicle",
+"armor",
+"warfare",
+"army"
+]
+},
+"lib:landmarks-006": {
+"by": "gemini",
+"caption": "Beige armored military vehicle sticker illustration with turret",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"armored car",
+"military",
+"vehicle",
+"army",
+"warfare",
+"truck"
+]
+},
+"lib:landmarks-007": {
+"by": "gemini",
+"caption": "Olive green military battle tank illustration with turret",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"tank",
+"military",
+"vehicle",
+"armor",
+"warfare",
+"green tank"
+]
+},
+"lib:landmarks-008": {
+"by": "gemini",
+"caption": "Medieval stone castle gatehouse illustration with green trees",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"castle",
+"gatehouse",
+"fortress",
+"medieval",
+"towers",
+"architecture"
+]
+},
+"lib:landmarks-009": {
+"by": "gemini",
+"caption": "Ancient sandstone fortress building illustration with staircases",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"fortress",
+"ruins",
+"ancient",
+"stone",
+"palace",
+"architecture"
+]
+},
+"lib:landmarks-010": {
+"by": "gemini",
+"caption": "Ancient stepped pyramid monument illustration with central staircase",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"pyramid",
+"ziggurat",
+"ancient",
+"temple",
+"mesoamerican",
+"architecture"
+]
+},
+"lib:landmarks-011": {
+"by": "gemini",
+"caption": "Ancient stone palace building illustration with domes and staircase",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"palace",
+"building",
+"ancient",
+"domes",
+"fortress",
+"architecture"
+]
+},
+"lib:landmarks-012": {
+"by": "gemini",
+"caption": "Golden Mughal style palace with minarets, sticker illustration, India",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"landmark",
+"architecture",
+"temple",
+"mosque",
+"india",
+"mughal",
+"building",
+"sticker"
+]
+},
+"lib:landmarks-013": {
+"by": "gemini",
+"caption": "Golden arched gateway structure with minarets, sticker illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"landmark",
+"archway",
+"gate",
+"monument",
+"architecture",
+"islamic",
+"sticker"
+]
+},
+"lib:landmarks-014": {
+"by": "gemini",
+"caption": "Sandstone castle fortress with arched entrance, sticker illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"castle",
+"fortress",
+"citadel",
+"palace",
+"stone",
+"architecture",
+"sticker"
+]
+},
+"lib:landmarks-015": {
+"by": "gemini",
+"caption": "Eiffel Tower in bronze tone, sticker illustration, Paris France",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"eiffel tower",
+"paris",
+"france",
+"landmark",
+"monument",
+"tower",
+"sticker"
+]
+},
+"lib:landmarks-016": {
+"by": "gemini",
+"caption": "Big Ben golden clock tower, sticker illustration, London UK",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"big ben",
+"clock tower",
+"london",
+"england",
+"uk",
+"landmark",
+"sticker"
+]
+},
+"lib:landmarks-017": {
+"by": "gemini",
+"caption": "Burj Khalifa silver skyscraper, sticker illustration, Dubai UAE",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"burj khalifa",
+"dubai",
+"uae",
+"skyscraper",
+"building",
+"landmark",
+"sticker"
+]
+},
+"lib:landmarks-018": {
+"by": "gemini",
+"caption": "Oriental Pearl Tower with red spheres, sticker illustration, Shanghai China",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"oriental pearl tower",
+"shanghai",
+"china",
+"tv tower",
+"landmark",
+"sticker"
+]
+},
+"lib:landmarks-019": {
+"by": "gemini",
+"caption": "Oriental Pearl Tower above ancient stone pyramid, sticker illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"pyramid",
+"tower",
+"ancient",
+"landmark",
+"composite",
+"shanghai",
+"sticker"
+]
+},
+"lib:landmarks-020": {
+"by": "gemini",
+"caption": "Silver and gold Dallah coffee pot monument icon, Middle East",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"dallah",
+"coffee pot",
+"monument",
+"middle east",
+"arabic",
+"sculpture",
+"landmark"
+]
+},
+"lib:landmarks-021": {
+"by": "gemini",
+"caption": "Green book or passport cover with gold circular emblem",
+"flags": [
+"text",
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"book",
+"passport",
+"green",
+"emblem",
+"cover",
+"document",
+"travel"
+]
+},
+"lib:landmarks-022": {
+"by": "gemini",
+"caption": "Golden multi-tiered East Asian pagoda building icon",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"pagoda",
+"temple",
+"china",
+"japan",
+"golden",
+"landmark",
+"architecture",
+"asian"
+]
+},
+"lib:landmarks-023": {
+"by": "gemini",
+"caption": "Red book or passport cover with gold circular emblem",
+"flags": [
+"text",
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"passport",
+"book",
+"red",
+"emblem",
+"cover",
+"document",
+"travel"
+]
+},
+"lib:landmarks-024": {
+"by": "gemini",
+"caption": "Leaning Tower of Pisa landmark cut out, Italy",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"leaning tower",
+"pisa",
+"italy",
+"monument",
+"landmark",
+"architecture",
+"bell tower"
+]
+},
+"lib:landmarks-025": {
+"by": "gemini",
+"caption": "Roman Colosseum amphitheater cut out, Rome Italy",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"colosseum",
+"rome",
+"italy",
+"amphitheater",
+"roman",
+"monument",
+"landmark",
+"ancient"
+]
+},
+"lib:landmarks-026": {
+"by": "gemini",
+"caption": "Ancient Greek or Roman temple with columns cut out",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"temple",
+"parthenon",
+"greece",
+"classical",
+"columns",
+"ancient",
+"landmark",
+"architecture"
+]
+},
+"lib:landmarks-027": {
+"by": "gemini",
+"caption": "Golden Egyptian pyramid with capstone cut out, Egypt",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"pyramid",
+"egypt",
+"giza",
+"ancient",
+"monument",
+"landmark",
+"golden",
+"tomb"
+]
+},
+"lib:landmarks-028": {
+"by": "gemini",
+"caption": "Mesoamerican step pyramid sticker, brown stone ancient temple, Mexico",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"pyramid",
+"chichen itza",
+"mayan",
+"aztec",
+"mesoamerica",
+"mexico",
+"landmark",
+"sticker"
+]
+},
+"lib:landmarks-029": {
+"by": "gemini",
+"caption": "Taj Mahal sticker, white marble mausoleum monument, Agra India",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"taj mahal",
+"india",
+"agra",
+"mausoleum",
+"landmark",
+"monument",
+"sticker"
+]
+},
+"lib:landmarks-030": {
+"by": "gemini",
+"caption": "Traditional pagoda sticker, multi-tiered roof Asian temple, East Asia",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"pagoda",
+"temple",
+"japan",
+"china",
+"architecture",
+"tower",
+"sticker"
+]
+},
+"lib:landmarks-031": {
+"by": "gemini",
+"caption": "Ancient domed stone palace sticker, ornate gateway and towers",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"palace",
+"temple",
+"dome",
+"stone building",
+"ancient architecture",
+"landmark",
+"sticker"
+]
+},
+"lib:landmarks-032": {
+"by": "gemini",
+"caption": "Red Japanese Torii gate sticker, Shinto shrine wooden archway",
+"flags": [],
+"kind": "sticker",
+"quality": 5,
+"tags": [
+"torii gate",
+"japan",
+"shinto",
+"shrine",
+"red gate",
+"archway",
+"sticker"
+]
+},
+"lib:landmarks-033": {
+"by": "gemini",
+"caption": "Medieval stone fortress sticker, watchtower and arched entryway",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"castle",
+"fortress",
+"watchtower",
+"medieval",
+"fort",
+"gatehouse",
+"sticker"
+]
+},
+"lib:landmarks-034": {
+"by": "gemini",
+"caption": "Ancient domed arcade structure sticker, stone temple complex",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"temple",
+"dome",
+"monument",
+"ancient building",
+"palace",
+"sticker"
+]
+},
+"lib:landmarks-035": {
+"by": "gemini",
+"caption": "Medieval castle gatehouse sticker, stone tower and ramparts",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"castle",
+"fortress",
+"gatehouse",
+"tower",
+"medieval",
+"stone wall",
+"sticker"
+]
+},
+"lib:landmarks-036": {
+"by": "gemini",
+"caption": "Beige stone medieval city gate sticker with two towers",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"gate",
+"castle",
+"fortress",
+"tower",
+"medieval",
+"arch",
+"stone"
+]
+},
+"lib:landmarks-037": {
+"by": "gemini",
+"caption": "Beige stone medieval fortress wall sticker with three towers",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"castle",
+"fortress",
+"wall",
+"tower",
+"medieval",
+"stone",
+"stronghold"
+]
+},
+"lib:landmarks-038": {
+"by": "gemini",
+"caption": "Red Golden Gate Bridge tower sticker, San Francisco USA",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"bridge",
+"golden gate",
+"san francisco",
+"california",
+"usa",
+"landmark",
+"suspension bridge"
+]
+},
+"lib:landmarks-039": {
+"by": "gemini",
+"caption": "Tower Bridge tower sticker in blue and gold, London UK",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"tower bridge",
+"london",
+"uk",
+"england",
+"bridge",
+"landmark",
+"gothic"
+]
+},
+"lib:landmarks-040": {
+"by": "gemini",
+"caption": "Tower Bridge section sticker in blue and gold, London UK",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"tower bridge",
+"london",
+"uk",
+"england",
+"bridge",
+"landmark",
+"gothic"
+]
+},
+"lib:landmarks-041": {
+"by": "gemini",
+"caption": "Beige stone medieval arch bridge sticker with tower on left",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bridge",
+"arch",
+"aqueduct",
+"tower",
+"stone",
+"medieval",
+"gate"
+]
+},
+"lib:landmarks-042": {
+"by": "gemini",
+"caption": "Beige stone medieval arch bridge sticker with tower on right",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bridge",
+"arch",
+"aqueduct",
+"tower",
+"stone",
+"medieval",
+"gate"
+]
+},
+"lib:landmarks-043": {
+"by": "gemini",
+"caption": "Ornate white ceramic teacup sticker filled with hot tea",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"teacup",
+"tea",
+"cup",
+"drink",
+"beverage",
+"ceramic",
+"hot drink"
+]
+},
+"lib:landmarks-044": {
+"by": "kilo",
+"caption": "mixed food platter bread meat greens brown orange plate",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"food platter",
+"meal",
+"dish",
+"cuisine",
+"lunch",
+"dinner"
+]
+},
+"lib:landmarks-045": {
+"by": "kilo",
+"caption": "long sandwich baguette bread fillings golden brown",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"sandwich",
+"sub",
+"baguette",
+"fast food",
+"lunch",
+"bread"
+]
+},
+"lib:landmarks-046": {
+"by": "kilo",
+"caption": "plate pastries bread rolls bottle brown white",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"pastries",
+"bread",
+"breakfast",
+"food",
+"plate",
+"bakery"
+]
+},
+"lib:landmarks-047": {
+"by": "kilo",
+"caption": "bowl round dumplings potatoes greens brown yellow",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bowl",
+"dumplings",
+"food",
+"meal",
+"soup",
+"cuisine"
+]
+},
+"lib:landmarks-048": {
+"by": "kilo",
+"caption": "plate layered dish rolls red sauce white brown",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"plated food",
+"meal",
+"dish",
+"cuisine",
+"dinner",
+"appetizer"
+]
+},
+"lib:landmarks-049": {
+"by": "kilo",
+"caption": "bowl round brown food items meatballs cookies",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"bowl",
+"food",
+"snacks",
+"meal",
+"cuisine",
+"dish"
+]
+},
+"lib:landmarks-050": {
+"by": "kilo",
+"caption": "white bowl orange curry blue saucer green garnish",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"bowl",
+"curry",
+"soup",
+"food",
+"meal",
+"blue white"
+]
+},
+"lib:landmarks-051": {
+"by": "kilo",
+"caption": "pizza wooden bowl red cheese green olives crust",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"pizza",
+"food",
+"italian",
+"meal",
+"dish",
+"cheese"
+]
 }
 }

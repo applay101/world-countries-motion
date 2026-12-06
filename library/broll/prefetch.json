@@ -85,5 +85,25 @@
   ],
   "pictures": [],
   "by": "gemini/gemini-3.8-flash"
+ },
+ "9fb98a36aa28": {
+  "idea": "The Bizarre Geography of Indonesia (~1M format: 17,000+ islands, Ring of Fire, Wallace Line)",
+  "queries": [
+   "Mount Bromo volcano",
+   "Raja Ampat islands",
+   "Bali rice terraces"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.8-flash"
+ },
+ "8d802045124e": {
+  "idea": "[tutorial] EES explained: the EU's new entry/exit system and what changes at the border (travel-europe.europa.eu/ees; 44",
+  "queries": [
+   "airport terminal interior",
+   "border crossing road",
+   "modern airport gates"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.8-flash"
  }
 }
