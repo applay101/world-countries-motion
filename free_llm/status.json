@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-05 13:26 UTC",
+ "checked_at": "2026-12-06 13:37 UTC",
  "working": [
   "gemini",
   "groq",
@@ -21,7 +21,7 @@
    "available": true,
    "ok": true,
    "model": "gemini-3.6-flash",
-   "seconds": 4.9,
+   "seconds": 4.5,
    "errors": []
   },
   {
@@ -37,7 +37,7 @@
    "available": true,
    "ok": true,
    "model": "openai/gpt-oss-120b",
-   "seconds": 0.5,
+   "seconds": 0.3,
    "errors": []
   },
   {
@@ -94,7 +94,7 @@
    "available": true,
    "ok": true,
    "model": "@cf/openai/gpt-oss-120b",
-   "seconds": 1.0,
+   "seconds": 0.9,
    "errors": []
   },
   {
@@ -136,7 +136,7 @@
    "available": true,
    "ok": true,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "seconds": 3.8,
+   "seconds": 3.0,
    "errors": []
   },
   {
@@ -152,7 +152,7 @@
    "available": true,
    "ok": true,
    "model": "Qwen3.5-397B-A17B",
-   "seconds": 2.2,
+   "seconds": 2.5,
    "errors": []
   },
   {
@@ -176,7 +176,13 @@
  ],
  "upstream": {
   "last_updated": "2026-11-15",
-  "new_providers": [],
+  "new_providers": [
+   {
+    "name": "Inpherio",
+    "url": "https://inpherio.co.uk/register",
+    "about": "Permanent free tier, no credit card: any account with a verified email can call the models marked Free*, up to 100 free calls a day across them. A UK marketplace where independent hosts serve open mod"
+   }
+  ],
   "other_models": [
    {
     "provider": "gemini",
