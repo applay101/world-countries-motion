@@ -1,0 +1,35 @@
+{
+ "request": "penicillin-fix1",
+ "results": [
+  {
+   "id": "s05",
+   "type": "image",
+   "prompt": "Close-up of a scientist's hands lifting a perfectly plain clear glass lid off a round petri dish, completely blank glass with no labels and no writing, wooden bench, window light catching the glass edge. Cinematic historical photo, 1920s London, warm golden tones, soft film grain, 35mm, shallow depth of field, photorealistic, highly detailed, absolutely no text, no letters, no watermark",
+   "ok": true,
+   "provider": "cloudflare",
+   "file": "penicillin-fix1-s05.jpg",
+   "tried": [],
+   "url": "https://github.com/applay101/world-countries-motion/releases/download/free-media/penicillin-fix1-s05.jpg"
+  },
+  {
+   "id": "s01b",
+   "type": "image",
+   "prompt": "Extreme close-up of a stack of plain unlabeled clear glass petri dishes on a wooden lab bench, completely blank glass, no labels, sunbeam with floating dust particles, bokeh. Cinematic historical photo, 1920s London, warm golden tones, soft film grain, 35mm, shallow depth of field, photorealistic, highly detailed, absolutely no text, no letters, no watermark",
+   "ok": true,
+   "provider": "cloudflare",
+   "file": "penicillin-fix1-s01b.jpg",
+   "tried": [],
+   "url": "https://github.com/applay101/world-countries-motion/releases/download/free-media/penicillin-fix1-s01b.jpg"
+  },
+  {
+   "id": "s11",
+   "type": "image",
+   "prompt": "A pale middle-aged man with a moustache lying in a 1940s hospital bed, a male doctor injecting his arm while a nurse holds a small glass bottle, soft window light, hopeful mood. Cinematic historical photo, 1920s London, warm golden tones, soft film grain, 35mm, shallow depth of field, photorealistic, highly detailed, absolutely no text, no letters, no watermark",
+   "ok": true,
+   "provider": "cloudflare",
+   "file": "penicillin-fix1-s11.jpg",
+   "tried": [],
+   "url": "https://github.com/applay101/world-countries-motion/releases/download/free-media/penicillin-fix1-s11.jpg"
+  }
+ ]
+}
