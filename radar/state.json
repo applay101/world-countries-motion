@@ -1,6 +1,6 @@
 {
  "tools": {
-  "remotion-dev/remotion": "v4.0.548",
+  "remotion-dev/remotion": "v4.0.549",
   "airbnb/lottie-web": "bede03d",
   "greensock/GSAP": "5e6c35f",
   "mrdoob/three.js": "r187",
@@ -12,21 +12,21 @@
   "Lightricks/LTX-Video": "50f0aef",
   "Wan-Video/Wan2.2": "1ea34ff",
   "black-forest-labs/flux": "802fb47",
-  "pollinations/pollinations": "fbe6de9",
-  "mnfst/awesome-free-llm-apis": "e13062e"
+  "pollinations/pollinations": "ef3028d",
+  "mnfst/awesome-free-llm-apis": "5397ee5"
  },
  "counts": {
   "stickers": 1446,
-  "broll": 21,
+  "broll": 173,
   "anim": 611,
   "fluent3d": 1595,
-  "captioned": 16,
-  "ideas_with_footage": 2,
-  "pictures": 0,
-  "sfx": 0,
-  "music": 0,
-  "models": 0,
+  "captioned": 698,
+  "ideas_with_footage": 12,
+  "pictures": 65,
+  "sfx": 65,
+  "music": 25,
+  "models": 1556,
   "facts": 217
  },
- "last_report": "2026-12-04"
+ "last_report": "2026-12-07"
 }

@@ -2,10 +2,10 @@
  {
   "repo": "remotion-dev/remotion",
   "label": "Remotion (the video engine)",
-  "version": "v4.0.548",
-  "date": "2026-11-30",
-  "url": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.548",
-  "new": false,
+  "version": "v4.0.549",
+  "date": "2026-12-07",
+  "url": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.549",
+  "new": true,
   "first_seen": false
  },
  {
@@ -110,19 +110,19 @@
  {
   "repo": "pollinations/pollinations",
   "label": "Pollinations (free image/video API)",
-  "version": "fbe6de9",
-  "date": "2026-12-04",
-  "url": "https://github.com/pollinations/pollinations/commit/fbe6de9ac87c7505fceb5bf1e4ecbf4ee6c61653",
-  "new": false,
+  "version": "ef3028d",
+  "date": "2026-12-07",
+  "url": "https://github.com/pollinations/pollinations/commit/ef3028dc921a3798989efbdd326c576dcc59a6d8",
+  "new": true,
   "first_seen": false
  },
  {
   "repo": "mnfst/awesome-free-llm-apis",
   "label": "Awesome Free LLM APIs (free model list)",
-  "version": "e13062e",
-  "date": "2026-12-04",
-  "url": "https://github.com/mnfst/awesome-free-llm-apis/commit/e13062e5be4baa4fb2a54211c451373402ccc734",
-  "new": false,
+  "version": "5397ee5",
+  "date": "2026-12-07",
+  "url": "https://github.com/mnfst/awesome-free-llm-apis/commit/5397ee55da512b1c96fe6c8e35565c124b86042c",
+  "new": true,
   "first_seen": false
  }
 ]
