@@ -9014,5 +9014,2375 @@
 "dish",
 "cheese"
 ]
+},
+"lib:landmarks-052": {
+"by": "gemini",
+"caption": "Bowl of stewed meat or curry, brown ceramic dish sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"curry",
+"stew",
+"bowl",
+"food",
+"dish",
+"meal",
+"illustration",
+"sticker"
+]
+},
+"lib:landmarks-053": {
+"by": "gemini",
+"caption": "Plate of golden fried pastries or dumplings sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"fried",
+"dumplings",
+"plate",
+"food",
+"pastry",
+"snack",
+"illustration",
+"sticker"
+]
+},
+"lib:landmarks-054": {
+"by": "gemini",
+"caption": "Plate of baked bread rolls or pastries sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bread",
+"rolls",
+"pastry",
+"bakery",
+"food",
+"plate",
+"illustration",
+"sticker"
+]
+},
+"lib:landmarks-055": {
+"by": "gemini",
+"caption": "Cheeseburger on a grey plate, colorful food sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"burger",
+"hamburger",
+"cheeseburger",
+"fastfood",
+"sandwich",
+"food",
+"sticker"
+]
+},
+"lib:landmarks-056": {
+"by": "gemini",
+"caption": "Traditional clay tagine pot with lid sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"tagine",
+"tajine",
+"pot",
+"moroccan",
+"cookware",
+"food",
+"clay",
+"sticker"
+]
+},
+"lib:landmarks-057": {
+"by": "gemini",
+"caption": "Rectangular baking dish with casserole food sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"casserole",
+"lasagna",
+"baking",
+"dish",
+"food",
+"meal",
+"illustration",
+"sticker"
+]
+},
+"lib:landmarks-058": {
+"by": "gemini",
+"caption": "Bowl of vegetable stew with greens, food sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"stew",
+"soup",
+"curry",
+"bowl",
+"food",
+"dish",
+"vegetables",
+"sticker"
+]
+},
+"lib:landmarks-059": {
+"by": "gemini",
+"caption": "Round ceramic dish filled with cooked stew sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"stew",
+"dish",
+"bowl",
+"food",
+"meal",
+"curry",
+"illustration",
+"sticker"
+]
+},
+"lib:landmarks-060": {
+"by": "gemini",
+"caption": "Illustration of vegetable stew in a brown clay bowl",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"food",
+"stew",
+"tagine",
+"vegetable",
+"dish",
+"cuisine",
+"bowl"
+]
+},
+"lib:landmarks-061": {
+"by": "gemini",
+"caption": "Illustration of sliced meat and eggs on an oval plate",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"food",
+"meat",
+"dish",
+"plate",
+"cuisine",
+"meal"
+]
+},
+"lib:landmarks-062": {
+"by": "gemini",
+"caption": "Illustration of a traditional breakfast platter with eggs and toast",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"food",
+"breakfast",
+"eggs",
+"meal",
+"platter",
+"cuisine"
+]
+},
+"lib:landmarks-063": {
+"by": "gemini",
+"caption": "Illustration of golden baked rolls on a plate",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"food",
+"bread",
+"pastry",
+"rolls",
+"dish",
+"bakery"
+]
+},
+"lib:landmarks-064": {
+"by": "gemini",
+"caption": "Illustration of cooked food in a bowl garnished with greens",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"food",
+"bowl",
+"soup",
+"dish",
+"cuisine",
+"meal"
+]
+},
+"lib:landmarks-065": {
+"by": "gemini",
+"caption": "Illustration of pasta dish in a brown ceramic bowl",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"food",
+"pasta",
+"bowl",
+"dish",
+"cuisine",
+"meal"
+]
+},
+"lib:landmarks-066": {
+"by": "gemini",
+"caption": "Vintage drawing of the Leaning Tower of Pisa in Italy",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"leaning tower",
+"pisa",
+"italy",
+"landmark",
+"monument",
+"architecture",
+"tower"
+]
+},
+"lib:landmarks-067": {
+"by": "gemini",
+"caption": "Illustration of Burj Khalifa and a tall communications tower",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"burj khalifa",
+"dubai",
+"skyscraper",
+"tower",
+"landmark",
+"architecture",
+"building"
+]
+},
+"lib:landmarks-068": {
+"by": "gemini",
+"caption": "Beige Arc de Triomphe monument illustration, Paris, France",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"arc de triomphe",
+"paris",
+"france",
+"monument",
+"landmark",
+"arch",
+"architecture"
+]
+},
+"lib:landmarks-069": {
+"by": "gemini",
+"caption": "Beige ancient Roman colonnade arch illustration, ruins",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"roman ruins",
+"colonnade",
+"arch",
+"ancient rome",
+"architecture",
+"landmark"
+]
+},
+"lib:landmarks-070": {
+"by": "gemini",
+"caption": "White modern Sydney Opera House building illustration, Australia",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"sydney opera house",
+"sydney",
+"australia",
+"landmark",
+"architecture",
+"modern"
+]
+},
+"lib:landmarks-071": {
+"by": "gemini",
+"caption": "Brown and blue Tower Bridge illustration, London, UK",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"tower bridge",
+"london",
+"uk",
+"united kingdom",
+"bridge",
+"landmark",
+"england"
+]
+},
+"lib:landmarks-072": {
+"by": "gemini",
+"caption": "Tan ancient stone aqueduct bridge illustration, Roman style",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"aqueduct",
+"bridge",
+"roman bridge",
+"stone arch",
+"architecture",
+"ancient",
+"landmark"
+]
+},
+"lib:landmarks-073": {
+"by": "gemini",
+"caption": "Red and grey Oriental Pearl Tower illustration, Shanghai, China",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"oriental pearl tower",
+"shanghai",
+"china",
+"tower",
+"skyscraper",
+"landmark",
+"architecture"
+]
+},
+"lib:landmarks-074": {
+"by": "gemini",
+"caption": "Blue metallic Burj Khalifa skyscraper illustration, Dubai, UAE",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"burj khalifa",
+"dubai",
+"uae",
+"skyscraper",
+"building",
+"landmark",
+"architecture"
+]
+},
+"lib:landmarks-075": {
+"by": "gemini",
+"caption": "Golden Elizabeth Tower Big Ben clock tower illustration, London, UK",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"big ben",
+"elizabeth tower",
+"london",
+"uk",
+"clock tower",
+"landmark",
+"architecture"
+]
+},
+"lib:landmarks-076": {
+"by": "gemini",
+"caption": "Eiffel Tower cutout illustration, bronze lattice landmark, Paris France",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"eiffel tower",
+"paris",
+"france",
+"landmark",
+"monument",
+"tower",
+"architecture"
+]
+},
+"lib:landmarks-077": {
+"by": "gemini",
+"caption": "Modern observation tower cutout illustration, tall grey landmark structure",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"observation tower",
+"tower",
+"cn tower",
+"space needle",
+"landmark",
+"city",
+"skytree"
+]
+},
+"lib:landmarks-078": {
+"by": "gemini",
+"caption": "Leaning Tower of Pisa cutout illustration, beige marble, Italy",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"leaning tower of pisa",
+"pisa",
+"italy",
+"tower",
+"landmark",
+"monument",
+"architecture"
+]
+},
+"lib:landmarks-079": {
+"by": "gemini",
+"caption": "Traditional East Asian red multi-tiered pagoda temple illustration, Japan or China",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"pagoda",
+"temple",
+"japan",
+"china",
+"architecture",
+"landmark",
+"shrine"
+]
+},
+"lib:landmarks-080": {
+"by": "gemini",
+"caption": "Hagia Sophia mosque illustration, orange stone dome and minarets, Turkey",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"hagia sophia",
+"mosque",
+"istanbul",
+"turkey",
+"dome",
+"minaret",
+"landmark"
+]
+},
+"lib:landmarks-081": {
+"by": "gemini",
+"caption": "Taj Mahal and golden Buddhist pagoda illustrations, India and Myanmar",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"taj mahal",
+"pagoda",
+"stupa",
+"india",
+"myanmar",
+"landmark",
+"temple"
+]
+},
+"lib:landmarks-082": {
+"by": "gemini",
+"caption": "Red wooden Torii gate illustration, traditional Shinto shrine, Japan",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"torii gate",
+"torii",
+"japan",
+"shinto",
+"shrine",
+"gate",
+"landmark"
+]
+},
+"lib:landmarks-083": {
+"by": "gemini",
+"caption": "Sagrada Familia and Saint Basil's Cathedral illustrations, Spain and Russia",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"sagrada familia",
+"saint basils cathedral",
+"barcelona",
+"moscow",
+"spain",
+"russia",
+"landmark"
+]
+},
+"lib:landmarks-084": {
+"by": "gemini",
+"caption": "Maya step pyramid illustration, stone temple, ancient Mexico",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"pyramid",
+"maya",
+"chichen itza",
+"mexico",
+"aztec",
+"temple",
+"ruins"
+]
+},
+"lib:landmarks-085": {
+"by": "gemini",
+"caption": "Stonehenge standing stones illustration, prehistoric monument, England",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"stonehenge",
+"megalith",
+"england",
+"prehistoric",
+"druid",
+"ancient",
+"monument"
+]
+},
+"lib:landmarks-086": {
+"by": "gemini",
+"caption": "Ancient megalithic stone towers illustration, prehistoric ruins",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"megalith",
+"ruins",
+"stone towers",
+"prehistoric",
+"ancient",
+"monument",
+"neolithic"
+]
+},
+"lib:landmarks-087": {
+"by": "gemini",
+"caption": "Tower Bridge illustration, Victorian landmark, London, United Kingdom",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"tower bridge",
+"london",
+"uk",
+"england",
+"bridge",
+"landmark",
+"victorian"
+]
+},
+"lib:landmarks-088": {
+"by": "gemini",
+"caption": "Golden Gate Bridge illustration, red suspension bridge, San Francisco, USA",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"golden gate",
+"san francisco",
+"usa",
+"bridge",
+"california",
+"landmark"
+]
+},
+"lib:landmarks-089": {
+"by": "gemini",
+"caption": "Ancient stone arch bridge illustration, historic masonry architecture",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"stone arch",
+"bridge",
+"ancient bridge",
+"arch",
+"masonry",
+"monument"
+]
+},
+"lib:landmarks-090": {
+"by": "gemini",
+"caption": "Roman aqueduct illustration, multi-tiered stone arches",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"aqueduct",
+"roman aqueduct",
+"ancient rome",
+"arches",
+"stone bridge",
+"architecture"
+]
+},
+"lib:landmarks-091": {
+"by": "gemini",
+"caption": "Great Wall of China illustration, ancient fortification on green hills",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"great wall",
+"china",
+"fortress",
+"fortification",
+"landmark",
+"ancient china"
+]
+},
+"lib:landmarks-092": {
+"by": "gemini",
+"caption": "Sydney Opera House illustration with white shell sails, Australia",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"sydney opera house",
+"australia",
+"sydney",
+"landmark",
+"architecture",
+"building"
+]
+},
+"lib:landmarks-093": {
+"by": "gemini",
+"caption": "Cropped illustration fragment of Sydney Opera House roofs",
+"flags": [
+"cropped"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"sydney opera house",
+"australia",
+"sydney",
+"landmark",
+"cropped",
+"architecture"
+]
+},
+"lib:landmarks-094": {
+"by": "gemini",
+"caption": "Roman Colosseum amphitheater illustration, beige and red details, Italy",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"colosseum",
+"rome",
+"italy",
+"amphitheater",
+"landmark",
+"ancient rome",
+"architecture"
+]
+},
+"lib:landmarks-095": {
+"by": "gemini",
+"caption": "Medieval European castle illustration with blue cone roof turrets",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"castle",
+"chateau",
+"fortress",
+"medieval",
+"palace",
+"landmark",
+"turrets"
+]
+},
+"lib:landmarks-096": {
+"by": "gemini",
+"caption": "Stone castle gatehouse illustration with twin towers and archway",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"castle",
+"gatehouse",
+"fortress",
+"towers",
+"medieval",
+"archway",
+"landmark"
+]
+},
+"lib:landmarks-097": {
+"by": "gemini",
+"caption": "Great Wall of China winding over green hills illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"great wall of china",
+"china",
+"wall",
+"landmark",
+"ancient",
+"asia",
+"fortification"
+]
+},
+"lib:landmarks-098": {
+"by": "gemini",
+"caption": "Great Wall watchtower detail illustration, beige stone wall",
+"flags": [
+"cropped"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"great wall of china",
+"china",
+"watchtower",
+"fortress",
+"landmark",
+"cropped",
+"ancient"
+]
+},
+"lib:landmarks-099": {
+"by": "gemini",
+"caption": "Great Wall arch section detail illustration, beige stone",
+"flags": [
+"cropped"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"great wall of china",
+"china",
+"watchtower",
+"arch",
+"landmark",
+"cropped",
+"ancient"
+]
+},
+"lib:landmarks-100": {
+"by": "gemini",
+"caption": "Stone medieval castle gate with towers and green grass sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"castle",
+"gate",
+"fortress",
+"tower",
+"medieval",
+"architecture",
+"sticker"
+]
+},
+"lib:landmarks-101": {
+"by": "gemini",
+"caption": "Ancient stone aqueduct bridge sticker illustration with towers and greenery",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"aqueduct",
+"bridge",
+"ruins",
+"ancient",
+"stone",
+"architecture",
+"sticker"
+]
+},
+"lib:landmarks-102": {
+"by": "gemini",
+"caption": "Red Golden Gate suspension bridge tower sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bridge",
+"golden gate",
+"san francisco",
+"red",
+"suspension bridge",
+"landmark",
+"sticker"
+]
+},
+"lib:landmarks-103": {
+"by": "gemini",
+"caption": "Red suspension bridge tower sticker illustration in San Francisco style",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bridge",
+"golden gate",
+"san francisco",
+"red",
+"suspension bridge",
+"landmark",
+"sticker"
+]
+},
+"lib:landmarks-104": {
+"by": "gemini",
+"caption": "White cable stayed modern bridge sticker illustration with pillars",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bridge",
+"cable stayed",
+"modern",
+"white",
+"architecture",
+"structure",
+"sticker"
+]
+},
+"lib:landmarks-105": {
+"by": "gemini",
+"caption": "Medieval stone arch bridge with twin towers sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bridge",
+"castle",
+"arch",
+"towers",
+"medieval",
+"stone",
+"sticker"
+]
+},
+"lib:landmarks-106": {
+"by": "gemini",
+"caption": "Gaudi style stone building with tower sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"gaudi",
+"park guell",
+"barcelona",
+"architecture",
+"spain",
+"monument",
+"sticker"
+]
+},
+"lib:landmarks-107": {
+"by": "gemini",
+"caption": "Row of stone arches in perspective sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"arches",
+"colonnade",
+"stone",
+"aqueduct",
+"perspective",
+"architecture",
+"sticker"
+]
+},
+"lib:landmarks-108": {
+"by": "gemini",
+"caption": "Ancient stone archway ruin cutout sticker, beige historical architecture",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"ruins",
+"archway",
+"stone",
+"ancient",
+"architecture",
+"monument"
+]
+},
+"lib:landmarks-109": {
+"by": "gemini",
+"caption": "Tower Bridge London cutout sticker, blue suspension cables and stone, UK",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"london",
+"tower bridge",
+"bridge",
+"england",
+"uk",
+"landmark"
+]
+},
+"lib:landmarks-110": {
+"by": "gemini",
+"caption": "Historic stone palace facade sticker, tan stone arched entrance",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"facade",
+"palace",
+"stone",
+"architecture",
+"landmark",
+"ancient"
+]
+},
+"lib:landmarks-111": {
+"by": "gemini",
+"caption": "Ancient Asian fortress gate tower sticker, stone walls and tiled roof",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"fortress",
+"castle",
+"tower",
+"asia",
+"chinese",
+"gatehouse"
+]
+},
+"lib:landmarks-112": {
+"by": "gemini",
+"caption": "Medieval stone castle cutout sticker, tan crenellated towers and fort wall",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"castle",
+"fortress",
+"medieval",
+"stone",
+"towers",
+"stronghold"
+]
+},
+"lib:landmarks-113": {
+"by": "gemini",
+"caption": "Medieval stone keep tower sticker, tan fortress wall and watchtower",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"castle",
+"keep",
+"medieval",
+"fortress",
+"tower",
+"stone"
+]
+},
+"lib:landmarks-114": {
+"by": "gemini",
+"caption": "Ancient stone aqueduct bridge sticker, beige arched structure",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"aqueduct",
+"arch",
+"bridge",
+"roman",
+"stone",
+"ruins"
+]
+},
+"lib:landmarks-115": {
+"by": "gemini",
+"caption": "Massive medieval stone citadel sticker, beige walls with multiple towers",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"fortress",
+"castle",
+"palace",
+"citadel",
+"medieval",
+"architecture"
+]
+},
+"lib:landmarks-116": {
+"by": "gemini",
+"caption": "Stone medieval castle with grand entrance gatehouse sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"castle",
+"fortress",
+"medieval",
+"gatehouse",
+"stone",
+"architecture",
+"sticker"
+]
+},
+"lib:landmarks-117": {
+"by": "gemini",
+"caption": "Golden teapot and teacup on saucer sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"teapot",
+"teacup",
+"tea",
+"gold",
+"drink",
+"beverage",
+"sticker"
+]
+},
+"lib:landmarks-118": {
+"by": "gemini",
+"caption": "Tiered brown dessert pastry plate sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"dessert",
+"pastry",
+"food",
+"sweet",
+"cake",
+"plate",
+"sticker"
+]
+},
+"lib:landmarks-119": {
+"by": "gemini",
+"caption": "Pyramid stack of golden pastries sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"pastry",
+"dessert",
+"food",
+"sweet",
+"baklava",
+"gold",
+"sticker"
+]
+},
+"lib:landmarks-120": {
+"by": "gemini",
+"caption": "Bowl of vegetable stew sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"stew",
+"soup",
+"bowl",
+"vegetables",
+"food",
+"dish",
+"sticker"
+]
+},
+"lib:landmarks-121": {
+"by": "gemini",
+"caption": "Cheese pizza with missing slice sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"pizza",
+"slice",
+"cheese",
+"food",
+"italian",
+"fastfood",
+"sticker"
+]
+},
+"lib:landmarks-122": {
+"by": "gemini",
+"caption": "Bowl of sliced roll food and greens sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bowl",
+"food",
+"soup",
+"sushi",
+"dish",
+"asian",
+"sticker"
+]
+},
+"lib:landmarks-123": {
+"by": "gemini",
+"caption": "Bowl of golden fried dough balls sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"dumplings",
+"fried",
+"bowl",
+"food",
+"snack",
+"dough",
+"sticker"
+]
+},
+"lib:landmarks-124": {
+"by": "gemini",
+"caption": "Illustration sticker of a bowl containing various savory food dishes",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bowl",
+"food",
+"meal",
+"cuisine",
+"dish",
+"sticker"
+]
+},
+"lib:landmarks-125": {
+"by": "gemini",
+"caption": "Illustration sticker of a yellow rice paella dish with vegetables",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"paella",
+"rice",
+"food",
+"spanish cuisine",
+"dish",
+"sticker"
+]
+},
+"lib:landmarks-126": {
+"by": "gemini",
+"caption": "Illustration sticker of a bowl of soup or Asian noodle dish",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"soup",
+"bowl",
+"noodles",
+"food",
+"dish",
+"stew",
+"sticker"
+]
+},
+"lib:landmarks-127": {
+"by": "gemini",
+"caption": "Illustration sticker of a taco filled with meat and vegetables",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"taco",
+"mexican food",
+"fast food",
+"wrap",
+"snack",
+"sticker"
+]
+},
+"lib:landmarks-128": {
+"by": "gemini",
+"caption": "Illustration sticker of a clay dish filled with vegetables and grains",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bowl",
+"vegetables",
+"tagine",
+"food",
+"dish",
+"meal",
+"sticker"
+]
+},
+"lib:landmarks-129": {
+"by": "gemini",
+"caption": "Illustration sticker of golden baked pastries arranged on a plate",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"pastries",
+"bread",
+"dessert",
+"plate",
+"baked goods",
+"sticker"
+]
+},
+"lib:landmarks-130": {
+"by": "gemini",
+"caption": "Illustration sticker of a cup of hot tea or coffee on a saucer",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"teacup",
+"tea",
+"coffee",
+"cup",
+"beverage",
+"drink",
+"sticker"
+]
+},
+"lib:landmarks-131": {
+"by": "gemini",
+"caption": "Illustration sticker of a dark bowl filled with colorful cooked food",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bowl",
+"salad",
+"food",
+"dish",
+"meal",
+"rice",
+"sticker"
+]
+},
+"lib:landmarks-132": {
+"by": "cloudflare",
+"caption": "Grilled salmon pieces with lemon and greens on a plate",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"salmon",
+"fish",
+"seafood",
+"grilled",
+"lemon",
+"meal",
+"dinner"
+]
+},
+"lib:landmarks-133": {
+"by": "cloudflare",
+"caption": "Bowl of bright orange tangerines",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"oranges",
+"tangerines",
+"citrus",
+"fruit",
+"bowl",
+"healthy",
+"snack"
+]
+},
+"lib:landmarks-134": {
+"by": "cloudflare",
+"caption": "Fried food pieces in a white bowl",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"fried",
+"food",
+"snack",
+"bowl",
+"crispy",
+"appetizer",
+"meal"
+]
+},
+"lib:landmarks-135": {
+"by": "cloudflare",
+"caption": "Sliced pizza with vegetable toppings on a plate",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"pizza",
+"italian",
+"cheese",
+"crust",
+"slice",
+"food",
+"dinner"
+]
+},
+"lib:landmarks-136": {
+"by": "cloudflare",
+"caption": "Mexican taco with meat and lettuce in a shell",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"taco",
+"mexican",
+"tortilla",
+"meat",
+"lettuce",
+"fast food",
+"snack"
+]
+},
+"lib:landmarks-137": {
+"by": "cloudflare",
+"caption": "Plate with a sandwich and vegetable rolls",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"sandwich",
+"roll",
+"wrap",
+"meal",
+"plate",
+"food",
+"lunch"
+]
+},
+"lib:landmarks-138": {
+"by": "cloudflare",
+"caption": "Assorted sushi rolls on a white plate",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"sushi",
+"japanese",
+"seafood",
+"rice",
+"roll",
+"maki",
+"asian",
+"food"
+]
+},
+"lib:landmarks-139": {
+"by": "cloudflare",
+"caption": "Mediterranean platter with falafel and pita bread",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"falafel",
+"mediterranean",
+"hummus",
+"pita",
+"middle eastern",
+"platter",
+"food"
+]
+},
+"lib:landmarks-140": {
+"by": "gemini",
+"caption": "Brown ceramic teacup with saucer illustration sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"teacup",
+"coffee cup",
+"saucer",
+"drink",
+"tea",
+"beverage",
+"ceramic"
+]
+},
+"lib:military-001": {
+"by": "gemini",
+"caption": "Tan military main battle tank illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"tank",
+"battle tank",
+"armored vehicle",
+"military",
+"army",
+"cannon"
+]
+},
+"lib:military-002": {
+"by": "gemini",
+"caption": "Tan military wheeled armored car illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"armored car",
+"military vehicle",
+"reconnaissance",
+"armored vehicle",
+"army",
+"wheels"
+]
+},
+"lib:military-003": {
+"by": "gemini",
+"caption": "Tan tracked military light tank illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"light tank",
+"armored vehicle",
+"tracked vehicle",
+"military",
+"army",
+"warfare"
+]
+},
+"lib:military-004": {
+"by": "gemini",
+"caption": "Tan military off-road tactical vehicle sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"military jeep",
+"tactical vehicle",
+"humvee",
+"offroad",
+"military car",
+"army vehicle"
+]
+},
+"lib:military-005": {
+"by": "gemini",
+"caption": "Tan military towed artillery cannon illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"artillery",
+"cannon",
+"howitzer",
+"field gun",
+"military",
+"weapon"
+]
+},
+"lib:military-006": {
+"by": "gemini",
+"caption": "Tan military radar truck vehicle illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"radar truck",
+"military truck",
+"communication vehicle",
+"army truck",
+"surveillance",
+"radar"
+]
+},
+"lib:military-007": {
+"by": "gemini",
+"caption": "Dark grey surface-to-air missile launcher illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"missile launcher",
+"sam launcher",
+"surface to air",
+"rocket",
+"military missile",
+"air defense"
+]
+},
+"lib:military-008": {
+"by": "cloudflare",
+"caption": "olive green military helicopter sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helicopter",
+"chopper",
+"military",
+"aircraft",
+"aviation",
+"army"
+]
+},
+"lib:military-009": {
+"by": "cloudflare",
+"caption": "grey fighter jet military aircraft sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"jet",
+"fighter",
+"aircraft",
+"military",
+"aviation",
+"plane"
+]
+},
+"lib:military-010": {
+"by": "cloudflare",
+"caption": "silver futuristic stealth jet sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"stealth",
+"jet",
+"aircraft",
+"futuristic",
+"military",
+"plane"
+]
+},
+"lib:military-011": {
+"by": "cloudflare",
+"caption": "black stealth fighter jet sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"stealth",
+"jet",
+"fighter",
+"aircraft",
+"military",
+"plane"
+]
+},
+"lib:military-012": {
+"by": "cloudflare",
+"caption": "grey modern naval warship sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"ship",
+"navy",
+"warship",
+"vessel",
+"military",
+"ocean"
+]
+},
+"lib:military-013": {
+"by": "cloudflare",
+"caption": "grey aircraft carrier naval vessel sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"aircraft carrier",
+"ship",
+"navy",
+"military",
+"vessel",
+"ocean"
+]
+},
+"lib:military-014": {
+"by": "cloudflare",
+"caption": "grey and red naval ship bow sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"ship",
+"navy",
+"vessel",
+"hull",
+"maritime",
+"military"
+]
+},
+"lib:military-015": {
+"by": "cloudflare",
+"caption": "grey military naval destroyer sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"destroyer",
+"ship",
+"navy",
+"warship",
+"vessel",
+"military"
+]
+},
+"lib:military-016": {
+"by": "gemini",
+"caption": "Modern dark gray submarine hull illustration cutout",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"submarine",
+"sub",
+"navy",
+"military",
+"warship",
+"vessel",
+"underwater"
+]
+},
+"lib:military-017": {
+"by": "gemini",
+"caption": "Dark gray submarine stern section illustration cutout",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"submarine",
+"stern",
+"propeller",
+"navy",
+"military",
+"tail",
+"vessel"
+]
+},
+"lib:military-018": {
+"by": "gemini",
+"caption": "Modern gray aircraft carrier warship illustration cutout",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"aircraft carrier",
+"warship",
+"navy",
+"ship",
+"military",
+"vessel",
+"fleet"
+]
+},
+"lib:military-019": {
+"by": "gemini",
+"caption": "Olive green military missile launcher vehicle illustration cutout",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"missile launcher",
+"rocket",
+"military truck",
+"vehicle",
+"artillery",
+"weapon",
+"army"
+]
+},
+"lib:military-020": {
+"by": "gemini",
+"caption": "Tan military radar dish vehicle illustration cutout",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"radar",
+"military vehicle",
+"surveillance",
+"dish",
+"armored car",
+"army",
+"tech"
+]
+},
+"lib:military-021": {
+"by": "gemini",
+"caption": "Tan military tank illustration cutout",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"tank",
+"armored vehicle",
+"artillery",
+"cannon",
+"military",
+"army",
+"war"
+]
+},
+"lib:military-022": {
+"by": "gemini",
+"caption": "Tan armored personnel carrier vehicle illustration cutout",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"apc",
+"armored car",
+"military vehicle",
+"transport",
+"army",
+"defense"
+]
+},
+"lib:military-023": {
+"by": "gemini",
+"caption": "Tan main battle tank illustration cutout",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"tank",
+"main battle tank",
+"army",
+"armored vehicle",
+"cannon",
+"military",
+"war"
+]
+},
+"lib:military-024": {
+"by": "gemini",
+"caption": "Illustration of a self-propelled artillery truck, beige and green",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"artillery",
+"truck",
+"military vehicle",
+"cannon",
+"gun",
+"army"
+]
+},
+"lib:military-025": {
+"by": "gemini",
+"caption": "Illustration of a modern main battle tank, grey and beige",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"tank",
+"military tank",
+"armor",
+"armored vehicle",
+"panzer",
+"army"
+]
+},
+"lib:military-026": {
+"by": "gemini",
+"caption": "Illustration of a dark grey military transport helicopter",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helicopter",
+"chopper",
+"military helicopter",
+"aircraft",
+"copter",
+"aviation"
+]
+},
+"lib:military-027": {
+"by": "gemini",
+"caption": "Illustration of a tan camouflage military helicopter",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helicopter",
+"attack helicopter",
+"chopper",
+"military aircraft",
+"camo",
+"aviation"
+]
+},
+"lib:military-028": {
+"by": "gemini",
+"caption": "Illustration of a beige military vehicle with top rotor",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"armored car",
+"military vehicle",
+"reconnaissance",
+"army",
+"buggy"
+]
+},
+"lib:military-029": {
+"by": "gemini",
+"caption": "Illustration of stealth fighter jets in flight, silver grey",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"fighter jet",
+"jet aircraft",
+"stealth fighter",
+"military plane",
+"aviation",
+"air force"
+]
+},
+"lib:military-030": {
+"by": "gemini",
+"caption": "Illustration of a dark blue military fighter jet soaring",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"fighter jet",
+"jet fighter",
+"military aircraft",
+"air force",
+"plane",
+"aviation"
+]
+},
+"lib:military-031": {
+"by": "gemini",
+"caption": "Illustration of a naval aircraft carrier ship, grey and black",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"aircraft carrier",
+"warship",
+"navy",
+"ship",
+"military vessel",
+"fleet"
+]
+},
+"lib:military-032": {
+"by": "gemini",
+"caption": "Grey naval warship sticker illustration, modern military vessel",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"warship",
+"navy",
+"vessel",
+"military",
+"frigate",
+"destroyer",
+"ship"
+]
+},
+"lib:military-033": {
+"by": "gemini",
+"caption": "Grey naval destroyer sticker illustration, modern warship icon",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"warship",
+"navy",
+"destroyer",
+"frigate",
+"military",
+"ship",
+"vessel"
+]
+},
+"lib:military-034": {
+"by": "gemini",
+"caption": "Black naval submarine sticker illustration, modern military vessel",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"submarine",
+"sub",
+"navy",
+"warship",
+"military",
+"vessel"
+]
+},
+"lib:military-035": {
+"by": "gemini",
+"caption": "Olive green missile launcher system sticker, mobile military artillery",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"artillery",
+"missile",
+"rocket",
+"launcher",
+"military",
+"weapon",
+"vehicle"
+]
+},
+"lib:military-036": {
+"by": "gemini",
+"caption": "Green military radar vehicle sticker illustration, mobile defense system",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"radar",
+"military",
+"vehicle",
+"defense",
+"army",
+"truck"
+]
+},
+"lib:military-037": {
+"by": "gemini",
+"caption": "Green mobile rocket artillery launcher sticker, heavy military vehicle",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"artillery",
+"rocket",
+"launcher",
+"military",
+"vehicle",
+"weapon"
+]
+},
+"lib:military-038": {
+"by": "gemini",
+"caption": "Green military vehicle with radar dome sticker, defensive vehicle",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"radar",
+"dome",
+"military",
+"vehicle",
+"defense",
+"army"
+]
+},
+"lib:military-039": {
+"by": "gemini",
+"caption": "Green military truck with long artillery gun sticker, mobile canon",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"artillery",
+"truck",
+"cannon",
+"military",
+"vehicle",
+"army"
+]
+},
+"lib:military-040": {
+"by": "cloudflare",
+"caption": "Bronze antique cannon on a wheeled carriage, sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cannon",
+"artillery",
+"weapon",
+"military",
+"bronze",
+"antique"
+]
+},
+"lib:military-041": {
+"by": "cloudflare",
+"caption": "Dark grey antique cannon on a wheeled carriage, sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cannon",
+"artillery",
+"weapon",
+"military",
+"grey",
+"antique"
+]
+},
+"lib:military-042": {
+"by": "cloudflare",
+"caption": "Dark green antique cannon on a wheeled carriage, sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cannon",
+"artillery",
+"weapon",
+"military",
+"green",
+"antique"
+]
+},
+"lib:military-043": {
+"by": "cloudflare",
+"caption": "Gold antique cannon on a wheeled carriage, sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cannon",
+"artillery",
+"weapon",
+"military",
+"gold",
+"antique"
+]
+},
+"lib:military-044": {
+"by": "cloudflare",
+"caption": "Dark grey antique cannon on a wheeled carriage, sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cannon",
+"artillery",
+"weapon",
+"military",
+"grey",
+"antique"
+]
+},
+"lib:military-045": {
+"by": "cloudflare",
+"caption": "Dark grey antique cannon on a wheeled carriage, sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cannon",
+"artillery",
+"weapon",
+"military",
+"grey",
+"antique"
+]
+},
+"lib:military-046": {
+"by": "cloudflare",
+"caption": "Large silver antique cannon on a wheeled carriage, sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cannon",
+"artillery",
+"weapon",
+"military",
+"silver",
+"large"
+]
+},
+"lib:military-047": {
+"by": "cloudflare",
+"caption": "Modern grey artillery gun on a wheeled carriage, sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cannon",
+"artillery",
+"weapon",
+"military",
+"modern",
+"gun"
+]
+},
+"lib:military-048": {
+"by": "gemini",
+"caption": "Grey modern aircraft carrier naval warship sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"aircraft carrier",
+"warship",
+"navy",
+"military",
+"ship",
+"vessel"
+]
+},
+"lib:military-049": {
+"by": "gemini",
+"caption": "Dark metallic vintage artillery cannon on golden stand illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"cannon",
+"artillery",
+"weapon",
+"military",
+"mortar",
+"vintage",
+"antique"
+]
+},
+"lib:military-050": {
+"by": "gemini",
+"caption": "Tan military missile launcher truck vehicle sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"missile launcher",
+"truck",
+"military",
+"artillery",
+"vehicle",
+"rocket"
+]
+},
+"lib:military-051": {
+"by": "gemini",
+"caption": "Gold and dark grey historical field cannon sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"cannon",
+"field gun",
+"artillery",
+"military",
+"weapon",
+"historical"
+]
+},
+"lib:military-052": {
+"by": "gemini",
+"caption": "Light grey modern warship destroyer naval vessel sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"warship",
+"destroyer",
+"cruiser",
+"navy",
+"military",
+"ship"
+]
+},
+"lib:military-053": {
+"by": "gemini",
+"caption": "Tan military main battle tank vehicle sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"tank",
+"armored vehicle",
+"military",
+"war",
+"panzer",
+"artillery"
+]
+},
+"lib:military-054": {
+"by": "gemini",
+"caption": "Tan six-wheeled armored personnel carrier military vehicle illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"armored vehicle",
+"apc",
+"military",
+"truck",
+"combat",
+"transport"
+]
+},
+"lib:military-055": {
+"by": "gemini",
+"caption": "Tan military radar communication truck vehicle sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"radar truck",
+"military vehicle",
+"communication",
+"truck",
+"radar",
+"military"
+]
+},
+"lib:military-056": {
+"by": "gemini",
+"caption": "Dark grey modern submarine sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"submarine",
+"navy",
+"warship",
+"military",
+"sub",
+"vessel"
+]
+},
+"lib:military-057": {
+"by": "gemini",
+"caption": "Yellowish tan battle tank sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"tank",
+"armored",
+"military",
+"vehicle",
+"cannon",
+"war"
+]
+},
+"lib:military-058": {
+"by": "gemini",
+"caption": "Golden vintage chess rook piece sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"chess",
+"rook",
+"tower",
+"piece",
+"game",
+"strategy"
+]
+},
+"lib:military-059": {
+"by": "gemini",
+"caption": "Golden ornate chess piece sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"chess",
+"rook",
+"tower",
+"piece",
+"game",
+"strategy"
+]
+},
+"lib:military-060": {
+"by": "gemini",
+"caption": "Grey modern utility helicopter sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"helicopter",
+"chopper",
+"aircraft",
+"military",
+"aviation",
+"flight"
+]
+},
+"lib:military-061": {
+"by": "gemini",
+"caption": "Tan World War I heavy tank sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"tank",
+"ww1",
+"armored",
+"military",
+"vintage",
+"war"
+]
 }
 }

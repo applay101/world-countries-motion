@@ -105,5 +105,27 @@
   ],
   "pictures": [],
   "by": "gemini/gemini-3.8-flash"
+ },
+ "736af99497f9": {
+  "idea": "10 Best Countries to Live and Work in 2026: jobs and salaries (1.9M; OECD/ILO wage data, official work-visa routes)",
+  "queries": [
+   "singapore skyline drone",
+   "swiss mountain valley"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.6-flash"
+ },
+ "4a886ed4cf52": {
+  "idea": "HISTORY: The ENTIRE History of China in 12 Minutes (8.9M; dynasties as map frames)",
+  "queries": [
+   "great wall china",
+   "forbidden city beijing",
+   "guilin karst mountains"
+  ],
+  "pictures": [
+   "chinese landscape painting",
+   "terracotta army statue"
+  ],
+  "by": "gemini/gemini-3.6-flash"
  }
 }
