@@ -1,10 +1,9 @@
 {
- "checked_at": "2026-12-06 13:37 UTC",
+ "checked_at": "2026-12-07 15:34 UTC",
  "working": [
   "gemini",
   "groq",
   "cloudflare",
-  "kilo",
   "ovh"
  ],
  "providers": [
@@ -21,7 +20,7 @@
    "available": true,
    "ok": true,
    "model": "gemini-3.6-flash",
-   "seconds": 4.5,
+   "seconds": 23.7,
    "errors": []
   },
   {
@@ -37,7 +36,7 @@
    "available": true,
    "ok": true,
    "model": "openai/gpt-oss-120b",
-   "seconds": 0.3,
+   "seconds": 0.6,
    "errors": []
   },
   {
@@ -94,7 +93,7 @@
    "available": true,
    "ok": true,
    "model": "@cf/openai/gpt-oss-120b",
-   "seconds": 0.9,
+   "seconds": 1.6,
    "errors": []
   },
   {
@@ -134,10 +133,14 @@
    "limits": "No signup. 200 requests/hour per IP.",
    "commercial": true,
    "available": true,
-   "ok": true,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "seconds": 3.0,
-   "errors": []
+   "ok": false,
+   "model": null,
+   "seconds": null,
+   "errors": [
+    "nvidia/nemotron-3-ultra-550b-a55b:free: TimeoutError: The read operation timed out",
+    "kilo-auto/free: TimeoutError: The read operation timed out",
+    "nvidia/nemotron-3.5-super-vl:free: TimeoutError: The read operation timed out"
+   ]
   },
   {
    "id": "ovh",
@@ -152,7 +155,7 @@
    "available": true,
    "ok": true,
    "model": "Qwen3.5-397B-A17B",
-   "seconds": 2.5,
+   "seconds": 3.4,
    "errors": []
   },
   {
@@ -187,12 +190,6 @@
    {
     "provider": "gemini",
     "model": "gemini-3.1-flash-lite",
-    "modality": "Text + Image + Audio + Video",
-    "limit": "—"
-   },
-   {
-    "provider": "gemini",
-    "model": "gemini-2.5-flash",
     "modality": "Text + Image + Audio + Video",
     "limit": "—"
    },
@@ -275,12 +272,6 @@
     "limit": "200 req/hr"
    },
    {
-    "provider": "llm7",
-    "model": "codestral-latest",
-    "modality": "Text",
-    "limit": "Not published"
-   },
-   {
     "provider": "openrouter",
     "model": "google/gemma-4-26b-a4b-it:free",
     "modality": "Text + Image + Video",
@@ -289,12 +280,6 @@
    {
     "provider": "openrouter",
     "model": "nvidia/nemotron-3.5-lightning:free",
-    "modality": "Text",
-    "limit": "20 RPM, 50 RPD"
-   },
-   {
-    "provider": "openrouter",
-    "model": "recursive/flint-v1.0:free",
     "modality": "Text",
     "limit": "20 RPM, 50 RPD"
    },
