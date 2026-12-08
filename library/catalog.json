@@ -11384,5 +11384,2384 @@
 "vintage",
 "war"
 ]
+},
+"lib:military-062": {
+"by": "gemini",
+"caption": "Sticker of a black fighter jet, modern military aircraft illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"fighter jet",
+"military aircraft",
+"airplane",
+"jet",
+"stealth",
+"combat plane",
+"sticker"
+]
+},
+"lib:military-063": {
+"by": "gemini",
+"caption": "Sticker of a tan military helicopter, modern combat chopper illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"helicopter",
+"military helicopter",
+"chopper",
+"aviation",
+"transport",
+"military",
+"sticker"
+]
+},
+"lib:military-064": {
+"by": "gemini",
+"caption": "Sticker of a grey fighter jet, modern military airplane illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"fighter jet",
+"military jet",
+"airplane",
+"combat plane",
+"aviation",
+"warplane",
+"sticker"
+]
+},
+"lib:military-065": {
+"by": "gemini",
+"caption": "Sticker of a tan utility helicopter, modern military aircraft illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"helicopter",
+"military helicopter",
+"chopper",
+"black hawk",
+"transport",
+"aviation",
+"sticker"
+]
+},
+"lib:military-066": {
+"by": "gemini",
+"caption": "Sticker of a silver submarine, modern naval military vessel illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"submarine",
+"navy",
+"warship",
+"sub",
+"naval vessel",
+"military",
+"sticker"
+]
+},
+"lib:military-067": {
+"by": "gemini",
+"caption": "Sticker of a tan armored personnel carrier, 8x8 military vehicle illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"armored vehicle",
+"apc",
+"military vehicle",
+"armor",
+"wheeled armor",
+"transport",
+"sticker"
+]
+},
+"lib:military-068": {
+"by": "gemini",
+"caption": "Sticker of a tan main battle tank, modern military tank illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"tank",
+"main battle tank",
+"military tank",
+"armor",
+"tracked vehicle",
+"war machine",
+"sticker"
+]
+},
+"lib:military-069": {
+"by": "gemini",
+"caption": "Sticker of a heavy artillery cannon on wheels, military gun illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"artillery",
+"cannon",
+"howitzer",
+"field gun",
+"military artillery",
+"heavy gun",
+"sticker"
+]
+},
+"lib:military-070": {
+"by": "gemini",
+"caption": "Sand yellow mobile missile launcher truck illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"missile launcher",
+"rocket truck",
+"military vehicle",
+"artillery",
+"scud launcher",
+"mlrs",
+"warfare"
+]
+},
+"lib:military-071": {
+"by": "gemini",
+"caption": "Mobile phased array military radar station illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"radar",
+"military radar",
+"phased array",
+"air defense",
+"surveillance",
+"detection",
+"warfare"
+]
+},
+"lib:military-072": {
+"by": "gemini",
+"caption": "Space satellite with blue solar arrays illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"satellite",
+"spacecraft",
+"solar panels",
+"orbit",
+"reconnaissance",
+"space",
+"telecom"
+]
+},
+"lib:military-073": {
+"by": "gemini",
+"caption": "Parabolic satellite dish antenna ground station illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"satellite dish",
+"antenna",
+"radar",
+"communication",
+"parabolic",
+"ground station",
+"telecom"
+]
+},
+"lib:military-074": {
+"by": "gemini",
+"caption": "Dark blue naval warship with flight deck illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"warship",
+"navy vessel",
+"destroyer",
+"frigate",
+"military ship",
+"carrier",
+"fleet"
+]
+},
+"lib:military-075": {
+"by": "gemini",
+"caption": "Gray naval cruiser warship illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"warship",
+"cruiser",
+"destroyer",
+"navy vessel",
+"frigate",
+"military ship",
+"battleship"
+]
+},
+"lib:military-076": {
+"by": "gemini",
+"caption": "Black military submarine illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"submarine",
+"sub",
+"navy",
+"underwater vessel",
+"stealth",
+"military vessel",
+"warship"
+]
+},
+"lib:military-077": {
+"by": "gemini",
+"caption": "Towed multiple rocket launcher trailer illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"rocket launcher",
+"artillery",
+"missile system",
+"military trailer",
+"weapon",
+"air defense",
+"warfare"
+]
+},
+"lib:military-078": {
+"by": "gemini",
+"caption": "Ancient siege tower on wheels illustration, tan and black sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"siege tower",
+"war wagon",
+"siege engine",
+"ancient military",
+"catapult",
+"sticker"
+]
+},
+"lib:military-079": {
+"by": "gemini",
+"caption": "Modern military transport truck illustration, tan 6x6 vehicle sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"military truck",
+"army truck",
+"transport truck",
+"military vehicle",
+"cargo truck",
+"sticker"
+]
+},
+"lib:military-080": {
+"by": "gemini",
+"caption": "Military jet aircraft illustration in flight, white and grey sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"jet fighter",
+"military plane",
+"aircraft",
+"airplane",
+"air force",
+"sticker"
+]
+},
+"lib:military-081": {
+"by": "gemini",
+"caption": "Tan armored personnel carrier vehicle illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"armored car",
+"apc",
+"scout car",
+"military vehicle",
+"armored vehicle",
+"sticker"
+]
+},
+"lib:military-082": {
+"by": "gemini",
+"caption": "Wheeled armored vehicle with cannon turret illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"armored car",
+"apc",
+"fighting vehicle",
+"military vehicle",
+"tank turret",
+"sticker"
+]
+},
+"lib:military-083": {
+"by": "gemini",
+"caption": "Tracked main battle tank illustration, tan military tank sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"tank",
+"battle tank",
+"tracked vehicle",
+"military vehicle",
+"armor",
+"sticker"
+]
+},
+"lib:military-084": {
+"by": "gemini",
+"caption": "Mobile missile launcher truck illustration, tan military vehicle sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"missile truck",
+"rocket launcher",
+"military truck",
+"artillery",
+"vehicle",
+"sticker"
+]
+},
+"lib:military-085": {
+"by": "gemini",
+"caption": "Multiple rocket launcher truck illustration, tan military vehicle sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"rocket truck",
+"military truck",
+"katyusha",
+"artillery",
+"army vehicle",
+"sticker"
+]
+},
+"lib:military-086": {
+"by": "gemini",
+"caption": "Tan military cargo truck illustration cutout on gray background",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"truck",
+"military",
+"vehicle",
+"army",
+"transport",
+"cargo",
+"tan"
+]
+},
+"lib:military-087": {
+"by": "gemini",
+"caption": "Tan military artillery cannon howitzer illustration cutout on gray background",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"artillery",
+"cannon",
+"howitzer",
+"military",
+"weapon",
+"army",
+"gun"
+]
+},
+"lib:military-088": {
+"by": "gemini",
+"caption": "Grey military helicopter illustration cutout on gray background",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helicopter",
+"military",
+"chopper",
+"aircraft",
+"army",
+"aviation"
+]
+},
+"lib:military-089": {
+"by": "gemini",
+"caption": "Grey military helicopter illustration cutout on gray background",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helicopter",
+"military",
+"chopper",
+"aircraft",
+"army",
+"aviation",
+"flight"
+]
+},
+"lib:military-090": {
+"by": "gemini",
+"caption": "Tan military armored vehicle illustration cutout on gray background",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"armored car",
+"apc",
+"military",
+"vehicle",
+"army",
+"reconnaissance",
+"tan"
+]
+},
+"lib:military-091": {
+"by": "gemini",
+"caption": "Black military submarine illustration cutout on gray background",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"submarine",
+"military",
+"navy",
+"warship",
+"sub",
+"naval",
+"vessel"
+]
+},
+"lib:military-092": {
+"by": "gemini",
+"caption": "Grey military warship frigate illustration cutout on gray background",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"warship",
+"frigate",
+"destroyer",
+"navy",
+"military",
+"ship",
+"vessel"
+]
+},
+"lib:military-093": {
+"by": "gemini",
+"caption": "Grey military patrol ship illustration cutout on gray background",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"patrol boat",
+"warship",
+"navy",
+"military",
+"ship",
+"vessel",
+"maritime"
+]
+},
+"lib:military-094": {
+"by": "gemini",
+"caption": "Illustration of a grey stealth fighter jet in flight",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"fighter jet",
+"aircraft",
+"stealth",
+"military",
+"jet",
+"aviation",
+"airplane"
+]
+},
+"lib:military-095": {
+"by": "gemini",
+"caption": "Grey modern military transport helicopter illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helicopter",
+"military",
+"aircraft",
+"chopper",
+"transport",
+"aviation"
+]
+},
+"lib:military-096": {
+"by": "gemini",
+"caption": "Tan military transport helicopter illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"helicopter",
+"military",
+"chopper",
+"aircraft",
+"tan",
+"camo"
+]
+},
+"lib:military-097": {
+"by": "gemini",
+"caption": "Illustration of a modern grey naval aircraft carrier",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"aircraft carrier",
+"warship",
+"navy",
+"military",
+"ship",
+"vessel"
+]
+},
+"lib:military-098": {
+"by": "gemini",
+"caption": "Blue military submarine icon illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"submarine",
+"sub",
+"navy",
+"underwater",
+"military",
+"vessel"
+]
+},
+"lib:military-099": {
+"by": "gemini",
+"caption": "Grey navy warship frigate illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"warship",
+"destroyer",
+"frigate",
+"navy",
+"ship",
+"military",
+"vessel"
+]
+},
+"lib:military-100": {
+"by": "gemini",
+"caption": "Tan canvas military field tent illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"tent",
+"military",
+"camp",
+"army",
+"canvas",
+"shelter",
+"base"
+]
+},
+"lib:military-101": {
+"by": "gemini",
+"caption": "Wooden military guard watchtower illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"watchtower",
+"guard tower",
+"tower",
+"military",
+"camp",
+"wooden",
+"outpost"
+]
+},
+"lib:military-102": {
+"by": "gemini",
+"caption": "Gold military armored vehicle illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"armored car",
+"military vehicle",
+"transport",
+"truck",
+"armor",
+"defense"
+]
+},
+"lib:military-103": {
+"by": "gemini",
+"caption": "Circular sandbag fortification illustration tan colors",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"sandbags",
+"fortification",
+"military defense",
+"trench",
+"bunker",
+"barrier"
+]
+},
+"lib:military-104": {
+"by": "gemini",
+"caption": "Small military watchtower bunker illustration tan and brown",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"bunker",
+"pillbox",
+"watchtower",
+"fortification",
+"guard tower",
+"outpost"
+]
+},
+"lib:military-105": {
+"by": "gemini",
+"caption": "Golden naval mine with spikes illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"naval mine",
+"sea mine",
+"explosive",
+"underwater mine",
+"bomb",
+"weapon"
+]
+},
+"lib:military-106": {
+"by": "gemini",
+"caption": "Red and yellow fruit pair illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"fruit",
+"tomato",
+"apple",
+"produce",
+"food",
+"vegetable"
+]
+},
+"lib:military-107": {
+"by": "gemini",
+"caption": "Concrete military bunker pillbox illustration beige and grey",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"bunker",
+"pillbox",
+"fortification",
+"concrete bunker",
+"military defense",
+"shelter"
+]
+},
+"lib:military-108": {
+"by": "gemini",
+"caption": "Circular sandbag wall fortification illustration tan colors",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"sandbags",
+"fortification",
+"military defense",
+"sandbag wall",
+"bunker",
+"trench"
+]
+},
+"lib:military-109": {
+"by": "gemini",
+"caption": "Round landmine anti-tank mine illustration tan metal",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"landmine",
+"anti-tank mine",
+"mine",
+"explosive",
+"weapon",
+"defense",
+"bomb"
+]
+},
+"lib:military-110": {
+"by": "gemini",
+"caption": "Brown textured turtle illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"turtle",
+"tortoise",
+"animal",
+"defense",
+"icon",
+"tactics"
+]
+},
+"lib:military-111": {
+"by": "gemini",
+"caption": "Olive green military landmine illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"landmine",
+"mine",
+"explosive",
+"weapon",
+"defense",
+"military"
+]
+},
+"lib:military-112": {
+"by": "gemini",
+"caption": "Grey war elephant with gold harness illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"war elephant",
+"elephant",
+"cavalry",
+"ancient warfare",
+"military",
+"beast"
+]
+},
+"lib:military-113": {
+"by": "gemini",
+"caption": "Brown warhorse with saddle illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"warhorse",
+"horse",
+"cavalry",
+"mount",
+"military",
+"steed"
+]
+},
+"lib:military-114": {
+"by": "gemini",
+"caption": "Golden ancient siege engine catapult illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"catapult",
+"siege engine",
+"artillery",
+"ancient warfare",
+"weapon",
+"machine"
+]
+},
+"lib:military-115": {
+"by": "gemini",
+"caption": "Tan military battle tank illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"tank",
+"armored vehicle",
+"military",
+"artillery",
+"warfare",
+"army"
+]
+},
+"lib:military-116": {
+"by": "gemini",
+"caption": "Tan multiple rocket launcher truck illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"rocket launcher",
+"mlrs",
+"military truck",
+"artillery",
+"weapon",
+"missile"
+]
+},
+"lib:military-117": {
+"by": "gemini",
+"caption": "Mobile ballistic missile launcher truck illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"missile launcher",
+"ballistic missile",
+"rocket truck",
+"military",
+"weapon"
+]
+},
+"lib:military-118": {
+"by": "gemini",
+"caption": "Wooden medieval trebuchet catapult sticker on grey background",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"catapult",
+"trebuchet",
+"siege weapon",
+"medieval",
+"warfare",
+"artillery"
+]
+},
+"lib:military-119": {
+"by": "gemini",
+"caption": "Yellow and blue camo military tank illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"tank",
+"armored vehicle",
+"military",
+"warfare",
+"camo",
+"panzer"
+]
+},
+"lib:military-120": {
+"by": "gemini",
+"caption": "Green military armored vehicle with radar dish sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"armored vehicle",
+"tank",
+"radar",
+"military",
+"warfare",
+"artillery"
+]
+},
+"lib:military-121": {
+"by": "gemini",
+"caption": "Grey World War I rhomboidal tank illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"ww1 tank",
+"mark i",
+"rhomboidal tank",
+"armored vehicle",
+"warfare",
+"military"
+]
+},
+"lib:military-122": {
+"by": "gemini",
+"caption": "Wooden medieval catapult siege engine sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"catapult",
+"siege engine",
+"medieval",
+"trebuchet",
+"warfare",
+"artillery"
+]
+},
+"lib:military-123": {
+"by": "gemini",
+"caption": "Golden historical field cannon on wheels sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cannon",
+"field gun",
+"artillery",
+"historical weapon",
+"military",
+"warfare"
+]
+},
+"lib:military-124": {
+"by": "gemini",
+"caption": "Black and gold historical artillery cannon sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cannon",
+"artillery",
+"field gun",
+"historical weapon",
+"siege gun",
+"military"
+]
+},
+"lib:military-125": {
+"by": "gemini",
+"caption": "Historical brass and iron cannon on carriage sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cannon",
+"artillery",
+"field gun",
+"historical weapon",
+"warfare",
+"military"
+]
+},
+"lib:military-126": {
+"by": "gemini",
+"caption": "Beige passenger ship illustration sailing on blue ocean water",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"ship",
+"ferry",
+"passenger ship",
+"vessel",
+"boat",
+"nautical",
+"illustration"
+]
+},
+"lib:military-127": {
+"by": "gemini",
+"caption": "Fantasy ship illustration featuring blue castle towers on hull",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"ship",
+"castle ship",
+"fantasy ship",
+"vessel",
+"fortress",
+"illustration"
+]
+},
+"lib:military-128": {
+"by": "gemini",
+"caption": "Modern blue and white warship illustration sailing on water",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"warship",
+"naval vessel",
+"navy ship",
+"boat",
+"military ship",
+"illustration"
+]
+},
+"lib:military-129": {
+"by": "gemini",
+"caption": "Naval patrol vessel illustration with radar equipment on deck",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"patrol boat",
+"warship",
+"naval vessel",
+"navy",
+"ship",
+"boat",
+"illustration"
+]
+},
+"lib:military-130": {
+"by": "gemini",
+"caption": "Dark grey naval destroyer illustration sailing through blue water",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"destroyer",
+"warship",
+"frigate",
+"navy",
+"naval vessel",
+"ship",
+"illustration"
+]
+},
+"lib:military-131": {
+"by": "gemini",
+"caption": "Blue naval ship illustration decorated with blue onion domes",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"warship",
+"onion dome",
+"russian ship",
+"navy",
+"vessel",
+"illustration"
+]
+},
+"lib:military-132": {
+"by": "gemini",
+"caption": "Golden speargun weapon illustration with black harpoon tip",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"speargun",
+"harpoon",
+"spear",
+"weapon",
+"underwater weapon",
+"illustration"
+]
+},
+"lib:military-133": {
+"by": "gemini",
+"caption": "Tan military armored vehicle illustration with mounted turret",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"military vehicle",
+"armored car",
+"jeep",
+"turret",
+"desert vehicle",
+"illustration"
+]
+},
+"lib:military-134": {
+"by": "cloudflare",
+"caption": "orange stylized military vehicle with parachute, sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"vehicle",
+"parachute",
+"orange",
+"toy",
+"military",
+"sticker"
+]
+},
+"lib:military-135": {
+"by": "cloudflare",
+"caption": "brown horse with saddle, military cavalry sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"horse",
+"cavalry",
+"animal",
+"saddle",
+"brown",
+"military",
+"sticker"
+]
+},
+"lib:military-136": {
+"by": "cloudflare",
+"caption": "ancient war chariot with driver, golden style sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"chariot",
+"ancient",
+"war",
+"driver",
+"gold",
+"history",
+"sticker"
+]
+},
+"lib:military-137": {
+"by": "cloudflare",
+"caption": "tan military jeep, utility vehicle sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"jeep",
+"military",
+"vehicle",
+"tan",
+"suv",
+"army",
+"sticker"
+]
+},
+"lib:military-138": {
+"by": "cloudflare",
+"caption": "tan armored military vehicle, sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"armored",
+"vehicle",
+"tank",
+"military",
+"tan",
+"army",
+"sticker"
+]
+},
+"lib:military-139": {
+"by": "cloudflare",
+"caption": "tan military tank with long barrel, sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"tank",
+"military",
+"cannon",
+"armored",
+"tan",
+"war",
+"sticker"
+]
+},
+"lib:military-140": {
+"by": "cloudflare",
+"caption": "tan military tank, sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"tank",
+"military",
+"armored",
+"tan",
+"war",
+"vehicle",
+"sticker"
+]
+},
+"lib:military-141": {
+"by": "cloudflare",
+"caption": "tan military tank, sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"tank",
+"military",
+"armored",
+"tan",
+"war",
+"vehicle",
+"sticker"
+]
+},
+"lib:military-142": {
+"by": "cloudflare",
+"caption": "tan armored military tank sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"tank",
+"armored vehicle",
+"military",
+"war",
+"combat",
+"vehicle"
+]
+},
+"lib:military-143": {
+"by": "cloudflare",
+"caption": "dark grey military jet fighter sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"jet",
+"airplane",
+"aircraft",
+"fighter",
+"military",
+"aviation"
+]
+},
+"lib:military-144": {
+"by": "cloudflare",
+"caption": "white and grey military jet aircraft sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"jet",
+"airplane",
+"aircraft",
+"fighter",
+"military",
+"aviation"
+]
+},
+"lib:military-145": {
+"by": "cloudflare",
+"caption": "wooden sailing ship with tan sails sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"ship",
+"sailing",
+"vessel",
+"wooden",
+"maritime",
+"ocean",
+"historical"
+]
+},
+"lib:military-146": {
+"by": "cloudflare",
+"caption": "vintage wooden sailing ship sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"ship",
+"sailing",
+"vessel",
+"wooden",
+"maritime",
+"ocean",
+"historical"
+]
+},
+"lib:military-147": {
+"by": "cloudflare",
+"caption": "large multi-masted wooden sailing ship sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"ship",
+"sailing",
+"vessel",
+"wooden",
+"maritime",
+"ocean",
+"historical",
+"galleon"
+]
+},
+"lib:military-148": {
+"by": "cloudflare",
+"caption": "tan naval warship sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"ship",
+"navy",
+"warship",
+"naval",
+"vessel",
+"maritime"
+]
+},
+"lib:military-149": {
+"by": "cloudflare",
+"caption": "grey naval warship sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"ship",
+"navy",
+"warship",
+"naval",
+"vessel",
+"maritime",
+"destroyer"
+]
+},
+"lib:military-150": {
+"by": "gemini",
+"caption": "Grey modern naval warship sticker illustration on water",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"battleship",
+"warship",
+"navy",
+"vessel",
+"cruiser",
+"military"
+]
+},
+"lib:military-151": {
+"by": "gemini",
+"caption": "Wooden sailing galleon ship sticker illustration on water",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"galleon",
+"sailing ship",
+"wooden ship",
+"vessel",
+"navy",
+"boat"
+]
+},
+"lib:military-152": {
+"by": "gemini",
+"caption": "Ancient wooden galley ship sticker illustration with square sail",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"galley",
+"ancient ship",
+"longship",
+"vessel",
+"boat",
+"sail"
+]
+},
+"lib:military-153": {
+"by": "gemini",
+"caption": "Brown saddled cavalry horse sticker illustration facing left",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"horse",
+"cavalry",
+"mount",
+"stallion",
+"equine",
+"saddle"
+]
+},
+"lib:military-154": {
+"by": "gemini",
+"caption": "Ancient wooden sailing boat sticker illustration on blue water",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"galley",
+"longship",
+"ancient ship",
+"vessel",
+"boat",
+"sail"
+]
+},
+"lib:military-155": {
+"by": "gemini",
+"caption": "Ancient wooden multi-sail ship sticker illustration on blue water",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"caravel",
+"galley",
+"ancient ship",
+"boat",
+"vessel",
+"sails"
+]
+},
+"lib:military-156": {
+"by": "gemini",
+"caption": "Tan dromedary camel sticker illustration facing right",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"camel",
+"dromedary",
+"desert",
+"mount",
+"animal",
+"beast"
+]
+},
+"lib:military-157": {
+"by": "gemini",
+"caption": "Ancient wooden siege wagon sticker illustration on wheels",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"siege wagon",
+"chariot",
+"cart",
+"vehicle",
+"war engine",
+"ancient"
+]
+},
+"lib:military-158": {
+"by": "gemini",
+"caption": "Grey warship naval vessel illustration on neutral background",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"warship",
+"navy",
+"battleship",
+"cruiser",
+"military",
+"ship",
+"vessel"
+]
+},
+"lib:military-159": {
+"by": "gemini",
+"caption": "Khaki armored car with extended cannon military illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"armored car",
+"military",
+"vehicle",
+"tank",
+"cannon",
+"scout"
+]
+},
+"lib:military-160": {
+"by": "gemini",
+"caption": "Tan four-wheeled armored reconnaissance vehicle illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"armored car",
+"vehicle",
+"reconnaissance",
+"military",
+"scout car",
+"turret"
+]
+},
+"lib:military-161": {
+"by": "gemini",
+"caption": "Khaki tracked tank illustration with turret",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"tank",
+"military",
+"armor",
+"tracked vehicle",
+"warfare",
+"panzer"
+]
+},
+"lib:military-162": {
+"by": "gemini",
+"caption": "Vintage khaki biplane military aircraft illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"biplane",
+"airplane",
+"aircraft",
+"aviation",
+"vintage",
+"military"
+]
+},
+"lib:military-163": {
+"by": "gemini",
+"caption": "Silver swept-wing jet fighter airplane illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"jet plane",
+"fighter jet",
+"aircraft",
+"aviation",
+"military",
+"airplane"
+]
+},
+"lib:military-164": {
+"by": "gemini",
+"caption": "Vintage tan zeppelin airship illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"airship",
+"zeppelin",
+"dirigible",
+"blimp",
+"aviation",
+"vintage"
+]
+},
+"lib:military-165": {
+"by": "gemini",
+"caption": "Khaki wheeled military scout car illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"armored car",
+"scout car",
+"military",
+"vehicle",
+"turret",
+"wheels"
+]
+},
+"lib:military-166": {
+"by": "gemini",
+"caption": "Tan vintage off-road military pickup truck illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"pickup",
+"truck",
+"military",
+"vehicle",
+"offroad",
+"tan",
+"sticker",
+"illustration"
+]
+},
+"lib:military-167": {
+"by": "gemini",
+"caption": "Tan military tank with cannon illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"tank",
+"military",
+"armored",
+"cannon",
+"panzer",
+"vehicle",
+"sticker",
+"illustration"
+]
+},
+"lib:military-168": {
+"by": "gemini",
+"caption": "Medieval stone castle fortress illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"castle",
+"fortress",
+"medieval",
+"stone",
+"tower",
+"stronghold",
+"sticker",
+"illustration"
+]
+},
+"lib:military-169": {
+"by": "gemini",
+"caption": "Medieval stone castle wall and towers illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"castle",
+"wall",
+"fortress",
+"medieval",
+"towers",
+"stone",
+"sticker",
+"illustration"
+]
+},
+"lib:military-170": {
+"by": "gemini",
+"caption": "Tan stone medieval castle tower fortress illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"castle",
+"fortress",
+"medieval",
+"sandstone",
+"tower",
+"stronghold",
+"sticker",
+"illustration"
+]
+},
+"lib:military-171": {
+"by": "gemini",
+"caption": "Black and tan military helicopter illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"helicopter",
+"military",
+"chopper",
+"aircraft",
+"aviation",
+"sticker",
+"illustration"
+]
+},
+"lib:military-172": {
+"by": "gemini",
+"caption": "Tan military jeep truck with black canopy illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"jeep",
+"truck",
+"military",
+"canopy",
+"offroad",
+"vehicle",
+"sticker",
+"illustration"
+]
+},
+"lib:military-173": {
+"by": "gemini",
+"caption": "Tan military armored truck van illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"truck",
+"van",
+"military",
+"armored",
+"offroad",
+"vehicle",
+"sticker",
+"illustration"
+]
+},
+"lib:military-174": {
+"by": "gemini",
+"caption": "Stone medieval castle illustration with green conical roofed towers",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"castle",
+"fortress",
+"medieval",
+"stronghold",
+"tower",
+"building",
+"icon"
+]
+},
+"lib:military-175": {
+"by": "gemini",
+"caption": "Medieval stone fortress illustration with blue dome and battlements",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"castle",
+"fortress",
+"medieval",
+"dome",
+"citadel",
+"stronghold",
+"icon"
+]
+},
+"lib:military-176": {
+"by": "gemini",
+"caption": "Tan stone medieval castle icon with central gate tower",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"castle",
+"fortress",
+"medieval",
+"gatehouse",
+"citadel",
+"stronghold",
+"icon"
+]
+},
+"lib:military-177": {
+"by": "gemini",
+"caption": "Modern grey military jet aircraft sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"plane",
+"airplane",
+"jet",
+"military",
+"aircraft",
+"bomber",
+"icon"
+]
+},
+"lib:military-178": {
+"by": "gemini",
+"caption": "Medieval stone watchtower illustration with tiled roof",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"tower",
+"watchtower",
+"medieval",
+"castle",
+"fortress",
+"building",
+"icon"
+]
+},
+"lib:military-179": {
+"by": "gemini",
+"caption": "Medieval stone castle illustration with domed gatehouse and walls",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"castle",
+"fortress",
+"medieval",
+"citadel",
+"stronghold",
+"walls",
+"icon"
+]
+},
+"lib:military-180": {
+"by": "gemini",
+"caption": "Medieval stone fortress gatehouse illustration with battlements",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"castle",
+"fortress",
+"gatehouse",
+"medieval",
+"citadel",
+"stronghold",
+"icon"
+]
+},
+"lib:military-181": {
+"by": "gemini",
+"caption": "Modern grey naval warship illustration with radar mast",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"ship",
+"warship",
+"navy",
+"military",
+"boat",
+"cruiser",
+"destroyer",
+"icon"
+]
+},
+"lib:military-182": {
+"by": "gemini",
+"caption": "Gray stone medieval castle illustration with fortified towers",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"castle",
+"fortress",
+"medieval",
+"stone",
+"towers",
+"stronghold",
+"illustration"
+]
+},
+"lib:military-183": {
+"by": "gemini",
+"caption": "Vintage wooden sailing ship illustration with white sails",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"ship",
+"sailing",
+"galleon",
+"caravel",
+"vessel",
+"maritime",
+"boat",
+"illustration"
+]
+},
+"lib:military-184": {
+"by": "gemini",
+"caption": "Grand classical mansion building illustration with green lawn",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"mansion",
+"palace",
+"estate",
+"manor",
+"building",
+"architecture",
+"illustration"
+]
+},
+"lib:palaces-001": {
+"by": "gemini",
+"caption": "Ornate golden throne room interior illustration with red carpet",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"throne",
+"palace",
+"interior",
+"gold",
+"royal",
+"hall",
+"gilded",
+"illustration"
+]
+},
+"lib:palaces-002": {
+"by": "gemini",
+"caption": "Grand palace throne room interior illustration with chandelier",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"throne",
+"palace",
+"interior",
+"chandelier",
+"royal",
+"gilded",
+"hall",
+"illustration"
+]
+},
+"lib:palaces-003": {
+"by": "gemini",
+"caption": "Medieval chateau castle illustration with blue conical roofs",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"castle",
+"chateau",
+"palace",
+"medieval",
+"towers",
+"fortress",
+"illustration"
+]
+},
+"lib:palaces-004": {
+"by": "gemini",
+"caption": "Tan stone medieval castle fortress illustration with battlements",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"castle",
+"fortress",
+"stone",
+"medieval",
+"keep",
+"stronghold",
+"illustration"
+]
+},
+"lib:palaces-005": {
+"by": "gemini",
+"caption": "Blue and gold tiled Oriental palace illustration with domes",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"palace",
+"gate",
+"islamic",
+"blue",
+"tiles",
+"oriental",
+"architecture",
+"illustration"
+]
+},
+"lib:palaces-006": {
+"by": "gemini",
+"caption": "Illustration of European castle with green conical towers and stone walls",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"castle",
+"palace",
+"chateau",
+"fortress",
+"towers",
+"european",
+"medieval",
+"architecture"
+]
+},
+"lib:palaces-007": {
+"by": "gemini",
+"caption": "Illustration of Chinese palace hall with yellow tiled roof and columns",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"china",
+"chinese",
+"palace",
+"forbidden city",
+"temple",
+"asian",
+"architecture",
+"pagoda"
+]
+},
+"lib:palaces-008": {
+"by": "gemini",
+"caption": "Illustration of French Renaissance style chateau with slate spires and towers",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"chateau",
+"castle",
+"palace",
+"french",
+"renaissance",
+"architecture",
+"mansion",
+"europe"
+]
+},
+"lib:palaces-009": {
+"by": "gemini",
+"caption": "Illustration of colonial neoclassical mansion with columns and blue roofs",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"palace",
+"mansion",
+"neoclassical",
+"classical",
+"columns",
+"architecture",
+"building"
+]
+},
+"lib:palaces-010": {
+"by": "gemini",
+"caption": "Illustration of classical Greek temple with pediment and central colonnade",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"temple",
+"greek",
+"roman",
+"classical",
+"columns",
+"pediment",
+"pantheon",
+"architecture"
+]
+},
+"lib:palaces-011": {
+"by": "gemini",
+"caption": "Illustration of Islamic palace building with blue tiled dome and minarets",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"mosque",
+"palace",
+"islamic",
+"persian",
+"blue dome",
+"middle east",
+"architecture",
+"samarkand"
+]
+},
+"lib:palaces-012": {
+"by": "gemini",
+"caption": "Illustration of classical Roman style villa palace with colonnades",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"villa",
+"palace",
+"roman",
+"greek",
+"classical",
+"columns",
+"architecture",
+"ancient"
+]
+},
+"lib:palaces-013": {
+"by": "gemini",
+"caption": "Illustration of classical ancient temple facade with pediment and side columns",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"temple",
+"classical",
+"greek",
+"roman",
+"columns",
+"pediment",
+"architecture",
+"sanctuary"
+]
+},
+"lib:palaces-014": {
+"by": "gemini",
+"caption": "Ancient Persian gate with winged bull statues Persepolis Iran",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"persepolis",
+"persian",
+"lamassu",
+"gate",
+"iran",
+"ancient",
+"sculpture"
+]
+},
+"lib:palaces-015": {
+"by": "gemini",
+"caption": "Ancient classical stone temple with columns and front staircase",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"temple",
+"columns",
+"greece",
+"roman",
+"classical",
+"ruins",
+"architecture"
+]
+},
+"lib:palaces-016": {
+"by": "gemini",
+"caption": "Beige stone Renaissance palace building with arched entrance and turrets",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"palace",
+"castle",
+"renaissance",
+"building",
+"stone",
+"architecture"
+]
+},
+"lib:palaces-017": {
+"by": "gemini",
+"caption": "Islamic tiled building with blue and yellow ribbed domes",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"mosque",
+"palace",
+"dome",
+"blue tile",
+"islamic",
+"oriental",
+"architecture"
+]
+},
+"lib:palaces-018": {
+"by": "gemini",
+"caption": "Middle Eastern stone palace with large central blue dome",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"palace",
+"islamic",
+"dome",
+"stone",
+"portal",
+"arch",
+"architecture"
+]
+},
+"lib:palaces-019": {
+"by": "gemini",
+"caption": "French Renaissance chateau castle with corner towers and slate roofs",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"chateau",
+"castle",
+"france",
+"renaissance",
+"towers",
+"palace",
+"architecture"
+]
+},
+"lib:palaces-020": {
+"by": "gemini",
+"caption": "European stone fortress palace with turrets and central dome roof",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"castle",
+"fortress",
+"palace",
+"gothic",
+"european",
+"stone",
+"architecture"
+]
+},
+"lib:palaces-021": {
+"by": "gemini",
+"caption": "Two-story Islamic pavilion with blue mosaic tiles and yellow arches",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"pavilion",
+"islamic",
+"persian",
+"blue tile",
+"arches",
+"palace",
+"architecture"
+]
+},
+"lib:palaces-022": {
+"by": "cloudflare",
+"caption": "Golden Roman amphitheater sticker, ancient architecture",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"colosseum",
+"arena",
+"amphitheatre",
+"roman",
+"ruins",
+"italy",
+"ancient"
+]
+},
+"lib:palaces-023": {
+"by": "cloudflare",
+"caption": "Golden Roman triumphal arch sticker, classical era",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"arch",
+"monument",
+"roman",
+"triumphal",
+"antique",
+"architecture",
+"italy"
+]
+},
+"lib:palaces-024": {
+"by": "cloudflare",
+"caption": "Blue and gold Assyrian Lamassu winged bull sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"lamassu",
+"assyrian",
+"babylonian",
+"mesopotamia",
+"statue",
+"ancient",
+"mythology"
+]
+},
+"lib:palaces-025": {
+"by": "cloudflare",
+"caption": "Golden ancient Greek temple sticker, classical style",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"parthenon",
+"temple",
+"greek",
+"greece",
+"columns",
+"architecture",
+"antiquity"
+]
+},
+"lib:palaces-026": {
+"by": "cloudflare",
+"caption": "Beige classical Renaissance style palace sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"villa",
+"palace",
+"mansion",
+"renaissance",
+"architecture",
+"italian",
+"estate"
+]
+},
+"lib:palaces-027": {
+"by": "cloudflare",
+"caption": "Beige classical palace sticker with columns and ruins",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"palace",
+"villa",
+"mansion",
+"classical",
+"architecture",
+"ruins",
+"estate"
+]
 }
 }

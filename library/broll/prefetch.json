@@ -127,5 +127,25 @@
    "terracotta army statue"
   ],
   "by": "gemini/gemini-3.6-flash"
+ },
+ "d0dd763a2ea0": {
+  "idea": "Countries That Want You to Retire There: the best retirement visas (2.1M; Panama Pensionado, Portugal D7, Spain non-lucr",
+  "queries": [
+   "lisbon city skyline",
+   "costa rica beach aerial",
+   "mediterranean coast aerial"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.6-flash"
+ },
+ "3d4795af57e5": {
+  "idea": "[tutorial] Germany Opportunity Card (Chancenkarte): points, requirements, how to apply (make-it-in-germany.com, auswaert",
+  "queries": [
+   "berlin skyline aerial",
+   "frankfurt financial district",
+   "german castle landscape"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.6-flash"
  }
 }
