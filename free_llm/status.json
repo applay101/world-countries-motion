@@ -1,9 +1,10 @@
 {
- "checked_at": "2026-12-07 15:34 UTC",
+ "checked_at": "2026-12-08 15:34 UTC",
  "working": [
   "gemini",
   "groq",
   "cloudflare",
+  "kilo",
   "ovh"
  ],
  "providers": [
@@ -20,7 +21,7 @@
    "available": true,
    "ok": true,
    "model": "gemini-3.6-flash",
-   "seconds": 23.7,
+   "seconds": 1.5,
    "errors": []
   },
   {
@@ -36,7 +37,7 @@
    "available": true,
    "ok": true,
    "model": "openai/gpt-oss-120b",
-   "seconds": 0.6,
+   "seconds": 0.3,
    "errors": []
   },
   {
@@ -93,7 +94,7 @@
    "available": true,
    "ok": true,
    "model": "@cf/openai/gpt-oss-120b",
-   "seconds": 1.6,
+   "seconds": 0.6,
    "errors": []
   },
   {
@@ -133,14 +134,10 @@
    "limits": "No signup. 200 requests/hour per IP.",
    "commercial": true,
    "available": true,
-   "ok": false,
-   "model": null,
-   "seconds": null,
-   "errors": [
-    "nvidia/nemotron-3-ultra-550b-a55b:free: TimeoutError: The read operation timed out",
-    "kilo-auto/free: TimeoutError: The read operation timed out",
-    "nvidia/nemotron-3.5-super-vl:free: TimeoutError: The read operation timed out"
-   ]
+   "ok": true,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "seconds": 4.0,
+   "errors": []
   },
   {
    "id": "ovh",
@@ -154,9 +151,11 @@
    "commercial": true,
    "available": true,
    "ok": true,
-   "model": "Qwen3.5-397B-A17B",
-   "seconds": 3.4,
-   "errors": []
+   "model": "gpt-oss-120b",
+   "seconds": 1.9,
+   "errors": [
+    "Qwen3.5-397B-A17B: cut off by max_tokens (reasoning used them up)"
+   ]
   },
   {
    "id": "llm7",
