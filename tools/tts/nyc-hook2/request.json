@@ -1,0 +1,11 @@
+{"voice": "m4hBEimiy2ffkQ0hHMVD", "models": ["eleven_multilingual_v2", "eleven_v3"],
+ "segments": [
+  {"id": "h1", "text": "New York."},
+  {"id": "h2", "text": "Over eight million people. One legendary skyline."},
+  {"id": "h3", "text": "In the next eight minutes, you'll fly past Lady Liberty..."},
+  {"id": "h4", "text": "dive into Times Square..."},
+  {"id": "h5", "text": "cross the Brooklyn Bridge..."},
+  {"id": "h6", "text": "walk a park in the sky..."},
+  {"id": "h7", "text": "and see the city after dark."},
+  {"id": "h8", "text": "Stay to the end. The best view is saved for last."}
+ ]}
