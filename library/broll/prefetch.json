@@ -147,5 +147,27 @@
   ],
   "pictures": [],
   "by": "gemini/gemini-3.6-flash"
+ },
+ "53b0eaaab65b": {
+  "idea": "20 Insane Geography Facts About Brazil (1.5M \"30 Insane Geography Facts About India\" format; one fact per segment)",
+  "queries": [
+   "Rio de Janeiro aerial",
+   "Amazon river rainforest",
+   "Iguazu falls drone"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.6-flash"
+ },
+ "e2e3e73d425e": {
+  "idea": "Why All World Maps Are Wrong (1.2M; Mercator vs real size, Greenland vs Africa; blueprint look, `morph` real sizes)",
+  "queries": [
+   "spinning desk globe",
+   "satellite view ocean"
+  ],
+  "pictures": [
+   "antique world map",
+   "vintage nautical chart"
+  ],
+  "by": "gemini/gemini-3.6-flash"
  }
 }
