@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08 15:34 UTC",
+ "checked_at": "2026-12-09 17:59 UTC",
  "working": [
   "gemini",
   "groq",
@@ -21,7 +21,7 @@
    "available": true,
    "ok": true,
    "model": "gemini-3.6-flash",
-   "seconds": 1.5,
+   "seconds": 27.8,
    "errors": []
   },
   {
@@ -37,7 +37,7 @@
    "available": true,
    "ok": true,
    "model": "openai/gpt-oss-120b",
-   "seconds": 0.3,
+   "seconds": 0.4,
    "errors": []
   },
   {
@@ -94,7 +94,7 @@
    "available": true,
    "ok": true,
    "model": "@cf/openai/gpt-oss-120b",
-   "seconds": 0.6,
+   "seconds": 1.6,
    "errors": []
   },
   {
@@ -136,7 +136,7 @@
    "available": true,
    "ok": true,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "seconds": 4.0,
+   "seconds": 37.9,
    "errors": []
   },
   {
@@ -151,11 +151,9 @@
    "commercial": true,
    "available": true,
    "ok": true,
-   "model": "gpt-oss-120b",
-   "seconds": 1.9,
-   "errors": [
-    "Qwen3.5-397B-A17B: cut off by max_tokens (reasoning used them up)"
-   ]
+   "model": "Qwen3.5-397B-A17B",
+   "seconds": 2.2,
+   "errors": []
   },
   {
    "id": "llm7",
