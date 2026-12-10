@@ -22,18 +22,19 @@ if req.get('align'):  # forced alignment: {"align": {"audio": "voice.mp3", "text
         print('align fail', e.code, e.read()[:400], file=log, flush=True)
     except Exception as e:
         print('align fail', repr(e)[:400], file=log, flush=True)
-if req.get('whisper'):  # word timings with faster-whisper: {"whisper": {"audio": "voice.mp3", "lang": "fa", "model": "small"}} -> out/words.json
-    import subprocess
-    w = req['whisper']
+if req.get('whisper'):  # word timings with faster-whisper in a clean venv: {"whisper": {"audio": "voice.mp3", "lang": "fa", "model": "small"}} -> out/words.json
+    import subprocess, tempfile
+    w = req['whisper']; vd = tempfile.mkdtemp(); py = os.path.join(vd, 'bin', 'python')
+    code = ("import json,sys\nfrom faster_whisper import WhisperModel\n"
+            "m=WhisperModel(sys.argv[3],device='cpu',compute_type='int8')\n"
+            "segs,info=m.transcribe(sys.argv[1],language=sys.argv[4] or None,word_timestamps=True,beam_size=1)\n"
+            "res=[dict(start=x.start,end=x.end,text=x.text,words=[dict(w=y.word,s=y.start,e=y.end) for y in x.words]) for x in segs]\n"
+            "json.dump(res,open(sys.argv[2],'w',encoding='utf-8'),ensure_ascii=False)\n")
     try:
-        subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', '--user', 'faster-whisper'], check=True)
-        import site, importlib; site.addsitedir(site.getusersitepackages()); importlib.invalidate_caches()
-        from faster_whisper import WhisperModel
-        m = WhisperModel(w.get('model', 'small'), device='cpu', compute_type='int8')
-        segs, info = m.transcribe(os.path.join(d, w['audio']), language=w.get('lang'), word_timestamps=True, beam_size=1)
-        res = [dict(start=x.start, end=x.end, text=x.text, words=[dict(w=y.word, s=y.start, e=y.end) for y in x.words]) for x in segs]
-        json.dump(res, open(os.path.join(out, 'words.json'), 'w', encoding='utf-8'), ensure_ascii=False)
-        print('whisper ok', len(res), file=log, flush=True)
+        subprocess.run([sys.executable, '-m', 'venv', vd], check=True)
+        subprocess.run([py, '-m', 'pip', 'install', '-q', 'faster-whisper'], check=True)
+        r = subprocess.run([py, '-c', code, os.path.join(d, w['audio']), os.path.join(out, 'words.json'), w.get('model', 'small'), w.get('lang', '')], capture_output=True, text=True)
+        print('whisper', 'ok' if r.returncode == 0 else 'fail', r.stderr[-600:], file=log, flush=True)
     except Exception as e:
         print('whisper fail', repr(e)[:400], file=log, flush=True)
 for s in req.get('segments', []):
