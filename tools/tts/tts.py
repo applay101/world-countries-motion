@@ -26,7 +26,8 @@ if req.get('whisper'):  # word timings with faster-whisper: {"whisper": {"audio"
     import subprocess
     w = req['whisper']
     try:
-        subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'faster-whisper'], check=True)
+        subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', '--user', 'faster-whisper'], check=True)
+        import site, importlib; site.addsitedir(site.getusersitepackages()); importlib.invalidate_caches()
         from faster_whisper import WhisperModel
         m = WhisperModel(w.get('model', 'small'), device='cpu', compute_type='int8')
         segs, info = m.transcribe(os.path.join(d, w['audio']), language=w.get('lang'), word_timestamps=True, beam_size=1)

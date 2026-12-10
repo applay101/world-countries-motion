@@ -1,1 +1,1 @@
-{"whisper": {"audio": "voice.mp3", "lang": "fa", "model": "medium"}}
+{"whisper": {"audio": "voice.mp3", "lang": "fa", "model": "medium", "try": 2}}
