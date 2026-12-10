@@ -7,7 +7,22 @@ d = sys.argv[1]; req = json.load(open(os.path.join(d, 'request.json'), encoding=
 key = os.environ['ELEVENLABS_API_KEY']; out = os.path.join(d, 'out'); os.makedirs(out, exist_ok=True)
 log = open(os.path.join(out, 'log.txt'), 'w')
 models = req.get('models') or ['eleven_v3', 'eleven_multilingual_v2']
-for s in req['segments']:
+if req.get('align'):  # forced alignment: {"align": {"audio": "voice.mp3", "text": "..."}} -> out/align.json
+    import uuid
+    a = req['align']; audio = open(os.path.join(d, a['audio']), 'rb').read(); bnd = uuid.uuid4().hex
+    body = (f'--{bnd}\r\nContent-Disposition: form-data; name="text"\r\n\r\n{a["text"]}\r\n'.encode() +
+            f'--{bnd}\r\nContent-Disposition: form-data; name="file"; filename="{a["audio"]}"\r\nContent-Type: audio/mpeg\r\n\r\n'.encode() +
+            audio + f'\r\n--{bnd}--\r\n'.encode())
+    r = urllib.request.Request('https://api.elevenlabs.io/v1/forced-alignment', data=body,
+                               headers={'xi-api-key': key, 'Content-Type': f'multipart/form-data; boundary={bnd}'})
+    try:
+        res = urllib.request.urlopen(r, timeout=300).read()
+        open(os.path.join(out, 'align.json'), 'wb').write(res); print('align ok', len(res), file=log, flush=True)
+    except urllib.error.HTTPError as e:
+        print('align fail', e.code, e.read()[:400], file=log, flush=True)
+    except Exception as e:
+        print('align fail', repr(e)[:400], file=log, flush=True)
+for s in req.get('segments', []):
     ok = False
     for m in models:
         body = {'text': s['text'], 'model_id': m}
