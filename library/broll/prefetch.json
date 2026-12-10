@@ -169,5 +169,24 @@
    "vintage nautical chart"
   ],
   "by": "gemini/gemini-3.6-flash"
+ },
+ "765eedd20b1c": {
+  "idea": "The Easiest Countries to Move to With Little Money (1.75M \"If you have NO MONEY here's the easiest countries to move to\"",
+  "queries": [
+   "Mexico City market",
+   "Bangkok riverfront"
+  ],
+  "pictures": [],
+  "by": "groq/openai/gpt-oss-120b"
+ },
+ "f02e26bac081": {
+  "idea": "[tutorial] UK ETA: how to apply for the UK Electronic Travel Authorisation (gov.uk)",
+  "queries": [
+   "London skyline",
+   "Tower Bridge sunset",
+   "English countryside road"
+  ],
+  "pictures": [],
+  "by": "groq/openai/gpt-oss-120b"
  }
 }
