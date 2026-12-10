@@ -1,1 +1,1 @@
-align fail 401 b'{"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission forced_alignment to execute this operation.","status":"missing_permissions","request_id":"fddb68dc091f24bf85a6a2d819d9078f"}}'
+whisper fail ModuleNotFoundError("No module named 'faster_whisper'")
