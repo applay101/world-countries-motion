@@ -1,1 +1,1 @@
-whisper fail ModuleNotFoundError("No module named 'faster_whisper'")
+whisper fail TypeError("open() got an unexpected keyword argument 'metadata_errors'")
