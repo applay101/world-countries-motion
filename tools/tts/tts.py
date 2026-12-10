@@ -32,7 +32,7 @@ if req.get('whisper'):  # word timings with faster-whisper in a clean venv: {"wh
             "json.dump(res,open(sys.argv[2],'w',encoding='utf-8'),ensure_ascii=False)\n")
     try:
         subprocess.run([sys.executable, '-m', 'venv', vd], check=True)
-        subprocess.run([py, '-m', 'pip', 'install', '-q', 'faster-whisper'], check=True)
+        subprocess.run([py, '-m', 'pip', 'install', '-q', 'faster-whisper', 'av<15'], check=True)
         r = subprocess.run([py, '-c', code, os.path.join(d, w['audio']), os.path.join(out, 'words.json'), w.get('model', 'small'), w.get('lang', '')], capture_output=True, text=True)
         print('whisper', 'ok' if r.returncode == 0 else 'fail', r.stderr[-600:], file=log, flush=True)
     except Exception as e:
