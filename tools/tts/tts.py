@@ -26,7 +26,7 @@ if req.get('whisper'):  # word timings with faster-whisper in a clean venv: {"wh
     import subprocess, tempfile
     w = req['whisper']; vd = tempfile.mkdtemp(); py = os.path.join(vd, 'bin', 'python')
     code = ("import json,sys,subprocess,numpy as np\nfrom faster_whisper import WhisperModel\n"
-            "pcm=subprocess.run(['ffmpeg','-v','error','-i',sys.argv[1],'-f','s16le','-ac','1','-ar','16000','-'],capture_output=True,check=True).stdout\n"
+            "import wave\nwf=wave.open(sys.argv[1]);pcm=wf.readframes(wf.getnframes())\n"
             "audio=np.frombuffer(pcm,np.int16).astype(np.float32)/32768\n"
             "m=WhisperModel(sys.argv[3],device='cpu',compute_type='int8')\n"
             "segs,info=m.transcribe(audio,language=sys.argv[4] or None,word_timestamps=True,beam_size=1)\n"
