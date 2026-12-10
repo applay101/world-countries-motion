@@ -1,10 +1,1 @@
-whisper fail ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/tmps4tdxnhz/lib/python3.14/site-packages/faster_whisper/transcribe.py", line 876, in transcribe
-    audio = decode_audio(audio, sampling_rate=sampling_rate)
-  File "/tmp/tmps4tdxnhz/lib/python3.14/site-packages/faster_whisper/audio.py", line 46, in decode_audio
-    with av.open(input_file, mode="r", metadata_errors="ignore") as container:
-         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "av/container/core.py", line 479, in av.container.core.open
-    def open(
-TypeError: open() got an unexpected keyword argument 'metadata_errors'
-
+whisper fail CalledProcessError(1, ['/tmp/tmp2x_97fgo/bin/python', '-m', 'pip', 'install', '-q', 'faster-whisper', 'av<15'])
