@@ -22,6 +22,19 @@ if req.get('align'):  # forced alignment: {"align": {"audio": "voice.mp3", "text
         print('align fail', e.code, e.read()[:400], file=log, flush=True)
     except Exception as e:
         print('align fail', repr(e)[:400], file=log, flush=True)
+if req.get('whisper'):  # word timings with faster-whisper: {"whisper": {"audio": "voice.mp3", "lang": "fa", "model": "small"}} -> out/words.json
+    import subprocess
+    w = req['whisper']
+    try:
+        subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'faster-whisper'], check=True)
+        from faster_whisper import WhisperModel
+        m = WhisperModel(w.get('model', 'small'), device='cpu', compute_type='int8')
+        segs, info = m.transcribe(os.path.join(d, w['audio']), language=w.get('lang'), word_timestamps=True, beam_size=1)
+        res = [dict(start=x.start, end=x.end, text=x.text, words=[dict(w=y.word, s=y.start, e=y.end) for y in x.words]) for x in segs]
+        json.dump(res, open(os.path.join(out, 'words.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+        print('whisper ok', len(res), file=log, flush=True)
+    except Exception as e:
+        print('whisper fail', repr(e)[:400], file=log, flush=True)
 for s in req.get('segments', []):
     ok = False
     for m in models:
