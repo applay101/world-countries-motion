@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-10 19:47 UTC",
+ "checked_at": "2026-12-11 21:00 UTC",
  "working": [
   "gemini",
   "groq",
@@ -21,7 +21,7 @@
    "available": true,
    "ok": true,
    "model": "gemini-3.6-flash",
-   "seconds": 15.8,
+   "seconds": 1.0,
    "errors": []
   },
   {
@@ -37,7 +37,7 @@
    "available": true,
    "ok": true,
    "model": "openai/gpt-oss-120b",
-   "seconds": 0.4,
+   "seconds": 0.3,
    "errors": []
   },
   {
@@ -94,7 +94,7 @@
    "available": true,
    "ok": true,
    "model": "@cf/openai/gpt-oss-120b",
-   "seconds": 0.8,
+   "seconds": 1.1,
    "errors": []
   },
   {
@@ -136,7 +136,7 @@
    "available": true,
    "ok": true,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "seconds": 36.8,
+   "seconds": 53.5,
    "errors": []
   },
   {
@@ -152,7 +152,7 @@
    "available": true,
    "ok": true,
    "model": "gpt-oss-120b",
-   "seconds": 1.1,
+   "seconds": 1.8,
    "errors": [
     "Qwen3.5-397B-A17B: cut off by max_tokens (reasoning used them up)"
    ]
@@ -183,6 +183,11 @@
     "name": "Inpherio",
     "url": "https://inpherio.co.uk/register",
     "about": "Permanent free tier, no credit card: any account with a verified email can call the models marked Free*, up to 100 free calls a day across them. A UK marketplace where independent hosts serve open mod"
+   },
+   {
+    "name": "Vaaya",
+    "url": "https://vaaya.ai/free-llm-api/key",
+    "about": "Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models. Sign-up needs a GitHub account at least 90 days old."
    }
   ],
   "other_models": [
