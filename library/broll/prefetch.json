@@ -188,5 +188,28 @@
   ],
   "pictures": [],
   "by": "groq/openai/gpt-oss-120b"
+ },
+ "891a7fcfc5c2": {
+  "idea": "Europe: Every Year (1000 AD – 2026): map timelapse of borders (3.2M \"History of the World: Every Year\")",
+  "queries": [
+   "Earth from space Europe",
+   "European castle aerial view",
+   "Rome Colosseum aerial"
+  ],
+  "pictures": [
+   "antique map Europe",
+   "medieval manuscript illustration"
+  ],
+  "by": "gemini/gemini-3.6-flash"
+ },
+ "cf67e0201988": {
+  "idea": "Golden Visas: Countries Where Buying Property Gets You Residency, and which ones closed (775K; official sites; mention c",
+  "queries": [
+   "luxury villa ocean view",
+   "Lisbon skyline aerial drone",
+   "modern apartment skyscraper"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.6-flash"
  }
 }
