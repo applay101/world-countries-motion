@@ -211,5 +211,28 @@
   ],
   "pictures": [],
   "by": "gemini/gemini-3.6-flash"
+ },
+ "111ebc5e5010": {
+  "idea": "HISTORY: The ENTIRE History of London in 10 Minutes (3.3M city-history format)",
+  "queries": [
+   "London skyline drone",
+   "Tower Bridge aerial",
+   "Thames river sunset"
+  ],
+  "pictures": [
+   "vintage London painting",
+   "antique map London"
+  ],
+  "by": "gemini/gemini-3.6-flash"
+ },
+ "3be89ddc5f58": {
+  "idea": "Countries Where You Can Stay for Years Without a Complicated Visa (238K–1.3M \"stay long-term\" format; official rules onl",
+  "queries": [
+   "Tbilisi city skyline",
+   "Lisbon drone view",
+   "tropical beach resort"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.6-flash"
  }
 }

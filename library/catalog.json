@@ -1,4 +1,38 @@
 {
+"broll:pixabay-148042": {
+"by": "gemini",
+"caption": "Aerial view of dense lush green rainforest covered mountains",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"rainforest",
+"jungle",
+"forest",
+"mountains",
+"aerial",
+"nature",
+"canopy",
+"green"
+]
+},
+"broll:pixabay-216134": {
+"by": "gemini",
+"caption": "Small waterfall cascade in a lush green forest stream",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"waterfall",
+"stream",
+"river",
+"forest",
+"jungle",
+"creek",
+"nature",
+"cascade"
+]
+},
 "lib:armor-001": {
 "by": "gemini",
 "caption": "Golden ancient Greek Spartan helmet with red crest",
@@ -21086,6 +21120,2498 @@
 "railway",
 "engine",
 "steam engine"
+]
+},
+"lib:transport-114": {
+"by": "gemini",
+"caption": "Vintage illustration of a classic wooden sailing ship with white sails",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"ship",
+"sailing ship",
+"galleon",
+"vessel",
+"maritime",
+"nautical",
+"ocean",
+"boat"
+]
+},
+"lib:transport-115": {
+"by": "gemini",
+"caption": "Cropped illustration of the bow of a dark ocean liner ship",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 1,
+"tags": [
+"ship",
+"ocean liner",
+"cruise ship",
+"bow",
+"vessel",
+"boat",
+"maritime"
+]
+},
+"lib:transport-116": {
+"by": "gemini",
+"caption": "Illustration of a gray naval warship sailing on water",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"warship",
+"battleship",
+"destroyer",
+"navy",
+"military",
+"vessel",
+"ship"
+]
+},
+"lib:transport-117": {
+"by": "gemini",
+"caption": "Illustration combining Saint Basil Cathedral and a wooden sailing ship",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cathedral",
+"russia",
+"moscow",
+"saint basils",
+"sailing ship",
+"landmark",
+"building"
+]
+},
+"lib:transport-118": {
+"by": "gemini",
+"caption": "Illustration of a dark historical steamship with two masts",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"steamship",
+"steamer",
+"ship",
+"vessel",
+"boat",
+"maritime",
+"historical"
+]
+},
+"lib:transport-119": {
+"by": "gemini",
+"caption": "Illustration of a dark military submarine vessel",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"submarine",
+"sub",
+"navy",
+"military",
+"vessel",
+"warship",
+"underwater"
+]
+},
+"lib:transport-120": {
+"by": "gemini",
+"caption": "Illustration of a modern passenger cruise ship on water",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cruise ship",
+"ocean liner",
+"ship",
+"vessel",
+"boat",
+"yacht",
+"maritime"
+]
+},
+"lib:transport-121": {
+"by": "gemini",
+"caption": "Illustration of a modern high-speed passenger ferry ship",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"ferry",
+"ship",
+"vessel",
+"boat",
+"passenger ship",
+"hydrofoil",
+"transport"
+]
+},
+"lib:transport-122": {
+"by": "gemini",
+"caption": "Illustration of a white and red cruise ship cutout sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cruise",
+"ship",
+"boat",
+"ocean",
+"liner",
+"transport",
+"vessel",
+"vacation"
+]
+},
+"lib:transport-123": {
+"by": "gemini",
+"caption": "Illustration of Shanghai skyscrapers and ancient coins cutout sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"shanghai",
+"china",
+"skyscraper",
+"coins",
+"oriental pearl tower",
+"landmark",
+"asia"
+]
+},
+"lib:transport-124": {
+"by": "gemini",
+"caption": "Illustration of Big Ben clock tower and train cutout sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"big ben",
+"london",
+"uk",
+"england",
+"train",
+"landmark",
+"railway",
+"clock tower"
+]
+},
+"lib:transport-125": {
+"by": "gemini",
+"caption": "Illustration of a modern silver bullet train cutout sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"train",
+"bullet train",
+"high speed",
+"railway",
+"transport",
+"locomotive",
+"express"
+]
+},
+"lib:transport-126": {
+"by": "gemini",
+"caption": "Illustration of a medieval stone castle with turrets cutout sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"castle",
+"fortress",
+"medieval",
+"palace",
+"turret",
+"gothic",
+"architecture",
+"stronghold"
+]
+},
+"lib:transport-127": {
+"by": "gemini",
+"caption": "Illustration of twin blue modern skyscrapers cutout sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"skyscraper",
+"building",
+"towers",
+"city",
+"modern",
+"architecture",
+"highrise"
+]
+},
+"lib:transport-128": {
+"by": "gemini",
+"caption": "Illustration of Eiffel Tower landmark in Paris cutout sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"eiffel tower",
+"paris",
+"france",
+"landmark",
+"monument",
+"architecture",
+"tourist"
+]
+},
+"lib:transport-129": {
+"by": "gemini",
+"caption": "Illustration of Leaning Tower of Pisa landmark cutout sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"leaning tower",
+"pisa",
+"italy",
+"landmark",
+"monument",
+"architecture",
+"bell tower"
+]
+},
+"lib:transport-130": {
+"by": "gemini",
+"caption": "Multi-tiered traditional Japanese pagoda sticker, brown wood and blue roofs, Japan",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"pagoda",
+"temple",
+"japan",
+"asia",
+"architecture",
+"tower",
+"building"
+]
+},
+"lib:transport-131": {
+"by": "gemini",
+"caption": "Silver modern skyscraper building sticker, tall tower illustration, United Arab Emirates",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"skyscraper",
+"burj khalifa",
+"dubai",
+"building",
+"tower",
+"architecture",
+"uae"
+]
+},
+"lib:transport-132": {
+"by": "gemini",
+"caption": "Blue modern glass skyscraper sticker, sleek tall tower, United Arab Emirates",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"skyscraper",
+"burj khalifa",
+"dubai",
+"tower",
+"building",
+"modern architecture"
+]
+},
+"lib:transport-133": {
+"by": "gemini",
+"caption": "Medieval stone castle illustration sticker with towers and surrounding green trees",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"castle",
+"fortress",
+"medieval",
+"palace",
+"fantasy",
+"towers",
+"architecture"
+]
+},
+"lib:transport-134": {
+"by": "gemini",
+"caption": "Art deco style blue and gold skyscraper illustration sticker, tall building",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"skyscraper",
+"building",
+"tower",
+"art deco",
+"architecture",
+"city"
+]
+},
+"lib:transport-135": {
+"by": "gemini",
+"caption": "Classic golden skyscraper building illustration sticker, vintage high-rise tower",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"skyscraper",
+"building",
+"tower",
+"architecture",
+"city",
+"high-rise"
+]
+},
+"lib:transport-136": {
+"by": "gemini",
+"caption": "Blue and silver modern skyscraper sticker with high central spire",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"skyscraper",
+"tower",
+"spire",
+"building",
+"modern architecture",
+"city"
+]
+},
+"lib:transport-137": {
+"by": "gemini",
+"caption": "Ancient Roman Colosseum amphitheater sticker illustration, beige stone archways, Italy",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"colosseum",
+"rome",
+"italy",
+"amphitheater",
+"ancient rome",
+"monument",
+"landmark"
+]
+},
+"lib:transport-138": {
+"by": "gemini",
+"caption": "Ancient Greek temple illustration, golden stone, classical architecture, Greece",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"temple",
+"greek",
+"parthenon",
+"columns",
+"architecture",
+"ancient",
+"greece",
+"rome"
+]
+},
+"lib:transport-139": {
+"by": "gemini",
+"caption": "Great Sphinx and Pyramid illustration, yellow stone, Ancient Egypt",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"pyramid",
+"sphinx",
+"egypt",
+"giza",
+"monument",
+"ancient",
+"pharaoh"
+]
+},
+"lib:transport-140": {
+"by": "gemini",
+"caption": "Islamic arched gate illustration, blue tile and yellow stone, Central Asia",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"arch",
+"gate",
+"islamic",
+"samarkand",
+"mosaic",
+"architecture",
+"uzbekistan"
+]
+},
+"lib:transport-141": {
+"by": "gemini",
+"caption": "Taj Mahal illustration, golden tone, Mughal architecture, India",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"taj mahal",
+"india",
+"mausoleum",
+"mughal",
+"monument",
+"landmark",
+"architecture"
+]
+},
+"lib:transport-142": {
+"by": "gemini",
+"caption": "Chinese pagoda temple illustration, red and yellow roofs, China",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"pagoda",
+"china",
+"chinese",
+"temple",
+"asian",
+"architecture",
+"forbidden city"
+]
+},
+"lib:transport-143": {
+"by": "gemini",
+"caption": "Japanese castle illustration, black and white tiers, feudal Japan",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"castle",
+"japan",
+"japanese",
+"samurai",
+"himeji",
+"fortress",
+"architecture"
+]
+},
+"lib:travel-001": {
+"by": "gemini",
+"caption": "Ancient coin illustration showing profile head, silver metallic tone",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"coin",
+"currency",
+"silver",
+"profile",
+"money",
+"ancient",
+"numismatics"
+]
+},
+"lib:travel-002": {
+"by": "gemini",
+"caption": "Ancient coin illustration showing head profile, bronze silver metallic",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"coin",
+"currency",
+"profile",
+"money",
+"numismatics",
+"ancient",
+"cash"
+]
+},
+"lib:travel-003": {
+"by": "gemini",
+"caption": "Gold ancient coin sticker with head profile relief, golden tone",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"gold coin",
+"ancient coin",
+"currency",
+"money",
+"roman coin",
+"greek coin",
+"treasure"
+]
+},
+"lib:travel-004": {
+"by": "gemini",
+"caption": "Silver ancient coin sticker with profile portrait relief, metallic grey tone",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"silver coin",
+"ancient coin",
+"currency",
+"money",
+"roman coin",
+"denarius",
+"treasure"
+]
+},
+"lib:travel-005": {
+"by": "gemini",
+"caption": "Bronze ancient coin sticker depicting a profile bust, warm yellow tone",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"gold coin",
+"ancient coin",
+"currency",
+"money",
+"bronze coin",
+"medallion",
+"treasure"
+]
+},
+"lib:travel-006": {
+"by": "gemini",
+"caption": "Stacks of gold coins sticker, yellow and brown treasure illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"gold coins",
+"coin stack",
+"money",
+"wealth",
+"treasure",
+"currency",
+"gold"
+]
+},
+"lib:travel-007": {
+"by": "gemini",
+"caption": "Stack of green paper banknotes sticker, cash illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"money",
+"banknotes",
+"cash",
+"dollars",
+"paper money",
+"currency",
+"wealth"
+]
+},
+"lib:travel-008": {
+"by": "gemini",
+"caption": "Fan of paper banknotes sticker, blue and purple money illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"money",
+"banknotes",
+"cash",
+"dollars",
+"paper money",
+"currency",
+"wealth"
+]
+},
+"lib:travel-009": {
+"by": "gemini",
+"caption": "Multiple stacks of golden coins sticker, yellow currency icon",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"gold coins",
+"coin stack",
+"money",
+"wealth",
+"treasure",
+"currency",
+"gold"
+]
+},
+"lib:travel-010": {
+"by": "gemini",
+"caption": "Stack of paper currency banknotes sticker, green and pink cash illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"money",
+"banknotes",
+"cash",
+"paper money",
+"currency",
+"wealth",
+"dollars"
+]
+},
+"lib:travel-011": {
+"by": "gemini",
+"caption": "Stack of pink paper banknotes illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cash",
+"money",
+"banknotes",
+"currency",
+"wealth",
+"bills",
+"paper money"
+]
+},
+"lib:travel-012": {
+"by": "gemini",
+"caption": "Blue passport booklet with gold emblem illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"passport",
+"travel",
+"document",
+"blue passport",
+"identity",
+"visa",
+"border control"
+]
+},
+"lib:travel-013": {
+"by": "gemini",
+"caption": "Red passport booklet with gold emblem illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"passport",
+"travel",
+"document",
+"red passport",
+"citizenship",
+"identity",
+"visa"
+]
+},
+"lib:travel-014": {
+"by": "gemini",
+"caption": "Beige domed Islamic architectural mausoleum illustration, India",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"mausoleum",
+"dome",
+"taj mahal",
+"monument",
+"landmark",
+"architecture",
+"india"
+]
+},
+"lib:travel-015": {
+"by": "gemini",
+"caption": "Colorful St Basil Cathedral onion domes illustration, Russia",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"cathedral",
+"st basils cathedral",
+"moscow",
+"russia",
+"onion domes",
+"landmark",
+"kremlin"
+]
+},
+"lib:travel-016": {
+"by": "gemini",
+"caption": "Beige domed palace building classical architecture illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"building",
+"dome",
+"palace",
+"monument",
+"landmark",
+"architecture",
+"historic"
+]
+},
+"lib:travel-017": {
+"by": "gemini",
+"caption": "Yellow organic Gaudi style architectural pavilion illustration, Spain",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"gaudi",
+"park guell",
+"barcelona",
+"spain",
+"architecture",
+"landmark",
+"pavilion"
+]
+},
+"lib:travel-018": {
+"by": "gemini",
+"caption": "Beige classical stone arched pavilion structure illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"arch",
+"pavilion",
+"stone",
+"classical",
+"architecture",
+"roman",
+"monument"
+]
+},
+"lib:travel-019": {
+"by": "gemini",
+"caption": "Yellow stone Roman aqueduct arches illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"aqueduct",
+"roman",
+"arch",
+"bridge",
+"architecture",
+"stone",
+"sticker",
+"travel"
+]
+},
+"lib:travel-020": {
+"by": "gemini",
+"caption": "Red Golden Gate suspension bridge illustration sticker, USA",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"golden gate",
+"bridge",
+"san francisco",
+"california",
+"usa",
+"landmark",
+"sticker"
+]
+},
+"lib:travel-021": {
+"by": "gemini",
+"caption": "Stack of US hundred dollar banknotes illustration sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"dollar",
+"money",
+"cash",
+"banknote",
+"currency",
+"finance",
+"sticker",
+"usa"
+]
+},
+"lib:travel-022": {
+"by": "gemini",
+"caption": "Green 100 euro banknote illustration sticker, Europe",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"euro",
+"banknote",
+"money",
+"cash",
+"currency",
+"finance",
+"europe",
+"sticker"
+]
+},
+"lib:travel-023": {
+"by": "gemini",
+"caption": "Pink paper banknote illustration sticker with portrait",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"banknote",
+"money",
+"cash",
+"currency",
+"bill",
+"ethiopia",
+"sticker"
+]
+},
+"lib:travel-024": {
+"by": "gemini",
+"caption": "Two colorful paper banknotes illustration sticker set",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"banknotes",
+"money",
+"cash",
+"currency",
+"bills",
+"finance",
+"sticker"
+]
+},
+"lib:travel-025": {
+"by": "gemini",
+"caption": "Purple paper banknote illustration sticker with face portrait",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"banknote",
+"money",
+"cash",
+"currency",
+"bill",
+"ethiopia",
+"sticker"
+]
+},
+"lib:travel-026": {
+"by": "gemini",
+"caption": "Round gold coin illustration sticker with profile portrait",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"coin",
+"gold",
+"money",
+"currency",
+"wealth",
+"gold coin",
+"sticker"
+]
+},
+"lib:travel-027": {
+"by": "gemini",
+"caption": "Gold coin sticker with classical profile portrait head, gold",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"gold coin",
+"coin",
+"money",
+"currency",
+"gold",
+"token",
+"numismatics",
+"treasure"
+]
+},
+"lib:travel-028": {
+"by": "gemini",
+"caption": "Gold coin sticker with side profile bust, gold metal",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"gold coin",
+"coin",
+"money",
+"currency",
+"gold",
+"token",
+"numismatics"
+]
+},
+"lib:travel-029": {
+"by": "gemini",
+"caption": "Silver coin sticker with profile portrait head, silver metal",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"silver coin",
+"coin",
+"money",
+"currency",
+"silver",
+"token",
+"numismatics"
+]
+},
+"lib:travel-030": {
+"by": "gemini",
+"caption": "Silver coin sticker featuring profile head portrait, silver",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"silver coin",
+"coin",
+"money",
+"currency",
+"silver",
+"token",
+"numismatics"
+]
+},
+"lib:travel-031": {
+"by": "gemini",
+"caption": "Gold coin sticker featuring side profile bust portrait, gold",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"gold coin",
+"coin",
+"money",
+"currency",
+"gold",
+"token",
+"numismatics"
+]
+},
+"lib:travel-032": {
+"by": "gemini",
+"caption": "Gold coin sticker with central deity emblem, gold metal",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"gold coin",
+"coin",
+"money",
+"currency",
+"gold",
+"emblem",
+"token"
+]
+},
+"lib:travel-033": {
+"by": "gemini",
+"caption": "Pair of gold coin stickers with ancient engraved symbols",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"gold coin",
+"coins",
+"money",
+"currency",
+"gold",
+"treasure",
+"tokens"
+]
+},
+"lib:travel-034": {
+"by": "gemini",
+"caption": "Silver coin sticker with central standing figure motif",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"silver coin",
+"coin",
+"money",
+"currency",
+"silver",
+"token",
+"numismatics"
+]
+},
+"lib:travel-035": {
+"by": "gemini",
+"caption": "Bronze ancient coin sticker featuring embossed standing figure",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"coin",
+"ancient",
+"bronze",
+"currency",
+"money",
+"roman",
+"copper"
+]
+},
+"lib:travel-036": {
+"by": "gemini",
+"caption": "Silver ancient coin sticker with embossed bust profile",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"coin",
+"silver",
+"ancient",
+"currency",
+"money",
+"roman",
+"denarius"
+]
+},
+"lib:travel-037": {
+"by": "gemini",
+"caption": "Pair of ancient gold coins with embossed symbols",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"coin",
+"gold",
+"ancient",
+"currency",
+"money",
+"treasure",
+"coins"
+]
+},
+"lib:travel-038": {
+"by": "gemini",
+"caption": "Pair of ancient silver coins featuring engraved motifs",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"coin",
+"silver",
+"ancient",
+"currency",
+"money",
+"treasure",
+"coins"
+]
+},
+"lib:travel-039": {
+"by": "gemini",
+"caption": "Pair of antique golden coins with carved emblems",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"coin",
+"gold",
+"ancient",
+"currency",
+"money",
+"treasure",
+"coins"
+]
+},
+"lib:travel-040": {
+"by": "gemini",
+"caption": "Circular silver antique coin sticker with relief emblem",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"coin",
+"silver",
+"ancient",
+"currency",
+"money",
+"medieval"
+]
+},
+"lib:travel-041": {
+"by": "gemini",
+"caption": "Crop of a European banknote showing blue flag symbol",
+"flags": [
+"blurry",
+"text"
+],
+"kind": "sticker",
+"quality": 1,
+"tags": [
+"banknote",
+"euro",
+"paper money",
+"currency",
+"bill",
+"cash"
+]
+},
+"lib:travel-042": {
+"by": "gemini",
+"caption": "Pink paper banknote sticker with portrait and number 500",
+"flags": [
+"blurry",
+"text"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"banknote",
+"currency",
+"money",
+"paper money",
+"bill",
+"500",
+"cash"
+]
+},
+"lib:travel-043": {
+"by": "gemini",
+"caption": "Beige Japanese 1000 yen banknote illustration sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"banknote",
+"yen",
+"japan",
+"money",
+"currency",
+"cash",
+"illustration"
+]
+},
+"lib:travel-044": {
+"by": "gemini",
+"caption": "US hundred dollar bill graphic illustration sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"banknote",
+"dollar",
+"us dollar",
+"money",
+"currency",
+"cash",
+"illustration"
+]
+},
+"lib:travel-045": {
+"by": "gemini",
+"caption": "Green US dollar bill graphic illustration sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"banknote",
+"dollar",
+"money",
+"currency",
+"cash",
+"illustration"
+]
+},
+"lib:travel-046": {
+"by": "gemini",
+"caption": "Purple and white stylized banknote graphic sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"banknote",
+"money",
+"currency",
+"cash",
+"bill",
+"illustration"
+]
+},
+"lib:travel-047": {
+"by": "gemini",
+"caption": "Teal and beige foreign banknote graphic sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"banknote",
+"money",
+"currency",
+"cash",
+"bill",
+"illustration"
+]
+},
+"lib:travel-048": {
+"by": "gemini",
+"caption": "Brown stylized US dollar bill graphic sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"banknote",
+"dollar",
+"money",
+"currency",
+"cash",
+"illustration"
+]
+},
+"lib:travel-049": {
+"by": "gemini",
+"caption": "Purple stylized foreign banknote graphic sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"banknote",
+"money",
+"currency",
+"cash",
+"bill",
+"illustration"
+]
+},
+"lib:travel-050": {
+"by": "gemini",
+"caption": "Tan stylized foreign banknote graphic sticker",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"banknote",
+"money",
+"currency",
+"cash",
+"bill",
+"illustration"
+]
+},
+"lib:travel-051": {
+"by": "gemini",
+"caption": "Silver ancient coin icon sticker illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"coin",
+"silver",
+"ancient",
+"money",
+"currency",
+"sticker"
+]
+},
+"lib:travel-052": {
+"by": "gemini",
+"caption": "Two gold coins sticker illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"coins",
+"gold",
+"treasure",
+"money",
+"currency",
+"sticker"
+]
+},
+"lib:travel-053": {
+"by": "gemini",
+"caption": "Single ancient silver coin sticker illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"coin",
+"silver",
+"ancient",
+"currency",
+"money",
+"sticker"
+]
+},
+"lib:travel-054": {
+"by": "gemini",
+"caption": "Stack of gold coins sticker illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"coins",
+"gold",
+"stack",
+"wealth",
+"money",
+"treasure",
+"sticker"
+]
+},
+"lib:travel-055": {
+"by": "gemini",
+"caption": "Three colorful passport booklets sticker illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"passport",
+"travel",
+"document",
+"citizenship",
+"passports",
+"sticker"
+]
+},
+"lib:travel-056": {
+"by": "gemini",
+"caption": "Paper banknote currency sticker illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"banknote",
+"paper money",
+"currency",
+"cash",
+"bill",
+"sticker"
+]
+},
+"lib:travel-057": {
+"by": "gemini",
+"caption": "Pink and purple paper banknote sticker illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"banknote",
+"paper money",
+"currency",
+"cash",
+"pink",
+"sticker"
+]
+},
+"lib:travel-058": {
+"by": "gemini",
+"caption": "Three gold coins with portrait design sticker illustration",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"coins",
+"gold",
+"portrait",
+"currency",
+"ancient",
+"money",
+"sticker"
+]
+},
+"lib:travel-059": {
+"by": "gemini",
+"caption": "Brown vintage leather suitcase with colorful travel stickers, vector illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 5,
+"tags": [
+"suitcase",
+"luggage",
+"travel",
+"baggage",
+"vintage",
+"vacation",
+"journey",
+"sticker"
+]
+},
+"lib:weapons-001": {
+"by": "gemini",
+"caption": "Primitive wooden bow weapon illustration, brown, low resolution",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 1,
+"tags": [
+"bow",
+"primitive",
+"weapon",
+"stick",
+"archery",
+"wooden"
+]
+},
+"lib:weapons-002": {
+"by": "gemini",
+"caption": "Olive green hand grenade illustration, military style",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"grenade",
+"explosive",
+"weapon",
+"military",
+"army",
+"war",
+"bomb"
+]
+},
+"lib:weapons-003": {
+"by": "gemini",
+"caption": "Bronze hand grenade illustration, vintage military style",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"grenade",
+"explosive",
+"weapon",
+"military",
+"war",
+"bomb"
+]
+},
+"lib:weapons-004": {
+"by": "gemini",
+"caption": "Vintage wooden pistol illustration, brown handle",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"pistol",
+"gun",
+"firearm",
+"weapon",
+"handgun",
+"vintage"
+]
+},
+"lib:weapons-005": {
+"by": "gemini",
+"caption": "Vintage wooden rifle illustration, brown stock and metal barrel",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"rifle",
+"gun",
+"firearm",
+"musket",
+"weapon",
+"vintage"
+]
+},
+"lib:weapons-006": {
+"by": "gemini",
+"caption": "Green military missile rocket illustration with red tips",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"missile",
+"rocket",
+"projectile",
+"weapon",
+"military",
+"war"
+]
+},
+"lib:weapons-007": {
+"by": "gemini",
+"caption": "Wooden crossbow bow illustration, brown tones, low resolution",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 1,
+"tags": [
+"crossbow",
+"bow",
+"weapon",
+"archery",
+"wooden",
+"primitive"
+]
+},
+"lib:weapons-008": {
+"by": "gemini",
+"caption": "Illustration of a brown wooden rifle with steel barrel",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"rifle",
+"gun",
+"firearm",
+"weapon",
+"carbine",
+"ww2",
+"illustration"
+]
+},
+"lib:weapons-009": {
+"by": "gemini",
+"caption": "Sepia illustration of a rolled leather canvas bag",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bag",
+"pack",
+"canvas",
+"pouch",
+"bedroll",
+"equipment",
+"illustration"
+]
+},
+"lib:weapons-010": {
+"by": "gemini",
+"caption": "Sepia illustration of an ancient wooden siege engine weapon",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"siege",
+"weapon",
+"ancient",
+"medieval",
+"warfare",
+"battering ram",
+"illustration"
+]
+},
+"lib:weapons-011": {
+"by": "gemini",
+"caption": "Sepia illustration of a brown wooden chest or supply box",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"chest",
+"box",
+"crate",
+"storage",
+"supply",
+"sepia",
+"illustration"
+]
+},
+"lib:weapons-012": {
+"by": "gemini",
+"caption": "Sepia illustration of an elevated dual barrel anti-aircraft gun",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"artillery",
+"gun",
+"weapon",
+"anti aircraft",
+"military",
+"sepia",
+"illustration"
+]
+},
+"lib:weapons-013": {
+"by": "gemini",
+"caption": "Sepia illustration of a wooden medieval trebuchet catapult",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"trebuchet",
+"catapult",
+"siege",
+"weapon",
+"medieval",
+"warfare",
+"illustration"
+]
+},
+"lib:weapons-014": {
+"by": "gemini",
+"caption": "Sepia illustration of a vintage field cannon on wheels",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"cannon",
+"artillery",
+"field gun",
+"weapon",
+"vintage",
+"sepia",
+"illustration"
+]
+},
+"lib:weapons-015": {
+"by": "gemini",
+"caption": "Sepia illustration of a vintage military armored van vehicle",
+"flags": [
+"blurry",
+"text"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"truck",
+"vehicle",
+"van",
+"armored car",
+"military",
+"vintage",
+"illustration"
+]
+},
+"lib:weapons-016": {
+"by": "gemini",
+"caption": "Golden pocket compass sticker icon illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"compass",
+"pocketwatch",
+"navigation",
+"gold",
+"brass",
+"sticker",
+"icon"
+]
+},
+"lib:weapons-017": {
+"by": "gemini",
+"caption": "Bronze medieval body armor breastplate sticker icon",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"armor",
+"cuirass",
+"breastplate",
+"bronze",
+"protection",
+"sticker",
+"icon"
+]
+},
+"lib:weapons-018": {
+"by": "gemini",
+"caption": "Ancient textured clay amphora jar sticker icon",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"amphora",
+"jar",
+"pottery",
+"vessel",
+"clay",
+"greek",
+"sticker"
+]
+},
+"lib:weapons-019": {
+"by": "gemini",
+"caption": "Ancient ceramic amphora vessel sticker icon",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"amphora",
+"vessel",
+"jar",
+"pottery",
+"ceramic",
+"clay",
+"sticker"
+]
+},
+"lib:weapons-020": {
+"by": "gemini",
+"caption": "Vintage bronze binoculars sticker icon illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"binoculars",
+"spyglass",
+"optics",
+"bronze",
+"vintage",
+"sticker",
+"icon"
+]
+},
+"lib:weapons-021": {
+"by": "gemini",
+"caption": "Brown leather treasure chest trunk sticker icon",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"chest",
+"trunk",
+"treasure",
+"leather",
+"box",
+"sticker",
+"icon"
+]
+},
+"lib:weapons-022": {
+"by": "gemini",
+"caption": "Vintage wooden treasure chest trunk sticker icon",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"chest",
+"trunk",
+"treasure",
+"wooden",
+"leather",
+"sticker",
+"icon"
+]
+},
+"lib:weapons-023": {
+"by": "gemini",
+"caption": "Ornamental golden treasure chest trunk sticker icon",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"chest",
+"trunk",
+"treasure",
+"gold",
+"ornate",
+"sticker",
+"icon"
+]
+},
+"lib:weapons-024": {
+"by": "gemini",
+"caption": "Open illuminated manuscript book illustration with aged parchment pages and brown ink.",
+"flags": [
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"book",
+"manuscript",
+"parchment",
+"tome",
+"spellbook",
+"grimoire"
+]
+},
+"lib:weapons-025": {
+"by": "gemini",
+"caption": "Vintage metal searchlight on decorative brass carriage mount illustration.",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"searchlight",
+"spotlight",
+"lantern",
+"optics",
+"projector",
+"military"
+]
+},
+"lib:weapons-026": {
+"by": "gemini",
+"caption": "Pair of bronze alarm bells suspended from a wooden tripod frame.",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bell",
+"alarm",
+"tripod",
+"horns",
+"acoustic",
+"signal"
+]
+},
+"lib:weapons-027": {
+"by": "gemini",
+"caption": "Camouflaged canvas military tent illustration in golden brown tones.",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"tent",
+"camp",
+"shelter",
+"camouflage",
+"bivouac",
+"outpost"
+]
+},
+"lib:weapons-028": {
+"by": "gemini",
+"caption": "Wild West six-shot revolver pistol with steel barrel and wooden grip.",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"revolver",
+"pistol",
+"handgun",
+"firearm",
+"gun",
+"wild west",
+"colt"
+]
+},
+"lib:weapons-029": {
+"by": "gemini",
+"caption": "Curved steel scimitar sword illustration with ornate gold hilt.",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"sword",
+"saber",
+"scimitar",
+"blade",
+"dagger",
+"weapon",
+"cutlass"
+]
+},
+"lib:weapons-030": {
+"by": "gemini",
+"caption": "Golden rolled parchment scroll relief carved with crossed weapons motif.",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"scroll",
+"parchment",
+"document",
+"tablet",
+"decree",
+"treaty"
+]
+},
+"lib:weapons-031": {
+"by": "gemini",
+"caption": "Vintage military field binoculars illustration with olive drab metallic finish.",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"binoculars",
+"field glasses",
+"optics",
+"scouting",
+"surveillance",
+"military"
+]
+},
+"lib:weapons-032": {
+"by": "cloudflare",
+"caption": "gold vintage radio boombox sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"radio",
+"boombox",
+"music",
+"vintage",
+"gold",
+"electronic",
+"audio"
+]
+},
+"lib:weapons-033": {
+"by": "cloudflare",
+"caption": "gold nautical compass sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"compass",
+"navigation",
+"direction",
+"gold",
+"nautical",
+"map",
+"orientation"
+]
+},
+"lib:weapons-034": {
+"by": "cloudflare",
+"caption": "assault rifle firearm sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"gun",
+"rifle",
+"weapon",
+"firearm",
+"military",
+"assault",
+"ak47"
+]
+},
+"lib:weapons-035": {
+"by": "cloudflare",
+"caption": "two ancient metal spears sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"spear",
+"pike",
+"weapon",
+"ancient",
+"polearm",
+"metal",
+"primitive"
+]
+},
+"lib:weapons-036": {
+"by": "cloudflare",
+"caption": "medieval battle axe and spear sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"axe",
+"spear",
+"weapon",
+"medieval",
+"battle",
+"polearm",
+"combat"
+]
+},
+"lib:weapons-037": {
+"by": "cloudflare",
+"caption": "spiked medieval mace sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"mace",
+"weapon",
+"spiked",
+"medieval",
+"club",
+"battle",
+"blunt"
+]
+},
+"lib:weapons-038": {
+"by": "cloudflare",
+"caption": "vintage first aid medical kit sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"medical",
+"first aid",
+"kit",
+"health",
+"emergency",
+"red cross",
+"medicine"
+]
+},
+"lib:weapons-039": {
+"by": "cloudflare",
+"caption": "green military canvas pouch sticker",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"pouch",
+"bag",
+"satchel",
+"military",
+"canvas",
+"green",
+"equipment"
+]
+},
+"lib:weapons-040": {
+"by": "gemini",
+"caption": "Vintage black gas mask illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"gas mask",
+"mask",
+"protection",
+"wwi",
+"wwii",
+"military",
+"gear"
+]
+},
+"lib:weapons-041": {
+"by": "gemini",
+"caption": "Brown wooden recurve bow illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"bow",
+"archery",
+"weapon",
+"medieval",
+"recurve",
+"hunting"
+]
+},
+"lib:weapons-042": {
+"by": "gemini",
+"caption": "Silver double-headed battle axe illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"axe",
+"battleaxe",
+"weapon",
+"medieval",
+"iron",
+"warrior"
+]
+},
+"lib:weapons-043": {
+"by": "gemini",
+"caption": "Brown folded canvas bedroll illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"bedroll",
+"blanket",
+"camping",
+"gear",
+"roll",
+"military"
+]
+},
+"lib:weapons-044": {
+"by": "gemini",
+"caption": "Vintage oil lantern lamp illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"lantern",
+"lamp",
+"light",
+"kerosene",
+"vintage",
+"camping"
+]
+},
+"lib:weapons-045": {
+"by": "gemini",
+"caption": "Brown leather belt with brass buckle illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"belt",
+"leather",
+"buckle",
+"strap",
+"clothing",
+"accessory"
+]
+},
+"lib:weapons-046": {
+"by": "gemini",
+"caption": "Vintage brown leather backpack illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"backpack",
+"rucksack",
+"bag",
+"leather",
+"travel",
+"knapsack"
+]
+},
+"lib:weapons-047": {
+"by": "gemini",
+"caption": "Pair of brown military combat boots illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"boots",
+"combat boots",
+"military",
+"shoes",
+"leather",
+"footwear"
+]
+},
+"lib:weapons-048": {
+"by": "gemini",
+"caption": "Golden ancient quiver holding spiked mace and arrows illustration",
+"flags": [
+"sticker"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"quiver",
+"arrows",
+"mace",
+"weapon",
+"archery",
+"ancient",
+"gold"
+]
+},
+"lib:weapons-049": {
+"by": "gemini",
+"caption": "Carved wooden quiver packed with fletched arrows sticker illustration",
+"flags": [
+"sticker"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"quiver",
+"arrows",
+"archery",
+"fletching",
+"bow and arrow",
+"medieval"
+]
+},
+"lib:weapons-050": {
+"by": "gemini",
+"caption": "Recurve wooden hunting bow illustration on plain background",
+"flags": [
+"sticker"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bow",
+"archery",
+"recurve bow",
+"weapon",
+"hunting",
+"medieval"
+]
+},
+"lib:weapons-051": {
+"by": "gemini",
+"caption": "Bronze or stone bowl wrapped with cord illustration",
+"flags": [
+"sticker",
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bowl",
+"pottery",
+"vessel",
+"ancient",
+"bronze",
+"relic"
+]
+},
+"lib:weapons-052": {
+"by": "gemini",
+"caption": "Double barrel cannon or socketed weapon fitting illustration",
+"flags": [
+"sticker",
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"cannon",
+"artillery",
+"weapon",
+"metal",
+"bronze",
+"vintage"
+]
+},
+"lib:weapons-053": {
+"by": "gemini",
+"caption": "Antique round clay or metal flask jug illustration",
+"flags": [
+"sticker",
+"blurry"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"flask",
+"jug",
+"canteen",
+"bottle",
+"vessel",
+"pottery",
+"grenade"
+]
+},
+"lib:weapons-054": {
+"by": "gemini",
+"caption": "Small military or treasure metal ammo box chest illustration",
+"flags": [
+"sticker",
+"blurry"
+],
+"kind": "sticker",
+"quality": 2,
+"tags": [
+"chest",
+"ammo box",
+"crate",
+"box",
+"metal",
+"trunk"
+]
+},
+"lib:weapons-055": {
+"by": "gemini",
+"caption": "Bronze or wooden hand bell or socket tool illustration",
+"flags": [
+"sticker"
+],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"bell",
+"bronze",
+"artifact",
+"relic",
+"ancient",
+"object"
+]
+},
+"lib:weapons-056": {
+"by": "gemini",
+"caption": "Golden vintage treasure chest illustration with straps",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"chest",
+"treasure",
+"trunk",
+"gold",
+"box",
+"wooden",
+"loot",
+"storage"
+]
+},
+"lib:weapons-057": {
+"by": "gemini",
+"caption": "Metallic silver bracelet or armband illustration with gold rings",
+"flags": [],
+"kind": "sticker",
+"quality": 3,
+"tags": [
+"armlet",
+"bracelet",
+"ring",
+"jewelry",
+"silver",
+"metal",
+"ornament",
+"band"
+]
+},
+"lib:weapons-058": {
+"by": "gemini",
+"caption": "Antique brass cannon on wheeled carriage illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"cannon",
+"artillery",
+"weapon",
+"brass",
+"wheels",
+"military",
+"history",
+"field gun"
+]
+},
+"lib:weapons-059": {
+"by": "gemini",
+"caption": "Dark iron cannon on wooden wheeled carriage illustration",
+"flags": [],
+"kind": "sticker",
+"quality": 4,
+"tags": [
+"cannon",
+"artillery",
+"weapon",
+"iron",
+"wheels",
+"military",
+"siege",
+"warfare"
 ]
 }
 }
