@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-11 21:00 UTC",
+ "checked_at": "2026-12-12 19:46 UTC",
  "working": [
   "gemini",
   "groq",
@@ -21,7 +21,7 @@
    "available": true,
    "ok": true,
    "model": "gemini-3.6-flash",
-   "seconds": 1.0,
+   "seconds": 0.8,
    "errors": []
   },
   {
@@ -37,7 +37,7 @@
    "available": true,
    "ok": true,
    "model": "openai/gpt-oss-120b",
-   "seconds": 0.3,
+   "seconds": 0.4,
    "errors": []
   },
   {
@@ -94,7 +94,7 @@
    "available": true,
    "ok": true,
    "model": "@cf/openai/gpt-oss-120b",
-   "seconds": 1.1,
+   "seconds": 1.4,
    "errors": []
   },
   {
@@ -135,9 +135,11 @@
    "commercial": true,
    "available": true,
    "ok": true,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "seconds": 53.5,
-   "errors": []
+   "model": "kilo-auto/free",
+   "seconds": 4.0,
+   "errors": [
+    "nvidia/nemotron-3-ultra-550b-a55b:free: TimeoutError: The read operation timed out"
+   ]
   },
   {
    "id": "ovh",
@@ -152,7 +154,7 @@
    "available": true,
    "ok": true,
    "model": "gpt-oss-120b",
-   "seconds": 1.8,
+   "seconds": 1.7,
    "errors": [
     "Qwen3.5-397B-A17B: cut off by max_tokens (reasoning used them up)"
    ]
