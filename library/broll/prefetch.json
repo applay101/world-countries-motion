@@ -234,5 +234,24 @@
   ],
   "pictures": [],
   "by": "gemini/gemini-3.6-flash"
+ },
+ "49b49c26b8b5": {
+  "idea": "[tutorial] US ESTA: how to apply step by step (esta.cbp.dhs.gov; warn about unofficial look-alike sites, without naming ",
+  "queries": [
+   "Statue of Liberty aerial",
+   "New York skyline",
+   "Airport runway aerial"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.8-flash"
+ },
+ "d03a152bd50c": {
+  "idea": "The Alps Explained: 8 countries, one mountain range (2M)",
+  "queries": [
+   "Swiss alpine valley",
+   "Dolomites mountain range"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.8-flash"
  }
 }
