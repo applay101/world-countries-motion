@@ -1,9 +1,11 @@
 {
- "checked_at": "2026-12-13 19:14 UTC",
+ "checked_at": "2026-12-14 21:00 UTC",
  "working": [
   "gemini",
   "groq",
-  "cloudflare"
+  "cloudflare",
+  "kilo",
+  "ovh"
  ],
  "providers": [
   {
@@ -19,7 +21,7 @@
    "available": true,
    "ok": true,
    "model": "gemini-3.6-flash",
-   "seconds": 18.2,
+   "seconds": 6.9,
    "errors": []
   },
   {
@@ -92,7 +94,7 @@
    "available": true,
    "ok": true,
    "model": "@cf/openai/gpt-oss-120b",
-   "seconds": 0.6,
+   "seconds": 2.5,
    "errors": []
   },
   {
@@ -132,14 +134,10 @@
    "limits": "No signup. 200 requests/hour per IP.",
    "commercial": true,
    "available": true,
-   "ok": false,
-   "model": null,
-   "seconds": null,
-   "errors": [
-    "nvidia/nemotron-3-ultra-550b-a55b:free: TimeoutError: The read operation timed out",
-    "kilo-auto/free: TimeoutError: The read operation timed out",
-    "nvidia/nemotron-3.5-super-vl:free: TimeoutError: The read operation timed out"
-   ]
+   "ok": true,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "seconds": 3.8,
+   "errors": []
   },
   {
    "id": "ovh",
@@ -152,14 +150,10 @@
    "limits": "No signup. 2 requests/minute per IP per model.",
    "commercial": true,
    "available": true,
-   "ok": false,
-   "model": null,
-   "seconds": null,
-   "errors": [
-    "Qwen3.5-397B-A17B: HTTP 429: {\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"7805726be24b313479e9d05c1f467901\"\n}",
-    "gpt-oss-120b: HTTP 429: {\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"99226030868d054ebf4a3a4e051d963a\"\n}",
-    "Qwen2.5-VL-72B-Instruct: HTTP 429: {\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"9ef8b13159d16610687f643536db3058\"\n}"
-   ]
+   "ok": true,
+   "model": "Qwen3.5-397B-A17B",
+   "seconds": 6.7,
+   "errors": []
   },
   {
    "id": "llm7",
