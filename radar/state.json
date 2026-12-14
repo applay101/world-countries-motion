@@ -1,32 +1,32 @@
 {
  "tools": {
-  "remotion-dev/remotion": "v4.0.549",
+  "remotion-dev/remotion": "v4.0.550",
   "airbnb/lottie-web": "bede03d",
   "greensock/GSAP": "5e6c35f",
   "mrdoob/three.js": "r187",
   "SYSTRAN/faster-whisper": "v1.2.1",
   "m-bain/whisperX": "v3.8.6",
-  "WyattBlue/auto-editor": "31.11.0",
+  "WyattBlue/auto-editor": "31.12.0",
   "thewh1teagle/kokoro-onnx": "model-files-v1.1",
-  "danielgatis/rembg": "v2.0.89",
+  "danielgatis/rembg": "v2.0.92",
   "Lightricks/LTX-Video": "50f0aef",
   "Wan-Video/Wan2.2": "1ea34ff",
   "black-forest-labs/flux": "802fb47",
-  "pollinations/pollinations": "ef3028d",
-  "mnfst/awesome-free-llm-apis": "5397ee5"
+  "pollinations/pollinations": "dccace8",
+  "mnfst/awesome-free-llm-apis": "a398da5"
  },
  "counts": {
   "stickers": 1446,
-  "broll": 173,
+  "broll": 293,
   "anim": 611,
   "fluent3d": 1595,
-  "captioned": 698,
-  "ideas_with_footage": 12,
-  "pictures": 65,
+  "captioned": 1640,
+  "ideas_with_footage": 26,
+  "pictures": 86,
   "sfx": 65,
   "music": 25,
   "models": 1556,
   "facts": 217
  },
- "last_report": "2026-12-07"
+ "last_report": "2026-12-14"
 }

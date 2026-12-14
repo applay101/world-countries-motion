@@ -2,9 +2,9 @@
  {
   "repo": "remotion-dev/remotion",
   "label": "Remotion (the video engine)",
-  "version": "v4.0.549",
-  "date": "2026-12-07",
-  "url": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.549",
+  "version": "v4.0.550",
+  "date": "2026-12-14",
+  "url": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.550",
   "new": true,
   "first_seen": false
  },
@@ -56,10 +56,10 @@
  {
   "repo": "WyattBlue/auto-editor",
   "label": "auto-editor (silence trimming)",
-  "version": "31.11.0",
-  "date": "2026-11-28",
-  "url": "https://github.com/WyattBlue/auto-editor/releases/tag/31.11.0",
-  "new": false,
+  "version": "31.12.0",
+  "date": "2026-12-07",
+  "url": "https://github.com/WyattBlue/auto-editor/releases/tag/31.12.0",
+  "new": true,
   "first_seen": false
  },
  {
@@ -74,10 +74,10 @@
  {
   "repo": "danielgatis/rembg",
   "label": "rembg (sticker cut-out)",
-  "version": "v2.0.89",
-  "date": "2026-12-04",
-  "url": "https://github.com/danielgatis/rembg/releases/tag/v2.0.89",
-  "new": false,
+  "version": "v2.0.92",
+  "date": "2026-12-11",
+  "url": "https://github.com/danielgatis/rembg/releases/tag/v2.0.92",
+  "new": true,
   "first_seen": false
  },
  {
@@ -110,18 +110,18 @@
  {
   "repo": "pollinations/pollinations",
   "label": "Pollinations (free image/video API)",
-  "version": "ef3028d",
-  "date": "2026-12-07",
-  "url": "https://github.com/pollinations/pollinations/commit/ef3028dc921a3798989efbdd326c576dcc59a6d8",
+  "version": "dccace8",
+  "date": "2026-12-14",
+  "url": "https://github.com/pollinations/pollinations/commit/dccace8fb31b2b7e9aae793cc4a7385e0605b05d",
   "new": true,
   "first_seen": false
  },
  {
   "repo": "mnfst/awesome-free-llm-apis",
   "label": "Awesome Free LLM APIs (free model list)",
-  "version": "5397ee5",
-  "date": "2026-12-07",
-  "url": "https://github.com/mnfst/awesome-free-llm-apis/commit/5397ee55da512b1c96fe6c8e35565c124b86042c",
+  "version": "a398da5",
+  "date": "2026-12-14",
+  "url": "https://github.com/mnfst/awesome-free-llm-apis/commit/a398da55c0583f697c05fab4b0afc67d717a8d6d",
   "new": true,
   "first_seen": false
  }
