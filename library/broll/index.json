@@ -6669,6 +6669,72 @@
   "added": "2026-12-04"
  },
  {
+  "id": "aic-158",
+  "query": "pic: ancient Greek mosaic",
+  "source": "aic",
+  "source_id": "158",
+  "duration": 7.0,
+  "width": 1920,
+  "height": 1080,
+  "file": "aic-158.mp4",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-broll/aic-158.mp4",
+  "poster": "aic-158.jpg",
+  "page_url": "https://www.artic.edu/artworks/158",
+  "author": "Greek; Athens",
+  "author_url": "https://www.artic.edu/artworks/158",
+  "tags": [
+   "Pelike (Storage Jar)",
+   "about 510-500 BCE"
+  ],
+  "license": "CC0 (Art Institute of Chicago public domain, https://www.artic.edu/open-access)",
+  "kind": "picture",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "aic-454",
+  "query": "pic: ancient Greek mosaic",
+  "source": "aic",
+  "source_id": "454",
+  "duration": 7.0,
+  "width": 1920,
+  "height": 1080,
+  "file": "aic-454.mp4",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-broll/aic-454.mp4",
+  "poster": "aic-454.jpg",
+  "page_url": "https://www.artic.edu/artworks/454",
+  "author": "Greek; Athens",
+  "author_url": "https://www.artic.edu/artworks/454",
+  "tags": [
+   "Statuette of a Seated Girl",
+   "330-320 BCE"
+  ],
+  "license": "CC0 (Art Institute of Chicago public domain, https://www.artic.edu/open-access)",
+  "kind": "picture",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "wm-4cc2a27fe6",
+  "query": "pic: ancient Greek mosaic",
+  "source": "wikimedia",
+  "source_id": "4cc2a27fe6",
+  "duration": 7.0,
+  "width": 1920,
+  "height": 1080,
+  "file": "wm-4cc2a27fe6.mp4",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-broll/wm-4cc2a27fe6.mp4",
+  "poster": "wm-4cc2a27fe6.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Mosaic_(27889133173).jpg",
+  "author": "Gary Todd from Xinzheng, China",
+  "author_url": "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Mosaic_(27889133173).jpg",
+  "tags": [
+   "Ancient Greece Mosaic (27889133173).jpg",
+   "2016-07-21 00:37"
+  ],
+  "license": "CC0 (Wikimedia Commons)",
+  "kind": "picture",
+  "added": "2026-12-14"
+ },
+ {
   "id": "wm-1bb6632ebb",
   "query": "pic: ancient world map",
   "source": "wikimedia",
@@ -6733,6 +6799,72 @@
   "license": "Public domain (Wikimedia Commons)",
   "kind": "picture",
   "added": "2026-12-04"
+ },
+ {
+  "id": "aic-183",
+  "query": "pic: antique Hellenistic sculpture",
+  "source": "aic",
+  "source_id": "183",
+  "duration": 7.0,
+  "width": 1920,
+  "height": 1080,
+  "file": "aic-183.mp4",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-broll/aic-183.mp4",
+  "poster": "aic-183.jpg",
+  "page_url": "https://www.artic.edu/artworks/183",
+  "author": "Greek; Apulia, Italy ",
+  "author_url": "https://www.artic.edu/artworks/183",
+  "tags": [
+   "Kantharos (Wine Cup)",
+   "310-280 BCE"
+  ],
+  "license": "CC0 (Art Institute of Chicago public domain, https://www.artic.edu/open-access)",
+  "kind": "picture",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "wm-8f9256925c",
+  "query": "pic: antique Hellenistic sculpture",
+  "source": "wikimedia",
+  "source_id": "8f9256925c",
+  "duration": 7.0,
+  "width": 1920,
+  "height": 1080,
+  "file": "wm-8f9256925c.mp4",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-broll/wm-8f9256925c.mp4",
+  "poster": "wm-8f9256925c.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Photograph_of_two_Hellenistic_reliefs_Cuypershuis_0687a_(011).jpg",
+  "author": "AnonymousUnknown author\n\n(photographer)",
+  "author_url": "https://commons.wikimedia.org/wiki/File:Photograph_of_two_Hellenistic_reliefs_Cuypershuis_0687a_(011).jpg",
+  "tags": [
+   "Photograph of two Hellenistic reliefs Cuypershuis 0687a (011).jpg",
+   "circa 1875-1900"
+  ],
+  "license": "Public domain (Wikimedia Commons)",
+  "kind": "picture",
+  "added": "2026-12-14"
+ },
+ {
+  "id": "wm-f82f40e5d7",
+  "query": "pic: antique Hellenistic sculpture",
+  "source": "wikimedia",
+  "source_id": "f82f40e5d7",
+  "duration": 7.0,
+  "width": 1920,
+  "height": 1080,
+  "file": "wm-f82f40e5d7.mp4",
+  "url": "https://github.com/applay101/world-countries-motion/releases/download/library-broll/wm-f82f40e5d7.mp4",
+  "poster": "wm-f82f40e5d7.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Dionysos-Sardanapalos_BM_Sc1606.jpg",
+  "author": "Wikimedia Commons",
+  "author_url": "https://commons.wikimedia.org/wiki/File:Dionysos-Sardanapalos_BM_Sc1606.jpg",
+  "tags": [
+   "Dionysos-Sardanapalos BM Sc1606.jpg",
+   ""
+  ],
+  "license": "CC BY 2.5 (Wikimedia Commons)",
+  "kind": "picture",
+  "added": "2026-12-14"
  },
  {
   "id": "wm-600460c277",

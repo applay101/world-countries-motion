@@ -253,5 +253,28 @@
   ],
   "pictures": [],
   "by": "gemini/gemini-3.8-flash"
+ },
+ "2eb47f498543": {
+  "idea": "Alexander the Great: The ENTIRE Conquest in 10 Minutes (1.9M; routes scene, battles as markers; neutral, not Iran-centre",
+  "queries": [
+   "Acropolis ruins Athens",
+   "Persepolis ancient ruins",
+   "Giza pyramids sunset"
+  ],
+  "pictures": [
+   "ancient Greek mosaic",
+   "antique Hellenistic sculpture"
+  ],
+  "by": "gemini/gemini-3.8-flash"
+ },
+ "2298584763d9": {
+  "idea": "Your First Time in Thailand: 15 Things to Know Before You Go (333K travel-guide format; entry rules from thaiembassy/tha",
+  "queries": [
+   "Wat Arun Bangkok",
+   "Phi Phi islands",
+   "Bangkok night market"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.8-flash"
  }
 }

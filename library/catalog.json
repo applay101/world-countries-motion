@@ -1,4 +1,101 @@
 {
+"broll:aic-15742": {
+"by": "kilo",
+"caption": "Golden multi-armed deity statue on lotus base.",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"statue",
+"gold",
+"buddha",
+"deity",
+"sculpture",
+"asian art"
+]
+},
+"broll:aic-18751": {
+"by": "cloudflare",
+"caption": "Dark bronze sculpture of a bearded man wearing a cap",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"sculpture",
+"bronze",
+"bust",
+"portrait",
+"art",
+"statue"
+]
+},
+"broll:aic-20684": {
+"by": "gemini",
+"caption": "Paris Street Rainy Day nineteenth century French Impressionist oil painting",
+"flags": [
+"pillarbox"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"caillebotte",
+"impressionism",
+"paris street",
+"rainy day",
+"19th century",
+"french painting",
+"umbrellas"
+]
+},
+"broll:aic-43771": {
+"by": "cloudflare",
+"caption": "Ornate gold and blue neoclassical palace interior with chandelier",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"palace",
+"interior",
+"luxury",
+"neoclassical",
+"gold",
+"chandelier",
+"architecture"
+]
+},
+"broll:aic-61600": {
+"by": "cloudflare",
+"caption": "Ancient headless marble male torso sculpture",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"statue",
+"marble",
+"sculpture",
+"ancient",
+"roman",
+"greek",
+"classical"
+]
+},
+"broll:aic-7896": {
+"by": "gemini",
+"caption": "Chinese export porcelain painted plate depicting landscape and figures, Qing dynasty",
+"flags": [
+"pillarbox"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"chinese porcelain",
+"antique plate",
+"export porcelain",
+"ceramic dish",
+"qing dynasty",
+"asian art"
+]
+},
 "broll:nasa-GSFC_20150721_Aerosols_m11899_Snow_Darkening_Effect": {
 "by": "cloudflare",
 "caption": "Earth's horizon with white clouds against black space",
@@ -30,6 +127,24 @@
 "weather",
 "atmosphere",
 "aerosols"
+]
+},
+"broll:nasa-GSFC_20210930_NSL_Ep38_Landsat": {
+"by": "kilo",
+"caption": "Satellite graphic with NASA Science Live text overlay.",
+"flags": [
+"text",
+"logo"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"nasa",
+"satellite",
+"space",
+"coming up",
+"science live",
+"earth observation"
 ]
 },
 "broll:nasa-KSC-20220207-MH-GEB01-0001-Dream_Chaser_GSE_Testing-3293842": {
@@ -64,6 +179,74 @@
 "clouds"
 ]
 },
+"broll:nasa-jsc2022m000172_Earth_in_4K_Expedition_65_Edition": {
+"by": "kilo",
+"caption": "Earth's atmosphere curve with green airglow from space.",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"earth from space",
+"atmosphere",
+"airglow",
+"orbit",
+"planet view",
+"space horizon"
+]
+},
+"broll:pixabay-106139": {
+"by": "gemini",
+"caption": "Panoramic view of snowy mountains above low fog in Switzerland",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"switzerland",
+"alps",
+"mountains",
+"snow",
+"fog",
+"mist",
+"landscape",
+"sunrise"
+]
+},
+"broll:pixabay-10784": {
+"by": "cloudflare",
+"caption": "Aerial view of turquoise cove beach with cliffs and swimmers",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aerial",
+"beach",
+"cove",
+"turquoise",
+"mediterranean",
+"summer",
+"swimming",
+"cliffs"
+]
+},
+"broll:pixabay-10874": {
+"by": "cloudflare",
+"caption": "Silhouettes of people waiting in a dark airport terminal",
+"flags": [
+"dark",
+"silhouette"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"airport",
+"silhouette",
+"passengers",
+"waiting",
+"terminal",
+"travel",
+"dark"
+]
+},
 "broll:pixabay-110936": {
 "by": "gemini",
 "caption": "Hungarian Parliament Building and Danube River at sunset, Budapest, Hungary",
@@ -78,6 +261,196 @@
 "hungarian parliament",
 "sunset",
 "cityscape"
+]
+},
+"broll:pixabay-11610": {
+"by": "kilo",
+"caption": "Hands slicing white cabbage on wooden board with knife.",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"cutting cabbage",
+"kitchen",
+"knife",
+"food preparation",
+"vegetable",
+"cooking"
+]
+},
+"broll:pixabay-116941": {
+"by": "cloudflare",
+"caption": "Person in a small boat on a calm lake, mountains",
+"flags": [
+"hazy"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"lake",
+"boat",
+"fisherman",
+"mountains",
+"water",
+"landscape",
+"nature"
+]
+},
+"broll:pixabay-127761": {
+"by": "gemini",
+"caption": "Aerial view of ancient stone archaeological ruins and excavations",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"ruins",
+"archaeology",
+"ancient",
+"excavation",
+"aerial",
+"stone"
+]
+},
+"broll:pixabay-129700": {
+"by": "kilo",
+"caption": "Stone castle ruins on rocky hill under blue sky.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"castle ruins",
+"stone fortress",
+"medieval architecture",
+"rocky hill",
+"ancient walls",
+"historic site"
+]
+},
+"broll:pixabay-135181": {
+"by": "cloudflare",
+"caption": "Brown mountains under a cloudy blue sky in the Canadian Rockies",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"mountains",
+"rocky mountains",
+"canada",
+"landscape",
+"clouds",
+"nature",
+"wilderness"
+]
+},
+"broll:pixabay-135736": {
+"by": "gemini",
+"caption": "Exterior view of Colosseum with pine tree in Rome Italy",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"colosseum",
+"rome",
+"italy",
+"landmark",
+"architecture",
+"ancient"
+]
+},
+"broll:pixabay-1366": {
+"by": "gemini",
+"caption": "Statue of Liberty against dramatic sunset sky with clouds, USA",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"statue of liberty",
+"new york",
+"usa",
+"monument",
+"landmark",
+"sunset",
+"america"
+]
+},
+"broll:pixabay-137089": {
+"by": "gemini",
+"caption": "Pantheon building with stone columns and crowd in Rome Italy",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"pantheon",
+"rome",
+"italy",
+"ancient",
+"columns",
+"architecture"
+]
+},
+"broll:pixabay-1383": {
+"by": "cloudflare",
+"caption": "Silhouettes of passengers looking through large airport terminal windows",
+"flags": [
+"dark",
+"silhouette"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"airport",
+"window",
+"silhouette",
+"passengers",
+"terminal",
+"travel",
+"view"
+]
+},
+"broll:pixabay-141044": {
+"by": "gemini",
+"caption": "Aerial view of busy shipping container port with cranes and cargo ships",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"container port",
+"shipping",
+"harbor",
+"cranes",
+"cargo",
+"freight",
+"logistics"
+]
+},
+"broll:pixabay-14205": {
+"by": "kilo",
+"caption": "Calm fjord water between steep rocky mountains under cloudy sky.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"fjord",
+"mountain lake",
+"rocky cliffs",
+"cloudy sky",
+"scenic water",
+"nature landscape"
+]
+},
+"broll:pixabay-143178": {
+"by": "gemini",
+"caption": "Stone arches of an ancient Roman amphitheater in Italy",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"amphitheater",
+"arches",
+"roman",
+"architecture",
+"ancient",
+"italy"
 ]
 },
 "broll:pixabay-143645": {
@@ -127,6 +500,22 @@
 "aerial view"
 ]
 },
+"broll:pixabay-15183": {
+"by": "gemini",
+"caption": "Aerial wide view of Berlin street lined with buildings and distant tower",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"berlin",
+"cityscape",
+"aerial view",
+"urban",
+"germany",
+"street",
+"architecture"
+]
+},
 "broll:pixabay-157293": {
 "by": "cloudflare",
 "caption": "Aerial view of airport runway in snowy mountains",
@@ -141,6 +530,75 @@
 "aerial",
 "iceland",
 "landscape"
+]
+},
+"broll:pixabay-158230": {
+"by": "cloudflare",
+"caption": "Lush green palm trees against a bright blue sky",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"palm trees",
+"tropical",
+"jungle",
+"leaves",
+"nature",
+"sky",
+"green",
+"summer"
+]
+},
+"broll:pixabay-158999": {
+"by": "cloudflare",
+"caption": "Aerial view of white ocean waves crashing on a beach",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"ocean",
+"waves",
+"beach",
+"sea",
+"aerial",
+"water",
+"coast",
+"surf"
+]
+},
+"broll:pixabay-159074": {
+"by": "cloudflare",
+"caption": "Aerial view of luxury coastal man-made islands and turquoise sea",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aerial",
+"islands",
+"coast",
+"luxury",
+"architecture",
+"sea",
+"turquoise",
+"dubai"
+]
+},
+"broll:pixabay-161045": {
+"by": "gemini",
+"caption": "Top-down aerial view of sandy beach with colorful umbrellas and ocean",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"beach",
+"aerial",
+"ocean",
+"turquoise",
+"sand",
+"umbrellas",
+"coast"
 ]
 },
 "broll:pixabay-163969": {
@@ -212,6 +670,23 @@
 "cityscape"
 ]
 },
+"broll:pixabay-168811": {
+"by": "gemini",
+"caption": "Top-down aerial view of roundabout intersection with central flowerbed",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"roundabout",
+"aerial",
+"traffic",
+"intersection",
+"top-down",
+"road",
+"cars",
+"drone"
+]
+},
 "broll:pixabay-172545": {
 "by": "kilo",
 "caption": "Great Wall watchtower on green mountain ridge under blue sky.",
@@ -243,6 +718,38 @@
 "nature"
 ]
 },
+"broll:pixabay-175876": {
+"by": "kilo",
+"caption": "Sailboats on lake with island church and mountains.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"sailboats",
+"lake",
+"island church",
+"mountains",
+"sailing",
+"water"
+]
+},
+"broll:pixabay-176303": {
+"by": "cloudflare",
+"caption": "Aerial view of ocean waves washing onto a sandy beach",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"ocean",
+"waves",
+"beach",
+"sand",
+"coastline",
+"sea",
+"water",
+"aerial"
+]
+},
 "broll:pixabay-179221": {
 "by": "cloudflare",
 "caption": "Aerial view of lush green rice terraces in Bali",
@@ -258,6 +765,86 @@
 "indonesia",
 "landscape",
 "tropical"
+]
+},
+"broll:pixabay-18055": {
+"by": "cloudflare",
+"caption": "Modern high-rise apartment buildings along a river under cloudy sky",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"skyline",
+"skyscrapers",
+"apartments",
+"river",
+"city",
+"urban",
+"modern",
+"buildings"
+]
+},
+"broll:pixabay-182082": {
+"by": "gemini",
+"caption": "Top down aerial view of fishing boat casting green net",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"fishing net",
+"boat",
+"aerial",
+"ocean",
+"fishing",
+"green net"
+]
+},
+"broll:pixabay-18392": {
+"by": "gemini",
+"caption": "Golden Gate Bridge tower poking through thick fog layer San Francisco",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"golden gate bridge",
+"san francisco",
+"fog",
+"aerial",
+"clouds",
+"california",
+"bridge",
+"usa"
+]
+},
+"broll:pixabay-1843": {
+"by": "kilo",
+"caption": "Aerial view of coastal town in fjord with boats.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"fjord",
+"aerial",
+"coast",
+"boats",
+"village",
+"water"
+]
+},
+"broll:pixabay-18534": {
+"by": "cloudflare",
+"caption": "Dense green forest covering rolling hills and mountains",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"forest",
+"trees",
+"mountains",
+"green",
+"nature",
+"landscape",
+"woodland"
 ]
 },
 "broll:pixabay-187401": {
@@ -293,6 +880,24 @@
 "coast"
 ]
 },
+"broll:pixabay-189819": {
+"by": "gemini",
+"caption": "Top-down aerial view of two-lane road bridge crossing a narrow canal",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"road",
+"aerial view",
+"top down",
+"canal",
+"trees",
+"asphalt",
+"highway"
+]
+},
 "broll:pixabay-191588": {
 "by": "kilo",
 "caption": "Aerial view of castle with red roof surrounded by water.",
@@ -306,6 +911,21 @@
 "europe",
 "fortress",
 "building"
+]
+},
+"broll:pixabay-19627": {
+"by": "kilo",
+"caption": "Night city skyline with illuminated skyscrapers and busy highway.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"city skyline",
+"night view",
+"skyscrapers",
+"urban lights",
+"highway traffic",
+"modern architecture"
 ]
 },
 "broll:pixabay-19799": {
@@ -323,6 +943,57 @@
 "cityscape",
 "lights",
 "urban"
+]
+},
+"broll:pixabay-198837": {
+"by": "gemini",
+"caption": "Silhouette of dead tree against vivid orange sunset in rural landscape",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"sunset",
+"silhouette",
+"tree",
+"sky",
+"clouds",
+"dramatic",
+"dusk",
+"twilight"
+]
+},
+"broll:pixabay-198980": {
+"by": "cloudflare",
+"caption": "Modern skyscrapers and urban skyline near a river, China",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"skyline",
+"skyscrapers",
+"city",
+"urban",
+"architecture",
+"river",
+"china"
+]
+},
+"broll:pixabay-198984": {
+"by": "cloudflare",
+"caption": "Great Wall of China winding through green mountains",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"great wall",
+"china",
+"wall",
+"mountains",
+"history",
+"landmark",
+"landscape"
 ]
 },
 "broll:pixabay-199127": {
@@ -423,6 +1094,22 @@
 "golden hour"
 ]
 },
+"broll:pixabay-203412": {
+"by": "cloudflare",
+"caption": "Dense rows of high-rise apartment buildings in a city",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"skyscrapers",
+"apartments",
+"urban",
+"buildings",
+"architecture",
+"high-rise",
+"city"
+]
+},
 "broll:pixabay-204738": {
 "by": "cloudflare",
 "caption": "Dark view of Earth's curve and blue atmosphere from space",
@@ -440,6 +1127,55 @@
 "orbit"
 ]
 },
+"broll:pixabay-206369": {
+"by": "kilo",
+"caption": "Misty green karst peaks fading into grey foggy horizon.",
+"flags": [
+"hazy"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"guilin",
+"karst mountains",
+"misty peaks",
+"foggy landscape",
+"china scenery",
+"limestone hills"
+]
+},
+"broll:pixabay-206371": {
+"by": "kilo",
+"caption": "River winding through green karst mountains and rural fields.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"li river",
+"guilin",
+"karst landscape",
+"river valley",
+"rural china",
+"green mountains"
+]
+},
+"broll:pixabay-207393": {
+"by": "kilo",
+"caption": "Hazy karst mountains surrounding a winding river valley.",
+"flags": [
+"hazy"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"guilin",
+"karst peaks",
+"river valley",
+"misty mountains",
+"china landscape",
+"scenic view"
+]
+},
 "broll:pixabay-209489": {
 "by": "kilo",
 "caption": "Green mountain slope leading to rocky peak under clouds.",
@@ -453,6 +1189,23 @@
 "alpine",
 "italy",
 "landscape"
+]
+},
+"broll:pixabay-212404": {
+"by": "gemini",
+"caption": "Shanghai Pudong skyline at dusk over Huangpu River China",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"shanghai",
+"pudong",
+"china",
+"oriental pearl",
+"skyline",
+"city",
+"dusk",
+"river"
 ]
 },
 "broll:pixabay-213764": {
@@ -505,6 +1258,21 @@
 "green"
 ]
 },
+"broll:pixabay-216058": {
+"by": "kilo",
+"caption": "Misty aerial view of river and green forest bank.",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"fjord",
+"river",
+"mist",
+"forest",
+"aerial",
+"water"
+]
+},
 "broll:pixabay-216134": {
 "by": "gemini",
 "caption": "Small waterfall cascade in a lush green forest stream",
@@ -520,6 +1288,73 @@
 "creek",
 "nature",
 "cascade"
+]
+},
+"broll:pixabay-218213": {
+"by": "cloudflare",
+"caption": "Golden sunset over a tropical beach with people walking",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"sunset",
+"beach",
+"ocean",
+"tropical",
+"coast",
+"people",
+"golden hour",
+"sea"
+]
+},
+"broll:pixabay-218220": {
+"by": "kilo",
+"caption": "Aerial view of waves crashing on sandy beach with green trees.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"costa rica coastline",
+"ocean waves",
+"sandy beach",
+"tropical coast",
+"aerial shot",
+"sea foam"
+]
+},
+"broll:pixabay-218402": {
+"by": "gemini",
+"caption": "Steel truss railway bridge crossing wide river under cloudy blue sky",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"bridge",
+"truss bridge",
+"river",
+"railway bridge",
+"steel bridge",
+"water",
+"clouds"
+]
+},
+"broll:pixabay-218796": {
+"by": "cloudflare",
+"caption": "Calm ocean waves under a pale sky at dusk",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"ocean",
+"waves",
+"sea",
+"coast",
+"water",
+"horizon",
+"dusk",
+"nature"
 ]
 },
 "broll:pixabay-223115": {
@@ -540,6 +1375,55 @@
 "nature"
 ]
 },
+"broll:pixabay-22544": {
+"by": "gemini",
+"caption": "Aerial view of coastal highway bridge leading toward city skyline at sunset",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"highway",
+"bridge",
+"skyline",
+"coastal",
+"aerial",
+"city",
+"sunset"
+]
+},
+"broll:pixabay-22608": {
+"by": "gemini",
+"caption": "Modern cable-stayed bridge over river at sunset, Portland USA",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"bridge",
+"sunset",
+"river",
+"cable-stayed",
+"portland",
+"architecture",
+"aerial"
+]
+},
+"broll:pixabay-22619": {
+"by": "gemini",
+"caption": "Aerial view of steep basalt coastal cliffs and turquoise ocean",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"cliff",
+"basalt",
+"coast",
+"ocean",
+"aerial",
+"sea",
+"geology",
+"nature"
+]
+},
 "broll:pixabay-22633": {
 "by": "kilo",
 "caption": "Snow-covered mountain range with pine trees in foreground.",
@@ -553,6 +1437,40 @@
 "mountains",
 "alps",
 "landscape"
+]
+},
+"broll:pixabay-226710": {
+"by": "gemini",
+"caption": "Green alpine meadow with wildflowers overlooking turquoise lake in Switzerland",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"switzerland",
+"alps",
+"meadow",
+"lake",
+"flowers",
+"valley",
+"landscape",
+"green"
+]
+},
+"broll:pixabay-22780": {
+"by": "cloudflare",
+"caption": "Coastal town with cliffs, harbor, and boats under cloudy sky",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"coast",
+"harbor",
+"cliffs",
+"mediterranean",
+"sea",
+"boats",
+"town",
+"turkey"
 ]
 },
 "broll:pixabay-22789": {
@@ -635,6 +1553,50 @@
 "winter"
 ]
 },
+"broll:pixabay-231923": {
+"by": "kilo",
+"caption": "Jungle-covered limestone cliffs meeting turquoise sea.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"limestone cliffs",
+"tropical islands",
+"jungle coast",
+"turquoise water",
+"raja ampat",
+"nature"
+]
+},
+"broll:pixabay-231925": {
+"by": "kilo",
+"caption": "Aerial view of karst islands and calm lagoons at dusk.",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"karst islands",
+"lagoon",
+"aerial view",
+"tropical archipelago",
+"sunset",
+"nature"
+]
+},
+"broll:pixabay-231926": {
+"by": "kilo",
+"caption": "Aerial view of forested islands and winding water channels.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aerial islands",
+"forest",
+"water channels",
+"tropical landscape",
+"nature"
+]
+},
 "broll:pixabay-234930": {
 "by": "cloudflare",
 "caption": "Snow-capped mountain peak above a dense green forest",
@@ -649,6 +1611,102 @@
 "nature",
 "summit",
 "peak"
+]
+},
+"broll:pixabay-23848": {
+"by": "kilo",
+"caption": "Dense modern skyscrapers under cloudy sky.",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"skyscraper",
+"city",
+"urban",
+"apartment",
+"building",
+"skyline"
+]
+},
+"broll:pixabay-24072": {
+"by": "kilo",
+"caption": "Dark earth curve with city lights visible from space.",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"earth at night",
+"space view",
+"planet curve",
+"city lights",
+"dark space",
+"globe"
+]
+},
+"broll:pixabay-243075": {
+"by": "gemini",
+"caption": "Tokyo Skytree and dense cityscape at dramatic sunset Japan",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"tokyo",
+"japan",
+"skytree",
+"sunset",
+"aerial",
+"cityscape",
+"skyline",
+"twilight"
+]
+},
+"broll:pixabay-245673": {
+"by": "kilo",
+"caption": "Sloth hanging from tree branch surrounded by green leaves.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"sloth",
+"tree branch",
+"green leaves",
+"wildlife",
+"costa rica",
+"animal"
+]
+},
+"broll:pixabay-24746": {
+"by": "gemini",
+"caption": "Aerial sunset view of mountain village surrounded by green hills",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aerial",
+"village",
+"town",
+"mountains",
+"hills",
+"sunset",
+"landscape"
+]
+},
+"broll:pixabay-251873": {
+"by": "cloudflare",
+"caption": "Brown dog sitting in a snowy landscape",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"dog",
+"snow",
+"winter",
+"animal",
+"pet",
+"brown",
+"nature"
 ]
 },
 "broll:pixabay-25593": {
@@ -667,6 +1725,38 @@
 "landscape"
 ]
 },
+"broll:pixabay-258890": {
+"by": "cloudflare",
+"caption": "Snowy mountain peak against a blue sky",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"mountain",
+"snow",
+"alps",
+"peak",
+"nature",
+"landscape",
+"winter",
+"summit"
+]
+},
+"broll:pixabay-260895": {
+"by": "kilo",
+"caption": "Large statue atop mountain peak surrounded by thick white clouds.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"christ statue",
+"mountain peak",
+"cloud cover",
+"foggy summit",
+"iconic monument",
+"famous statue"
+]
+},
 "broll:pixabay-26115": {
 "by": "cloudflare",
 "caption": "Yellow taxis and skyscrapers on a New York City street",
@@ -681,6 +1771,22 @@
 "street",
 "urban",
 "usa"
+]
+},
+"broll:pixabay-26192": {
+"by": "gemini",
+"caption": "Nashville skyline with modern skyscrapers along riverbank, USA",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"nashville",
+"skyline",
+"tennessee",
+"city",
+"skyscrapers",
+"river",
+"aerial"
 ]
 },
 "broll:pixabay-267371": {
@@ -732,6 +1838,54 @@
 "united kingdom"
 ]
 },
+"broll:pixabay-270940": {
+"by": "gemini",
+"caption": "Snow-covered summit of Matterhorn mountain peak under cloudy sky, Switzerland",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"matterhorn",
+"switzerland",
+"alps",
+"mountain",
+"peak",
+"snow",
+"summit"
+]
+},
+"broll:pixabay-272513": {
+"by": "cloudflare",
+"caption": "Aerial view of Central Park with autumn trees, New York",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"park",
+"aerial",
+"autumn",
+"trees",
+"city",
+"central park",
+"new york"
+]
+},
+"broll:pixabay-272514": {
+"by": "gemini",
+"caption": "Aerial view of New York City skyscrapers and Central Park at sunset",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"new york",
+"nyc",
+"skyscrapers",
+"central park",
+"skyline",
+"aerial",
+"sunset"
+]
+},
 "broll:pixabay-272517": {
 "by": "gemini",
 "caption": "Manhattan Bridge with traffic leading towards Lower Manhattan skyline, New York",
@@ -763,6 +1917,23 @@
 "clouds"
 ]
 },
+"broll:pixabay-28695": {
+"by": "gemini",
+"caption": "City of London skyscrapers seen over River Thames at golden hour",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"london",
+"uk",
+"thames",
+"skyline",
+"skyscrapers",
+"city",
+"sunset",
+"golden hour"
+]
+},
 "broll:pixabay-28707": {
 "by": "gemini",
 "caption": "Aerial view of Horseshoe Falls with turquoise water and heavy mist",
@@ -777,6 +1948,173 @@
 "cascade",
 "aerial view",
 "river"
+]
+},
+"broll:pixabay-287386": {
+"by": "cloudflare",
+"caption": "Aerial view of London skyline at dusk with modern skyscrapers",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"london",
+"skyline",
+"cityscape",
+"skyscrapers",
+"dusk",
+"england",
+"uk",
+"aerial"
+]
+},
+"broll:pixabay-287389": {
+"by": "cloudflare",
+"caption": "Night view of illuminated London skyscrapers and city lights",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"london",
+"skyline",
+"cityscape",
+"night",
+"lights",
+"skyscrapers",
+"uk",
+"england"
+]
+},
+"broll:pixabay-292827": {
+"by": "cloudflare",
+"caption": "Turquoise alpine lake surrounded by rocky mountains and pine forests",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"lake",
+"turquoise",
+"mountains",
+"canada",
+"rocky mountains",
+"nature",
+"landscape",
+"pine trees"
+]
+},
+"broll:pixabay-292844": {
+"by": "cloudflare",
+"caption": "Turquoise mountain lake nestled in a lush green pine forest valley",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"lake",
+"turquoise",
+"mountains",
+"canada",
+"valley",
+"forest",
+"nature",
+"landscape"
+]
+},
+"broll:pixabay-293788": {
+"by": "gemini",
+"caption": "Wooden boats moored on calm ocean water during golden sunset",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"boats",
+"sunset",
+"sea",
+"ocean",
+"tropical",
+"coast",
+"water"
+]
+},
+"broll:pixabay-29395": {
+"by": "gemini",
+"caption": "Aerial view of Kura River and modern bridges in Tbilisi, Georgia",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"tbilisi",
+"georgia",
+"river",
+"cityscape",
+"bridge",
+"architecture",
+"urban",
+"skyline"
+]
+},
+"broll:pixabay-29396": {
+"by": "gemini",
+"caption": "Holy Trinity Cathedral of Tbilisi standing against hills, Georgia",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"tbilisi",
+"georgia",
+"cathedral",
+"sameba",
+"church",
+"cityscape",
+"hills",
+"skyline"
+]
+},
+"broll:pixabay-29405": {
+"by": "gemini",
+"caption": "Tall glass obelisk monument on roundabout in Tbilisi Georgia daytime",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"tbilisi",
+"georgia",
+"obelisk",
+"monument",
+"roundabout",
+"architecture",
+"cityscape"
+]
+},
+"broll:pixabay-2946": {
+"by": "gemini",
+"caption": "Wide aerial view of green island in blue sea",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"island",
+"sea",
+"ocean",
+"speedboat",
+"aerial",
+"landscape"
+]
+},
+"broll:pixabay-29804": {
+"by": "gemini",
+"caption": "White passenger airplane taxiing on airport tarmac under clear sky",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"airplane",
+"tarmac",
+"airport",
+"runway",
+"aviation",
+"flight",
+"jetliner"
 ]
 },
 "broll:pixabay-29994": {
@@ -809,6 +2147,70 @@
 "urban"
 ]
 },
+"broll:pixabay-305657": {
+"by": "cloudflare",
+"caption": "Sunlight filtering through autumn trees in a forest",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"forest",
+"autumn",
+"trees",
+"sunlight",
+"woods",
+"nature",
+"fall",
+"golden"
+]
+},
+"broll:pixabay-306068": {
+"by": "cloudflare",
+"caption": "Aerial view of tropical overwater bungalows in turquoise water",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"resort",
+"tropical",
+"ocean",
+"bungalows",
+"maldives",
+"turquoise",
+"island",
+"luxury"
+]
+},
+"broll:pixabay-3149": {
+"by": "gemini",
+"caption": "High aerial view of city skyline behind green forest park and tower",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"skyline",
+"aerial view",
+"cityscape",
+"forest",
+"telecom tower",
+"urban"
+]
+},
+"broll:pixabay-31956": {
+"by": "kilo",
+"caption": "City skyline with tall spire at sunset.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"skyline",
+"sunset",
+"city",
+"skyscraper",
+"orange sky",
+"tower"
+]
+},
 "broll:pixabay-31974": {
 "by": "kilo",
 "caption": "Aerial view of historic town with red tiled roofs.",
@@ -824,6 +2226,69 @@
 "aerial"
 ]
 },
+"broll:pixabay-3285": {
+"by": "cloudflare",
+"caption": "Close up of a woodpecker on a tree trunk",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"woodpecker",
+"bird",
+"tree",
+"nature",
+"wildlife",
+"forest",
+"animal"
+]
+},
+"broll:pixabay-33239": {
+"by": "gemini",
+"caption": "Ancient Roman ruins with stone columns and brick walls, Italy",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"rome",
+"roman",
+"ruins",
+"ancient",
+"forum",
+"architecture",
+"italy"
+]
+},
+"broll:pixabay-33241": {
+"by": "gemini",
+"caption": "Ancient Roman stone ruins with a standing Corinthian column",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"ruins",
+"roman",
+"column",
+"ancient",
+"archaeology",
+"stone"
+]
+},
+"broll:pixabay-333339": {
+"by": "cloudflare",
+"caption": "Frankfurt city skyline at night reflected in water, Germany",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"skyline",
+"night",
+"city",
+"reflection",
+"river",
+"frankfurt",
+"germany"
+]
+},
 "broll:pixabay-335040": {
 "by": "gemini",
 "caption": "Aerial view of dense evergreen pine forest on rolling mountain slopes",
@@ -837,6 +2302,25 @@
 "evergreen",
 "wilderness",
 "aerial view"
+]
+},
+"broll:pixabay-33565": {
+"by": "cloudflare",
+"caption": "Silhouette of a person playing double bass at sunset",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"silhouette",
+"musician",
+"double bass",
+"sunset",
+"music",
+"instrument",
+"evening",
+"person"
 ]
 },
 "broll:pixabay-336755": {
@@ -855,6 +2339,53 @@
 "urban",
 "lights",
 "dark"
+]
+},
+"broll:pixabay-338904": {
+"by": "gemini",
+"caption": "Top-down aerial view of turquoise ocean waves crashing on rocky shore",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"ocean",
+"waves",
+"aerial",
+"coast",
+"sea",
+"rocks",
+"turquoise"
+]
+},
+"broll:pixabay-341799": {
+"by": "gemini",
+"caption": "Swiss chalet by alpine lake surrounded by green slopes and mist",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"switzerland",
+"chalet",
+"lake",
+"mountains",
+"mist",
+"valley",
+"alpine"
+]
+},
+"broll:pixabay-34734": {
+"by": "kilo",
+"caption": "Colorful geometric museum building by water and road.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"museum",
+"colorful",
+"architecture",
+"waterfront",
+"road",
+"aerial"
 ]
 },
 "broll:pixabay-349277": {
@@ -887,6 +2418,87 @@
 "landscape",
 "mongolia",
 "clouds"
+]
+},
+"broll:pixabay-3593": {
+"by": "gemini",
+"caption": "Low-angle perspective shot of modern airport terminal moving walkway",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"airport",
+"terminal",
+"walkway",
+"interior",
+"travel",
+"architecture",
+"corridor"
+]
+},
+"broll:pixabay-36084": {
+"by": "kilo",
+"caption": "Snowy coastal town aerial view at twilight.",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"snow",
+"fjord",
+"town",
+"aerial",
+"winter",
+"mountains"
+]
+},
+"broll:pixabay-364783": {
+"by": "gemini",
+"caption": "Aerial view of green pine forest along wide river and cliffs",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"river",
+"forest",
+"aerial",
+"pine trees",
+"landscape",
+"nature",
+"cliffs",
+"gorge"
+]
+},
+"broll:pixabay-36510": {
+"by": "cloudflare",
+"caption": "Business people walking through a long modern hallway",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"walking",
+"business",
+"corridor",
+"hallway",
+"people",
+"office",
+"commuters"
+]
+},
+"broll:pixabay-366057": {
+"by": "kilo",
+"caption": "Ancient stone great wall winding over misty chinese mountains.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"great wall",
+"china",
+"ancient wall",
+"stone fortress",
+"mountain ridge",
+"historical landmark"
 ]
 },
 "broll:pixabay-3713": {
@@ -951,6 +2563,145 @@
 "moody"
 ]
 },
+"broll:pixabay-40763": {
+"by": "kilo",
+"caption": "Aerial view of Rio city and mountains by sea.",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"rio de janeiro",
+"aerial city",
+"mountains",
+"beach",
+"ocean",
+"brazil"
+]
+},
+"broll:pixabay-41745": {
+"by": "gemini",
+"caption": "Wide empty street facing modern glass skyscrapers, Singapore",
+"flags": [],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"singapore",
+"skyscrapers",
+"city",
+"road",
+"urban",
+"architecture",
+"downtown"
+]
+},
+"broll:pixabay-41746": {
+"by": "gemini",
+"caption": "Road view driving under concrete elevated highway bridge, Singapore",
+"flags": [],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"road",
+"highway",
+"overpass",
+"bridge",
+"singapore",
+"driving",
+"transit"
+]
+},
+"broll:pixabay-41747": {
+"by": "gemini",
+"caption": "Curved fisheye view of modern glass building in Singapore",
+"flags": [],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"singapore",
+"marina",
+"architecture",
+"modern",
+"city",
+"skyscrapers"
+]
+},
+"broll:pixabay-44448": {
+"by": "gemini",
+"caption": "Cable-stayed bridge crossing sea strait with mountains, modern architecture",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"bridge",
+"cable-stayed",
+"suspension",
+"sea",
+"bosphorus",
+"infrastructure",
+"aerial"
+]
+},
+"broll:pixabay-44702": {
+"by": "gemini",
+"caption": "Green alpine valley with stream and dramatic mountain peak, Switzerland",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"switzerland",
+"alps",
+"valley",
+"mountain",
+"stream",
+"meadow",
+"landscape"
+]
+},
+"broll:pixabay-53493": {
+"by": "kilo",
+"caption": "Long sandy beach with city buildings and mountains.",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"copacabana beach",
+"sandy shore",
+"city skyline",
+"mountains",
+"brazil",
+"coastline"
+]
+},
+"broll:pixabay-53610": {
+"by": "kilo",
+"caption": "Castle ruin on cliff overlooking blue sea coast.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"coastal castle",
+"cliff ruin",
+"sea view",
+"mediterranean coast",
+"historic fortress"
+]
+},
+"broll:pixabay-54705": {
+"by": "gemini",
+"caption": "River Seine at golden sunset with city bridges, Paris France",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"paris",
+"seine",
+"river",
+"sunset",
+"france",
+"bridges",
+"landscape"
+]
+},
 "broll:pixabay-55990": {
 "by": "cloudflare",
 "caption": "Earth and moon in space with milky way background",
@@ -982,6 +2733,67 @@
 "europe"
 ]
 },
+"broll:pixabay-58151": {
+"by": "kilo",
+"caption": "Beijing skyline skyscrapers at dusk with blue sky.",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"beijing skyline",
+"cityscape",
+"skyscrapers",
+"dusk",
+"urban",
+"china"
+]
+},
+"broll:pixabay-58580": {
+"by": "kilo",
+"caption": "City skyline at sunset with river and traffic trails.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"beijing sunset",
+"city skyline",
+"river",
+"traffic",
+"urban",
+"orange sky"
+]
+},
+"broll:pixabay-6418": {
+"by": "kilo",
+"caption": "Dense cityscape with red tiled roofs and cypress trees.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"lisbon",
+"city view",
+"red roofs",
+"urban landscape",
+"cypress trees",
+"european city"
+]
+},
+"broll:pixabay-68343": {
+"by": "gemini",
+"caption": "Colosseum in Rome during warm golden hour sunset, Italy",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"colosseum",
+"rome",
+"italy",
+"sunset",
+"amphitheater",
+"ancient",
+"landmark"
+]
+},
 "broll:pixabay-7260": {
 "by": "cloudflare",
 "caption": "Brooklyn Bridge and Manhattan skyline at night, USA",
@@ -998,6 +2810,53 @@
 "bridge",
 "city lights",
 "usa"
+]
+},
+"broll:pixabay-77235": {
+"by": "gemini",
+"caption": "Hang glider flying over blue ocean in Rio de Janeiro Brazil",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"hang glider",
+"rio de janeiro",
+"brazil",
+"aerial",
+"gliding",
+"ocean"
+]
+},
+"broll:pixabay-78557": {
+"by": "cloudflare",
+"caption": "View from a luxury villa patio overlooking the ocean",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"villa",
+"ocean",
+"view",
+"patio",
+"resort",
+"tropical",
+"sea",
+"luxury"
+]
+},
+"broll:pixabay-80724": {
+"by": "kilo",
+"caption": "City skyline with tall tower at golden hour sunset.",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"skyline",
+"sunset",
+"tower",
+"city",
+"skyscraper",
+"clouds"
 ]
 },
 "broll:pixabay-86772": {
@@ -1033,6 +2892,24 @@
 "urban"
 ]
 },
+"broll:pixabay-91744": {
+"by": "gemini",
+"caption": "Modern glass skyscrapers in Warsaw financial center dark lighting",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"warsaw",
+"poland",
+"skyscrapers",
+"architecture",
+"city center",
+"modern",
+"towers"
+]
+},
 "broll:pixabay-9416": {
 "by": "cloudflare",
 "caption": "Construction of a large white tank in a grassy field",
@@ -1062,6 +2939,204 @@
 "valley",
 "hills",
 "landscape"
+]
+},
+"broll:pixabay-99704": {
+"by": "cloudflare",
+"caption": "Aerial view of modern city intersection at night with car lights",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"city",
+"night",
+"traffic",
+"intersection",
+"aerial",
+"urban",
+"street lights"
+]
+},
+"broll:wm-23b44c23b1": {
+"by": "gemini",
+"caption": "Qing dynasty hanging scroll portrait of Chinese imperial archer warrior",
+"flags": [
+"pillarbox",
+"text"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"qing dynasty",
+"chinese painting",
+"manchu warrior",
+"archer",
+"hanging scroll",
+"imperial portrait"
+]
+},
+"broll:wm-4284ab71c1": {
+"by": "gemini",
+"caption": "Portrait of a bearded Ottoman man in turban and striped robe",
+"flags": [
+"pillarbox"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"ottoman empire",
+"turban",
+"oil portrait",
+"orientalist painting",
+"middle eastern",
+"historical costume"
+]
+},
+"broll:wm-5d79b6975f": {
+"by": "cloudflare",
+"caption": "Vintage antique map of the Mediterranean and Middle East",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"map",
+"vintage",
+"antique",
+"mediterranean",
+"geography",
+"history"
+]
+},
+"broll:wm-60bc340c06": {
+"by": "gemini",
+"caption": "Ottoman costume drawing of female court dancer in yellow dress",
+"flags": [
+"pillarbox"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"ottoman costume",
+"dancer",
+"harem",
+"traditional clothing",
+"turkish illustration",
+"historical costume"
+]
+},
+"broll:wm-743bf15671": {
+"by": "cloudflare",
+"caption": "Map of Roman Empire territories in Europe and North Africa",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"roman empire",
+"map",
+"ancient rome",
+"history",
+"europe",
+"mediterranean"
+]
+},
+"broll:wm-7f3e09d590": {
+"by": "gemini",
+"caption": "Ottoman miniature painting showing acrobatic tightrope walker entertaining a crowd",
+"flags": [
+"pillarbox"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"ottoman miniature",
+"acrobat",
+"tightrope walker",
+"festival",
+"islamic art",
+"turkish painting"
+]
+},
+"broll:wm-c2f5d442dd": {
+"by": "cloudflare",
+"caption": "Ottoman cavalry battle painting in a desert landscape",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"ottoman empire",
+"battle",
+"cavalry",
+"painting",
+"warfare",
+"history"
+]
+},
+"broll:wm-c795d9412b": {
+"by": "gemini",
+"caption": "Museum display board listing imperial examination rankings of Chinese literati",
+"flags": [
+"text",
+"timestamp",
+"pillarbox"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"imperial examination",
+"keju",
+"chinese literati",
+"museum display",
+"calligraphy",
+"chinese history"
+]
+},
+"broll:wm-ca38ea5199": {
+"by": "gemini",
+"caption": "Watercolor street scene in China with laborers working along canal wall",
+"flags": [
+"pillarbox"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"watercolor painting",
+"china street",
+"canal",
+"chinese architecture",
+"laborers",
+"historical art"
+]
+},
+"broll:wm-dd3cfb27c1": {
+"by": "cloudflare",
+"caption": "Map of Roman Empire with SPQR logo and Hindi text",
+"flags": [
+"text",
+"logo"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"roman empire",
+"map",
+"spqr",
+"history",
+"ancient rome",
+"hindi"
+]
+},
+"broll:wm-e4fd580d9b": {
+"by": "cloudflare",
+"caption": "World map highlighting Russia and parts of North Africa",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"world map",
+"russia",
+"geography",
+"map",
+"political map"
 ]
 },
 "lib:armor-001": {
