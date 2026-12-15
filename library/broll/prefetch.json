@@ -276,5 +276,27 @@
   ],
   "pictures": [],
   "by": "gemini/gemini-3.8-flash"
+ },
+ "2663de74738e": {
+  "idea": "[tutorial] Thailand Destination Thailand Visa (DTV) for remote workers: requirements and how to apply (thaievisa.go.th)",
+  "queries": [
+   "Bangkok city skyline",
+   "Chiang Mai temple",
+   "Thailand tropical beach"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.6-flash"
+ },
+ "8100da4f3a7c": {
+  "idea": "HISTORY: The ENTIRE History of Medieval Europe in 12 Minutes (3M)",
+  "queries": [
+   "medieval castle europe",
+   "gothic cathedral exterior"
+  ],
+  "pictures": [
+   "medieval illuminated manuscript",
+   "medieval woodcut print"
+  ],
+  "by": "gemini/gemini-3.6-flash"
  }
 }

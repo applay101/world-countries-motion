@@ -1,4 +1,191 @@
 {
+"broll:aic-10262": {
+"by": "gemini",
+"caption": "Ancient Roman coin obverse and reverse sides, dark silver patina",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"coin",
+"roman",
+"currency",
+"numismatics",
+"ancient",
+"emperor",
+"artifact"
+]
+},
+"broll:aic-103139": {
+"by": "gemini",
+"caption": "Impressionist painting of river bridge in misty fog, Monet style",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"impressionism",
+"monet",
+"painting",
+"bridge",
+"london",
+"fog",
+"river"
+]
+},
+"broll:aic-10927": {
+"by": "gemini",
+"caption": "Medieval illuminated manuscript initial showing a seated saint in black robes",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"manuscript",
+"illuminated",
+"saint",
+"monks",
+"medieval",
+"goldleaf",
+"religion",
+"benedict"
+]
+},
+"broll:aic-11": {
+"by": "gemini",
+"caption": "Dark self portrait of a nineteenth century male artist holding palette",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"portrait",
+"artist",
+"painter",
+"palette",
+"oil painting",
+"19th century",
+"art"
+]
+},
+"broll:aic-11143": {
+"by": "gemini",
+"caption": "Terracotta figurine of woman and child, European classical style",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"terracotta",
+"sculpture",
+"statue",
+"figurine",
+"clay",
+"artifact",
+"art"
+]
+},
+"broll:aic-14691": {
+"by": "gemini",
+"caption": "Medieval illuminated manuscript initial showing figures around a table",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"manuscript",
+"illuminated",
+"medieval",
+"gothic",
+"art",
+"monks",
+"religion",
+"vellum"
+]
+},
+"broll:aic-14698": {
+"by": "gemini",
+"caption": "Medieval illuminated initial letter G decorated with floral foliage",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"manuscript",
+"illuminated",
+"letter",
+"calligraphy",
+"foliage",
+"medieval",
+"gothic",
+"ornament"
+]
+},
+"broll:aic-15132": {
+"by": "gemini",
+"caption": "Antique hand drawn map of England and Wales on aged parchment",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"map",
+"england",
+"britain",
+"antique",
+"parchment",
+"historical",
+"geography",
+"chart"
+]
+},
+"broll:aic-152747": {
+"by": "gemini",
+"caption": "Luminist landscape painting of sailboats on hazy calm bay at sunrise",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"painting",
+"landscape",
+"sailboat",
+"luminism",
+"bay",
+"mist",
+"art"
+]
+},
+"broll:aic-15468": {
+"by": "gemini",
+"caption": "Medieval Gothic painting of Saint George slaying dragon on white horse",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"saint george",
+"dragon",
+"medieval",
+"painting",
+"knight",
+"gothic",
+"art"
+]
+},
+"broll:aic-155213": {
+"by": "gemini",
+"caption": "Vintage black and white floral embroidery pattern on grid paper",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"pattern",
+"floral",
+"vintage",
+"embroidery",
+"sketch",
+"grid",
+"botanical",
+"drawing"
+]
+},
 "broll:aic-15742": {
 "by": "kilo",
 "caption": "Golden multi-armed deity statue on lotus base.",
@@ -14,6 +201,74 @@
 "asian art"
 ]
 },
+"broll:aic-158": {
+"by": "gemini",
+"caption": "Ancient Greek black figure ceramic amphora with painted figures and dog",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"greek pottery",
+"black figure",
+"amphora",
+"ancient greece",
+"vase",
+"artifact",
+"terracotta"
+]
+},
+"broll:aic-16544": {
+"by": "gemini",
+"caption": "Impressionist oil painting of misty Thames river and London Parliament building",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"impressionism",
+"painting",
+"monet",
+"london",
+"thames",
+"parliament",
+"foggy",
+"art"
+]
+},
+"broll:aic-16584": {
+"by": "gemini",
+"caption": "Impressionist oil painting of Houses of Parliament in blue London fog",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"impressionism",
+"monet",
+"london",
+"parliament",
+"fog",
+"thames",
+"painting",
+"art"
+]
+},
+"broll:aic-183": {
+"by": "gemini",
+"caption": "White marble vessel with high curved handles, ancient Greek style",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"statue",
+"sculpture",
+"marble",
+"vase",
+"chalice",
+"kantharos",
+"greek",
+"roman",
+"artifact"
+]
+},
 "broll:aic-18751": {
 "by": "cloudflare",
 "caption": "Dark bronze sculpture of a bearded man wearing a cap",
@@ -27,6 +282,24 @@
 "portrait",
 "art",
 "statue"
+]
+},
+"broll:aic-19336": {
+"by": "gemini",
+"caption": "Baroque oil painting of Christ resurrection with flag and Roman soldiers",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"painting",
+"baroque",
+"religion",
+"christ",
+"resurrection",
+"art",
+"christianity"
 ]
 },
 "broll:aic-20684": {
@@ -47,6 +320,137 @@
 "umbrellas"
 ]
 },
+"broll:aic-2158": {
+"by": "gemini",
+"caption": "18th century portrait painting of seated gentleman in brown coat",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"portrait",
+"painting",
+"historical",
+"gentleman",
+"history",
+"art",
+"colonial"
+]
+},
+"broll:aic-246": {
+"by": "gemini",
+"caption": "Ancient Greek red-figure pottery lekythos vase, black terracotta",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"greek pottery",
+"vase",
+"lekythos",
+"ceramic",
+"ancient greece",
+"artifact",
+"vessel"
+]
+},
+"broll:aic-24645": {
+"by": "gemini",
+"caption": "Japanese woodblock print of giant blue wave and Mount Fuji",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"hokusai",
+"great wave",
+"japan",
+"ukiyo-e",
+"woodblock",
+"tsunami",
+"ocean"
+]
+},
+"broll:aic-27984": {
+"by": "gemini",
+"caption": "Oil painting of woman leaning on table looking at goldfish bowl",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"painting",
+"art",
+"woman",
+"fishbowl",
+"goldfish",
+"table",
+"portrait",
+"modern art"
+]
+},
+"broll:aic-27992": {
+"by": "gemini",
+"caption": "Sunday afternoon park scene in pointillist style, post impressionist oil painting",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"seurat",
+"pointillism",
+"post impressionism",
+"painting",
+"park",
+"french art",
+"fine art"
+]
+},
+"broll:aic-30361": {
+"by": "gemini",
+"caption": "Impressionist painting of sailing ship in harbour town, light blue",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"impressionism",
+"sailing ship",
+"harbor",
+"port",
+"painting",
+"maritime",
+"boat"
+]
+},
+"broll:aic-3671": {
+"by": "gemini",
+"caption": "Medieval illuminated manuscript page with angels and Latin gothic script",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"medieval",
+"manuscript",
+"illustration",
+"latin",
+"script",
+"gothic",
+"angels",
+"vintage"
+]
+},
+"broll:aic-40593": {
+"by": "gemini",
+"caption": "Ancient Roman or Greek marble torso statue of male figure",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"statue",
+"sculpture",
+"torso",
+"roman",
+"greek",
+"marble",
+"ancient",
+"artifact"
+]
+},
 "broll:aic-43771": {
 "by": "cloudflare",
 "caption": "Ornate gold and blue neoclassical palace interior with chandelier",
@@ -61,6 +465,58 @@
 "gold",
 "chandelier",
 "architecture"
+]
+},
+"broll:aic-43784": {
+"by": "gemini",
+"caption": "Interior of a Gothic church altar with hanging wooden crucifix",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"cathedral",
+"church",
+"gothic",
+"altar",
+"crucifix",
+"interior",
+"architecture"
+]
+},
+"broll:aic-454": {
+"by": "gemini",
+"caption": "Ancient Greek terracotta figurine of a seated figure, small clay sculpture",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"terracotta",
+"figurine",
+"ancient greece",
+"sculpture",
+"artifact",
+"archaeology",
+"statue"
+]
+},
+"broll:aic-495": {
+"by": "gemini",
+"caption": "Dutch oil painting of sailboats on calm water under cloudy sky",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"painting",
+"maritime",
+"sailboat",
+"dutch",
+"sea",
+"ocean",
+"art"
 ]
 },
 "broll:aic-61600": {
@@ -94,6 +550,57 @@
 "ceramic dish",
 "qing dynasty",
 "asian art"
+]
+},
+"broll:aic-90048": {
+"by": "gemini",
+"caption": "Oil painting of Niagara Falls in autumn, 19th century American landscape",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"niagara falls",
+"oil painting",
+"landscape",
+"waterfall",
+"autumn",
+"hudson river school"
+]
+},
+"broll:aic-9415": {
+"by": "gemini",
+"caption": "Vintage decorative frieze pattern featuring butterflies and birds on black",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"pattern",
+"butterflies",
+"frieze",
+"ornament",
+"border",
+"vintage",
+"illustration",
+"nature"
+]
+},
+"broll:aic-96052": {
+"by": "gemini",
+"caption": "Ancient Roman gold coin showing emperor profile and horse rider",
+"flags": [
+"text"
+],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"coin",
+"gold",
+"roman",
+"numismatics",
+"ancient",
+"currency",
+"emperor",
+"solidus"
 ]
 },
 "broll:nasa-GSFC_20150721_Aerosols_m11899_Snow_Darkening_Effect": {
@@ -326,6 +833,42 @@
 "historic site"
 ]
 },
+"broll:pixabay-133077": {
+"by": "gemini",
+"caption": "Fast FPV drone view speeding down empty city street",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"city",
+"speed",
+"fpv",
+"drone",
+"street",
+"urban",
+"architecture",
+"buildings"
+]
+},
+"broll:pixabay-134537": {
+"by": "gemini",
+"caption": "Woman walking on sandy tropical beach resort in green bikini",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"beach",
+"bikini",
+"resort",
+"tropical",
+"vacation",
+"sand",
+"summer",
+"woman"
+]
+},
 "broll:pixabay-135181": {
 "by": "cloudflare",
 "caption": "Brown mountains under a cloudy blue sky in the Canadian Rockies",
@@ -388,6 +931,24 @@
 "architecture"
 ]
 },
+"broll:pixabay-13777": {
+"by": "gemini",
+"caption": "Sky lanterns floating in night sky during festival in Chiang Mai",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"chiang mai",
+"thailand",
+"lanterns",
+"yee peng",
+"festival",
+"night",
+"celebration"
+]
+},
 "broll:pixabay-1383": {
 "by": "cloudflare",
 "caption": "Silhouettes of passengers looking through large airport terminal windows",
@@ -421,6 +982,23 @@
 "cargo",
 "freight",
 "logistics"
+]
+},
+"broll:pixabay-141635": {
+"by": "gemini",
+"caption": "Pomegranate tree with red fruit in front of old building, Georgia",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"tbilisi",
+"georgia",
+"pomegranate",
+"balcony",
+"old town",
+"building"
 ]
 },
 "broll:pixabay-14205": {
@@ -634,6 +1212,23 @@
 "hindi signs"
 ]
 },
+"broll:pixabay-167088": {
+"by": "gemini",
+"caption": "Aerial view of old town red roofs and church tower",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"aerial",
+"old town",
+"roofs",
+"church",
+"cityscape",
+"architecture"
+]
+},
 "broll:pixabay-168138": {
 "by": "cloudflare",
 "caption": "Traditional canal houses and bridge in Amsterdam",
@@ -816,6 +1411,23 @@
 "usa"
 ]
 },
+"broll:pixabay-184069": {
+"by": "gemini",
+"caption": "Aerial view of rocky coastline with crashing turquoise waves",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aerial",
+"ocean",
+"coastline",
+"waves",
+"sea",
+"rocky",
+"coast",
+"water"
+]
+},
 "broll:pixabay-1843": {
 "by": "kilo",
 "caption": "Aerial view of coastal town in fjord with boats.",
@@ -878,6 +1490,23 @@
 "cliff",
 "elevator",
 "coast"
+]
+},
+"broll:pixabay-1890": {
+"by": "gemini",
+"caption": "Top-down aerial shot of steep cliff rocks and green ocean",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aerial",
+"drone",
+"cliff",
+"ocean",
+"sea",
+"coast",
+"rocks",
+"water"
 ]
 },
 "broll:pixabay-189819": {
@@ -943,6 +1572,22 @@
 "cityscape",
 "lights",
 "urban"
+]
+},
+"broll:pixabay-198475": {
+"by": "gemini",
+"caption": "Panoramic sunset sky in vibrant purple and orange over mountain horizon",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"sunset",
+"sky",
+"mountains",
+"horizon",
+"landscape",
+"clouds",
+"twilight"
 ]
 },
 "broll:pixabay-198837": {
@@ -1042,6 +1687,23 @@
 "illuminations",
 "south bank",
 "christmas lights"
+]
+},
+"broll:pixabay-202537": {
+"by": "gemini",
+"caption": "Aerial view of medieval moated castle and red roofed village",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"castle",
+"aerial",
+"medieval",
+"moat",
+"fortress",
+"town",
+"drone",
+"europe"
 ]
 },
 "broll:pixabay-202877": {
@@ -1159,6 +1821,22 @@
 "green mountains"
 ]
 },
+"broll:pixabay-206696": {
+"by": "gemini",
+"caption": "Aerial view of shallow turquoise sea and pier on tropical beach",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"thailand",
+"beach",
+"tropical",
+"coast",
+"ocean",
+"pier",
+"aerial"
+]
+},
 "broll:pixabay-207393": {
 "by": "kilo",
 "caption": "Hazy karst mountains surrounding a winding river valley.",
@@ -1189,6 +1867,39 @@
 "alpine",
 "italy",
 "landscape"
+]
+},
+"broll:pixabay-209564": {
+"by": "gemini",
+"caption": "Golden pagoda of Wat Phra That Doi Suthep, Chiang Mai, Thailand",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"chiang mai",
+"thailand",
+"doi suthep",
+"temple",
+"pagoda",
+"golden",
+"buddhism"
+]
+},
+"broll:pixabay-211544": {
+"by": "gemini",
+"caption": "Sydney skyline across harbor on cloudy day, Australia",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"sydney",
+"australia",
+"skyline",
+"cityscape",
+"harbor",
+"skyscrapers"
 ]
 },
 "broll:pixabay-212404": {
@@ -1242,6 +1953,23 @@
 "landscape"
 ]
 },
+"broll:pixabay-214087": {
+"by": "gemini",
+"caption": "Sydney Harbour Bridge illuminated at night with blue lights, Australia",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"sydney",
+"australia",
+"harbour bridge",
+"night",
+"illuminated",
+"cityscape"
+]
+},
 "broll:pixabay-214591": {
 "by": "cloudflare",
 "caption": "Green valley between mountains under cloudy sky",
@@ -1256,6 +1984,22 @@
 "hills",
 "clouds",
 "green"
+]
+},
+"broll:pixabay-214940": {
+"by": "gemini",
+"caption": "Snowy winter landscape around Kinkaku-ji Golden Pavilion in Kyoto, Japan",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"japan",
+"kyoto",
+"kinkakuji",
+"golden pavilion",
+"temple",
+"snow",
+"winter"
 ]
 },
 "broll:pixabay-216058": {
@@ -1373,6 +2117,23 @@
 "drone",
 "stream",
 "nature"
+]
+},
+"broll:pixabay-225046": {
+"by": "gemini",
+"caption": "Aerial view of turquoise ocean coastline and beach resort in Mexico",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aerial",
+"beach",
+"ocean",
+"turquoise",
+"resort",
+"cancun",
+"mexico",
+"coast"
 ]
 },
 "broll:pixabay-22544": {
@@ -1597,6 +2358,22 @@
 "nature"
 ]
 },
+"broll:pixabay-232538": {
+"by": "gemini",
+"caption": "Close-up of female hands typing on white computer keyboard",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"typing",
+"keyboard",
+"hands",
+"computer",
+"office",
+"technology",
+"working"
+]
+},
 "broll:pixabay-234930": {
 "by": "cloudflare",
 "caption": "Snow-capped mountain peak above a dense green forest",
@@ -1626,6 +2403,23 @@
 "apartment",
 "building",
 "skyline"
+]
+},
+"broll:pixabay-238543": {
+"by": "gemini",
+"caption": "Aerial view of medieval stone fortress wall along river bank",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"fortress",
+"castle",
+"medieval",
+"walls",
+"river",
+"aerial",
+"stone",
+"defense"
 ]
 },
 "broll:pixabay-24072": {
@@ -1773,6 +2567,22 @@
 "usa"
 ]
 },
+"broll:pixabay-261422": {
+"by": "gemini",
+"caption": "Aerial sunset view of Bangkok skyline along Chao Phraya River, Thailand",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"bangkok",
+"thailand",
+"skyline",
+"cityscape",
+"river",
+"aerial",
+"dusk"
+]
+},
 "broll:pixabay-26192": {
 "by": "gemini",
 "caption": "Nashville skyline with modern skyscrapers along riverbank, USA",
@@ -1787,6 +2597,23 @@
 "skyscrapers",
 "river",
 "aerial"
+]
+},
+"broll:pixabay-267171": {
+"by": "gemini",
+"caption": "Sunset panorama over Lake Zurich and countryside landscape, Switzerland",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"sunset",
+"lake",
+"zurich",
+"switzerland",
+"panorama",
+"landscape",
+"scenic",
+"alps"
 ]
 },
 "broll:pixabay-267371": {
@@ -1901,6 +2728,40 @@
 "skyline"
 ]
 },
+"broll:pixabay-274733": {
+"by": "gemini",
+"caption": "Aerial drone shot of turquoise waves breaking on tropical coastline beach",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"thailand",
+"beach",
+"coast",
+"ocean",
+"waves",
+"tropical",
+"aerial"
+]
+},
+"broll:pixabay-275593": {
+"by": "gemini",
+"caption": "Top-down aerial shot of dirt road along arid coastline",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"aerial",
+"dirt road",
+"coast",
+"arid",
+"landscape",
+"drone",
+"shoreline"
+]
+},
 "broll:pixabay-276047": {
 "by": "cloudflare",
 "caption": "Runway stretching towards snow-capped mountains",
@@ -1915,6 +2776,21 @@
 "landscape",
 "aerial",
 "clouds"
+]
+},
+"broll:pixabay-2849": {
+"by": "gemini",
+"caption": "Aerial view of large cruise ship sailing on hazy ocean water",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"cruise ship",
+"ocean",
+"aerial",
+"sea",
+"vessel",
+"maritime"
 ]
 },
 "broll:pixabay-28695": {
@@ -1984,6 +2860,23 @@
 "skyscrapers",
 "uk",
 "england"
+]
+},
+"broll:pixabay-290523": {
+"by": "gemini",
+"caption": "Aerial view of herd migrating across dry yellow African savannah",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"savannah",
+"aerial",
+"wildlife",
+"migration",
+"africa",
+"wilderness",
+"landscape",
+"animals"
 ]
 },
 "broll:pixabay-292827": {
@@ -2181,6 +3074,23 @@
 "luxury"
 ]
 },
+"broll:pixabay-31377": {
+"by": "gemini",
+"caption": "Overhead view of white foam waves hitting brown coastal rocks",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"ocean",
+"waves",
+"foam",
+"rocks",
+"shore",
+"coastline",
+"aerial",
+"sea"
+]
+},
 "broll:pixabay-3149": {
 "by": "gemini",
 "caption": "High aerial view of city skyline behind green forest park and tower",
@@ -2224,6 +3134,70 @@
 "church",
 "europe",
 "aerial"
+]
+},
+"broll:pixabay-319856": {
+"by": "gemini",
+"caption": "Monochrome aerial view of winter pine forest and valley road",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"winter",
+"snow",
+"forest",
+"aerial",
+"valley",
+"road",
+"monochrome"
+]
+},
+"broll:pixabay-319879": {
+"by": "gemini",
+"caption": "Panoramic aerial view of snowy Swiss mountain valley and lake",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"switzerland",
+"alps",
+"snow",
+"winter",
+"lake",
+"valley",
+"aerial"
+]
+},
+"broll:pixabay-319885": {
+"by": "gemini",
+"caption": "Top-down aerial view of winding stream and road in snow",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"aerial",
+"topdown",
+"snow",
+"winter",
+"stream",
+"road",
+"landscape"
+]
+},
+"broll:pixabay-32596": {
+"by": "gemini",
+"caption": "Pink gothic building facade framed by green cypress trees",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"gothic",
+"church",
+"cathedral",
+"facade",
+"trees",
+"architecture",
+"pink"
 ]
 },
 "broll:pixabay-3285": {
@@ -2341,6 +3315,23 @@
 "dark"
 ]
 },
+"broll:pixabay-337459": {
+"by": "gemini",
+"caption": "Night aerial cityscape of illuminated skyscrapers and highway interchanges",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"city",
+"night",
+"skyline",
+"skyscrapers",
+"aerial",
+"urban",
+"lights",
+"highway"
+]
+},
 "broll:pixabay-338904": {
 "by": "gemini",
 "caption": "Top-down aerial view of turquoise ocean waves crashing on rocky shore",
@@ -2371,6 +3362,24 @@
 "mist",
 "valley",
 "alpine"
+]
+},
+"broll:pixabay-343478": {
+"by": "gemini",
+"caption": "Top-down aerial view of highway overpass over dense city, dusk",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"aerial",
+"highway",
+"overpass",
+"city",
+"traffic",
+"infrastructure",
+"dusk"
 ]
 },
 "broll:pixabay-34734": {
@@ -2501,6 +3510,21 @@
 "historical landmark"
 ]
 },
+"broll:pixabay-36990": {
+"by": "gemini",
+"caption": "Low angle view of tall gothic cathedral spires against pale sky",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"gothic",
+"cathedral",
+"spire",
+"architecture",
+"church",
+"stone"
+]
+},
 "broll:pixabay-3713": {
 "by": "gemini",
 "caption": "White passenger cruise ship sailing on coastal waters near a city",
@@ -2515,6 +3539,25 @@
 "tourism",
 "harbor",
 "travel"
+]
+},
+"broll:pixabay-371424": {
+"by": "gemini",
+"caption": "Aerial shot of turquoise river flowing through rocky canyon gorge",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aerial",
+"canyon",
+"river",
+"gorge",
+"mountains",
+"landscape",
+"scenic",
+"valley"
 ]
 },
 "broll:pixabay-37663": {
@@ -2578,6 +3621,23 @@
 "brazil"
 ]
 },
+"broll:pixabay-41095": {
+"by": "gemini",
+"caption": "Top-down aerial view of colorful umbrellas on sandy beach shore",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aerial",
+"beach",
+"umbrellas",
+"topdown",
+"ocean",
+"sand",
+"waves",
+"resort"
+]
+},
 "broll:pixabay-41745": {
 "by": "gemini",
 "caption": "Wide empty street facing modern glass skyscrapers, Singapore",
@@ -2625,6 +3685,22 @@
 "skyscrapers"
 ]
 },
+"broll:pixabay-42126": {
+"by": "gemini",
+"caption": "Stone courtyard facade with tracery gothic arched windows",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"gothic",
+"courtyard",
+"windows",
+"architecture",
+"stone",
+"facade",
+"medieval"
+]
+},
 "broll:pixabay-44448": {
 "by": "gemini",
 "caption": "Cable-stayed bridge crossing sea strait with mountains, modern architecture",
@@ -2655,6 +3731,75 @@
 "stream",
 "meadow",
 "landscape"
+]
+},
+"broll:pixabay-46349": {
+"by": "gemini",
+"caption": "Close up of carved stone coat of arms relief on historic wall",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"relief",
+"carving",
+"stone",
+"coat of arms",
+"heraldry",
+"sculpture",
+"medieval"
+]
+},
+"broll:pixabay-46936": {
+"by": "gemini",
+"caption": "Starry night sky over dark snowy mountain range",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"mountains",
+"night",
+"stars",
+"snow",
+"sky",
+"peaks"
+]
+},
+"broll:pixabay-50290": {
+"by": "gemini",
+"caption": "Alpine mountain peaks with green pasture and grazing cows, blue sky",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"mountains",
+"alps",
+"pasture",
+"cattle",
+"landscape",
+"nature",
+"valley"
+]
+},
+"broll:pixabay-50802": {
+"by": "gemini",
+"caption": "Mountain ridge obscured by heavy mist with bright sun glowing above",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"fog",
+"mist",
+"mountains",
+"sun",
+"haze",
+"landscape",
+"cloudy"
 ]
 },
 "broll:pixabay-53493": {
@@ -2731,6 +3876,22 @@
 "chimneys",
 "architecture",
 "europe"
+]
+},
+"broll:pixabay-57307": {
+"by": "gemini",
+"caption": "Macro shot of black vinyl record spinning on turntable",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"vinyl",
+"record",
+"turntable",
+"music",
+"audio",
+"vintage",
+"retro"
 ]
 },
 "broll:pixabay-58151": {
@@ -2812,6 +3973,23 @@
 "usa"
 ]
 },
+"broll:pixabay-76437": {
+"by": "gemini",
+"caption": "Top-down aerial view of tropical green coastline and turquoise sea water",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aerial",
+"tropical",
+"beach",
+"coast",
+"ocean",
+"sea",
+"drone",
+"island"
+]
+},
 "broll:pixabay-77235": {
 "by": "gemini",
 "caption": "Hang glider flying over blue ocean in Rio de Janeiro Brazil",
@@ -2859,6 +4037,74 @@
 "clouds"
 ]
 },
+"broll:pixabay-85687": {
+"by": "gemini",
+"caption": "Two reticulated giraffes standing amongst green foliage and trees",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"giraffes",
+"safari",
+"wildlife",
+"africa",
+"nature",
+"animals",
+"wilderness",
+"trees"
+]
+},
+"broll:pixabay-85690": {
+"by": "gemini",
+"caption": "Reticulated giraffe standing near broken tree in green woodland",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"giraffe",
+"wildlife",
+"safari",
+"africa",
+"nature",
+"animal",
+"woodland",
+"wild"
+]
+},
+"broll:pixabay-86350": {
+"by": "gemini",
+"caption": "Night aerial shot of modern skyscrapers in downtown Bangkok, Thailand",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"bangkok",
+"thailand",
+"skyline",
+"night",
+"skyscrapers",
+"aerial",
+"city"
+]
+},
+"broll:pixabay-86394": {
+"by": "gemini",
+"caption": "High angle aerial view of Bangkok city expressway interchange, Thailand",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"bangkok",
+"thailand",
+"expressway",
+"highway",
+"traffic",
+"cityscape",
+"aerial"
+]
+},
 "broll:pixabay-86772": {
 "by": "gemini",
 "caption": "Aerial view of modern riverside residential apartment blocks in London",
@@ -2890,6 +4136,22 @@
 "aerial view",
 "drone",
 "urban"
+]
+},
+"broll:pixabay-89066": {
+"by": "gemini",
+"caption": "Two young schoolgirls studying a desk globe inside bright classroom",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"globe",
+"schoolgirls",
+"education",
+"geography",
+"classroom",
+"students",
+"learning"
 ]
 },
 "broll:pixabay-91744": {
@@ -2957,6 +4219,80 @@
 "street lights"
 ]
 },
+"broll:wm-0200f88897": {
+"by": "gemini",
+"caption": "Vintage world map of sailing ship trade routes, beige",
+"flags": [
+"text"
+],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"map",
+"world map",
+"sailing routes",
+"navigation",
+"vintage map",
+"trade routes"
+]
+},
+"broll:wm-091e6326ab": {
+"by": "gemini",
+"caption": "Silk Road caravan with camels and horsemen, medieval Catalan Atlas manuscript",
+"flags": [
+"text"
+],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"caravan",
+"silk road",
+"camels",
+"medieval",
+"map",
+"catalan atlas",
+"manuscript",
+"trade route"
+]
+},
+"broll:wm-1796c1fc51": {
+"by": "gemini",
+"caption": "Medieval woodcut illustration of a plant with human figures in pods",
+"flags": [
+"text"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"woodcut",
+"medieval",
+"plant",
+"mythology",
+"botany",
+"mandrake",
+"folklore",
+"illustration"
+]
+},
+"broll:wm-1bb6632ebb": {
+"by": "gemini",
+"caption": "Printed Ptolemaic world map in black and white on aged page, Renaissance",
+"flags": [
+"text"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"ptolemy",
+"map",
+"world map",
+"renaissance",
+"geography",
+"cartography",
+"history",
+"book page"
+]
+},
 "broll:wm-23b44c23b1": {
 "by": "gemini",
 "caption": "Qing dynasty hanging scroll portrait of Chinese imperial archer warrior",
@@ -2973,6 +4309,110 @@
 "archer",
 "hanging scroll",
 "imperial portrait"
+]
+},
+"broll:wm-3549b9bc4e": {
+"by": "gemini",
+"caption": "Vintage Art Nouveau Gotthard Bahn railway poster with map and portrait",
+"flags": [
+"text"
+],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"poster",
+"art nouveau",
+"vintage",
+"railway",
+"switzerland",
+"map",
+"travel",
+"illustration"
+]
+},
+"broll:wm-3554e8d4ac": {
+"by": "gemini",
+"caption": "Antique Ptolemaic world map with wind heads, black and white engraving",
+"flags": [
+"text"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"map",
+"ptolemy",
+"world map",
+"antique",
+"vintage",
+"cartography",
+"history",
+"wind"
+]
+},
+"broll:wm-3768fd1559": {
+"by": "gemini",
+"caption": "Antique Renaissance woodcut world map print, sepia and black",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"antique map",
+"world map",
+"woodcut",
+"renaissance",
+"cartography",
+"history"
+]
+},
+"broll:wm-376fe0419e": {
+"by": "gemini",
+"caption": "Vintage Russian political map of Asia, pastel colors, 19th century",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"map",
+"asia",
+"vintage",
+"historical",
+"cartography",
+"russian",
+"atlas"
+]
+},
+"broll:wm-37eb2997b9": {
+"by": "gemini",
+"caption": "Renaissance cloverleaf world map showing Europe Asia Africa with Jerusalem center",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"map",
+"cloverleaf",
+"renaissance",
+"jerusalem",
+"cartography",
+"world",
+"history"
+]
+},
+"broll:wm-3fc3e5e303": {
+"by": "gemini",
+"caption": "Vintage illustrated map of Cape Cod Massachusetts in blue and cream",
+"flags": [
+"text"
+],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"map",
+"cape cod",
+"massachusetts",
+"vintage",
+"illustration",
+"nautical",
+"chart",
+"america"
 ]
 },
 "broll:wm-4284ab71c1": {
@@ -2992,6 +4432,156 @@
 "historical costume"
 ]
 },
+"broll:wm-45e2ba1316": {
+"by": "gemini",
+"caption": "Architectural floor plan diagram of castle layout with red letter labels",
+"flags": [
+"text"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"castle",
+"floorplan",
+"blueprint",
+"diagram",
+"fortress",
+"medieval",
+"architecture",
+"map"
+]
+},
+"broll:wm-46012ff772": {
+"by": "gemini",
+"caption": "Antique colored world map with cartouche showing known world, 17th century",
+"flags": [
+"text"
+],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"map",
+"world map",
+"antique map",
+"cartography",
+"geography",
+"latin",
+"history",
+"atlas"
+]
+},
+"broll:wm-4bacf71d46": {
+"by": "gemini",
+"caption": "Ancient bronze swan sculpture with green patina on display pedestal",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"bronze swan",
+"artifact",
+"sculpture",
+"museum",
+"ancient",
+"patina",
+"china"
+]
+},
+"broll:wm-4c19442229": {
+"by": "gemini",
+"caption": "Alpine lake landscape with snow capped mountain peaks, nineteenth century painting",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"alpine",
+"mountains",
+"lake",
+"landscape",
+"oil painting",
+"nature",
+"alps"
+]
+},
+"broll:wm-4cc2a27fe6": {
+"by": "gemini",
+"caption": "Ancient Roman mosaic featuring Medusa head surrounded by geometric spiral pattern",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"mosaic",
+"medusa",
+"roman",
+"ancient art",
+"floor mosaic",
+"tesserae",
+"pattern",
+"greece"
+]
+},
+"broll:wm-51af83d2ff": {
+"by": "gemini",
+"caption": "Plain pink mottled antique book cover texture, 19th-century paper",
+"flags": [],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"book cover",
+"pink",
+"vintage",
+"texture",
+"antique",
+"binding"
+]
+},
+"broll:wm-5277253fd2": {
+"by": "gemini",
+"caption": "Medieval Catalan Atlas illuminated manuscript map panels, 14th century",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"map",
+"catalan atlas",
+"medieval",
+"manuscript",
+"cartography",
+"history",
+"nautical chart"
+]
+},
+"broll:wm-5aa4ad0111": {
+"by": "gemini",
+"caption": "Mottled red and pink vintage book cover binding texture",
+"flags": [],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"book cover",
+"pink",
+"texture",
+"vintage",
+"antique",
+"binding"
+]
+},
+"broll:wm-5c18271138": {
+"by": "gemini",
+"caption": "Open historic atlas displaying double hemisphere world map, monochrome",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"antique map",
+"atlas",
+"double hemisphere",
+"old book",
+"cartography",
+"history"
+]
+},
 "broll:wm-5d79b6975f": {
 "by": "cloudflare",
 "caption": "Vintage antique map of the Mediterranean and Middle East",
@@ -3005,6 +4595,25 @@
 "mediterranean",
 "geography",
 "history"
+]
+},
+"broll:wm-600460c277": {
+"by": "gemini",
+"caption": "Wide antique hand-drawn river survey map across folded paper panels",
+"flags": [
+"text"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"map",
+"survey",
+"border",
+"topography",
+"river",
+"hand drawn",
+"antique",
+"chart"
 ]
 },
 "broll:wm-60bc340c06": {
@@ -3024,6 +4633,21 @@
 "historical costume"
 ]
 },
+"broll:wm-664109a528": {
+"by": "gemini",
+"caption": "Engraved double hemisphere world map, cream paper, 16th century style",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"antique map",
+"world map",
+"double hemisphere",
+"engraving",
+"cartography",
+"history"
+]
+},
 "broll:wm-743bf15671": {
 "by": "cloudflare",
 "caption": "Map of Roman Empire territories in Europe and North Africa",
@@ -3037,6 +4661,25 @@
 "history",
 "europe",
 "mediterranean"
+]
+},
+"broll:wm-76ca5b54f1": {
+"by": "gemini",
+"caption": "Antique Ptolemaic map of Eastern Europe Sarmatia in sepia tones",
+"flags": [
+"text"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"map",
+"antique",
+"ptolemy",
+"sarmatia",
+"europe",
+"cartography",
+"vintage",
+"geography"
 ]
 },
 "broll:wm-7f3e09d590": {
@@ -3056,6 +4699,197 @@
 "turkish painting"
 ]
 },
+"broll:wm-83db90e3a8": {
+"by": "gemini",
+"caption": "Medieval manuscript page featuring Latin Gothic text and decorated initial",
+"flags": [
+"text"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"manuscript",
+"latin",
+"text",
+"gothic",
+"script",
+"calligraphy",
+"medieval",
+"vellum"
+]
+},
+"broll:wm-8f9256925c": {
+"by": "gemini",
+"caption": "Two stone relief panels showing classical figures, black and white photograph",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"relief",
+"bas-relief",
+"marble",
+"sculpture",
+"classical",
+"carving",
+"greek",
+"roman"
+]
+},
+"broll:wm-9c569d0e93": {
+"by": "gemini",
+"caption": "Traditional Chinese ink landscape painting scroll, mountain and trees, China",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"chinese painting",
+"ink wash",
+"mountains",
+"calligraphy",
+"traditional art",
+"china"
+]
+},
+"broll:wm-9de53a85ff": {
+"by": "gemini",
+"caption": "Vintage French print featuring two circular world map diagrams, monochrome",
+"flags": [
+"blurry",
+"text"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"map",
+"diagram",
+"french",
+"cosmography",
+"engraving",
+"history",
+"geography",
+"print"
+]
+},
+"broll:wm-a260b07ba4": {
+"by": "gemini",
+"caption": "Circular medieval world map illustration, parchment with hand coloring",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"circular map",
+"antique map",
+"medieval map",
+"portolan",
+"cartography",
+"history"
+]
+},
+"broll:wm-a9615fea39": {
+"by": "gemini",
+"caption": "Vintage engraved map of Europe printed inside an open historical book",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"map",
+"europe",
+"engraving",
+"book",
+"vintage",
+"cartography",
+"history"
+]
+},
+"broll:wm-ace51cea9a": {
+"by": "gemini",
+"caption": "Early modern engraved map of Guiana and Amazon in South America",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"map",
+"guiana",
+"amazon",
+"south america",
+"engraving",
+"cartography",
+"history"
+]
+},
+"broll:wm-b285996556": {
+"by": "gemini",
+"caption": "Detailed antique topographic grid map on aged brown paper",
+"flags": [
+"cropped",
+"text"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"map",
+"topography",
+"survey",
+"border",
+"central asia",
+"cartography",
+"vintage"
+]
+},
+"broll:wm-b2c3da0b87": {
+"by": "gemini",
+"caption": "Black and white classical engraving of figures surrounding a globe",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"engraving",
+"illustration",
+"globe",
+"allegory",
+"classical",
+"vintage",
+"art"
+]
+},
+"broll:wm-b31eab65ab": {
+"by": "gemini",
+"caption": "Antique historical map of the African continent, monochrome sepia",
+"flags": [
+"text",
+"blurry"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"map",
+"africa",
+"vintage",
+"antique",
+"cartography",
+"continent",
+"history"
+]
+},
+"broll:wm-b63be2b417": {
+"by": "gemini",
+"caption": "Photo of Chinese calligraphy page and landscape painting, beige paper, China",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"chinese painting",
+"calligraphy",
+"ink wash",
+"album leaf",
+"traditional art",
+"china"
+]
+},
 "broll:wm-c2f5d442dd": {
 "by": "cloudflare",
 "caption": "Ottoman cavalry battle painting in a desert landscape",
@@ -3069,6 +4903,38 @@
 "painting",
 "warfare",
 "history"
+]
+},
+"broll:wm-c321be15c3": {
+"by": "gemini",
+"caption": "Antique colored map of Europe with Latin title and illustrated figures",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"map",
+"europe",
+"antique",
+"cartography",
+"latin",
+"history",
+"atlas"
+]
+},
+"broll:wm-c3e5511035": {
+"by": "gemini",
+"caption": "Circular historical map of Europe, pastel tones, 19th-century cartography",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"map",
+"europe",
+"globe",
+"vintage",
+"cartography",
+"circular",
+"atlas"
 ]
 },
 "broll:wm-c795d9412b": {
@@ -3090,6 +4956,25 @@
 "chinese history"
 ]
 },
+"broll:wm-c9e5e6f9ab": {
+"by": "gemini",
+"caption": "Vintage eagle shaped map of the United States, beige and brown",
+"flags": [
+"text"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"map",
+"eagle",
+"united states",
+"usa",
+"vintage",
+"antique",
+"cartography",
+"history"
+]
+},
 "broll:wm-ca38ea5199": {
 "by": "gemini",
 "caption": "Watercolor street scene in China with laborers working along canal wall",
@@ -3105,6 +4990,22 @@
 "chinese architecture",
 "laborers",
 "historical art"
+]
+},
+"broll:wm-ca53b80dbb": {
+"by": "gemini",
+"caption": "Marine painting of three-masted tall ship sailing on open sea",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"sailing ship",
+"tall ship",
+"ocean",
+"vessel",
+"painting",
+"maritime",
+"boat"
 ]
 },
 "broll:wm-dd3cfb27c1": {
@@ -3125,6 +5026,22 @@
 "hindi"
 ]
 },
+"broll:wm-e242aad729": {
+"by": "gemini",
+"caption": "Impressionist painting of street side building adorned with international flags",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"painting",
+"impressionism",
+"flags",
+"building",
+"street",
+"city",
+"art"
+]
+},
 "broll:wm-e4fd580d9b": {
 "by": "cloudflare",
 "caption": "World map highlighting Russia and parts of North Africa",
@@ -3139,220 +5056,355 @@
 "political map"
 ]
 },
+"broll:wm-e5443497bd": {
+"by": "gemini",
+"caption": "Medieval woodcut illustration of Adam and Eve standing by a tree",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"woodcut",
+"adam",
+"eve",
+"biblical",
+"tree",
+"eden",
+"medieval",
+"genesis"
+]
+},
+"broll:wm-e54be36238": {
+"by": "gemini",
+"caption": "Ptolemy world map with wind heads, colored Renaissance woodcut print",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"ptolemy map",
+"antique map",
+"world map",
+"renaissance",
+"wind heads",
+"cartography"
+]
+},
+"broll:wm-edb9c482e9": {
+"by": "gemini",
+"caption": "Antique panoramic map of London along River Thames, red and green",
+"flags": [
+"text"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"map",
+"london",
+"thames",
+"england",
+"vintage",
+"panorama",
+"city",
+"history"
+]
+},
+"broll:wm-f0beb25da4": {
+"by": "gemini",
+"caption": "Early twentieth century photo of pack animals and traders in East Asia",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"pack horses",
+"donkeys",
+"traders",
+"caravan",
+"vintage photo",
+"historical",
+"asia"
+]
+},
+"broll:wm-f82f40e5d7": {
+"by": "gemini",
+"caption": "Ancient marble statue of a bearded man in robes, museum display",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"statue",
+"sculpture",
+"marble",
+"god",
+"bearded",
+"roman",
+"greek",
+"museum"
+]
+},
 "lib:armor-001": {
 "by": "gemini",
-"caption": "Golden ancient Greek Spartan helmet with red crest",
+"caption": "Illustration of golden ancient Greek helmet with red crest plume",
+"flags": [],
 "kind": "sticker",
+"quality": 5,
 "tags": [
 "helmet",
 "spartan",
-"ancient",
-"greece",
+"greek",
+"corinthian",
 "armor",
-"military",
-"bronze"
+"warrior",
+"crest"
 ]
 },
 "lib:armor-002": {
 "by": "gemini",
-"caption": "Ancient Greek bronze Corinthian helmet with red plume",
+"caption": "Illustration of golden Roman centurion helmet with red crest plume",
+"flags": [],
 "kind": "sticker",
+"quality": 5,
 "tags": [
 "helmet",
-"corinthian",
-"spartan",
-"greece",
+"centurion",
+"roman",
+"greek",
 "armor",
-"military",
-"ancient"
+"warrior",
+"crest"
 ]
 },
 "lib:armor-003": {
 "by": "gemini",
-"caption": "Full suit of medieval steel knight plate armor",
+"caption": "Full silver plate armor suit with helmet, medieval European style",
+"flags": [],
 "kind": "sticker",
+"quality": 4,
 "tags": [
 "armor",
+"plate armor",
 "knight",
 "medieval",
-"plate",
+"suit of armor",
 "steel",
-"suit",
 "warrior"
 ]
 },
 "lib:armor-004": {
 "by": "gemini",
-"caption": "Traditional Japanese samurai kabuto helmet with golden horns",
+"caption": "Japanese samurai helmet kabuto with crest, black and gold illustration",
+"flags": [],
 "kind": "sticker",
+"quality": 4,
 "tags": [
 "samurai",
-"helmet",
 "kabuto",
+"helmet",
 "japan",
+"japanese",
 "armor",
-"traditional",
-"warrior"
+"bushido"
 ]
 },
 "lib:armor-005": {
 "by": "gemini",
-"caption": "Medieval European knight in steel armor holding spear",
+"caption": "Medieval knight plate armor suit holding polearm, silver steel design",
+"flags": [],
 "kind": "sticker",
+"quality": 4,
 "tags": [
 "knight",
 "armor",
-"spear",
 "medieval",
-"soldier",
+"plate armor",
+"warrior",
 "steel",
-"plate"
+"soldier"
 ]
 },
 "lib:armor-006": {
 "by": "gemini",
-"caption": "Medieval European knight wearing full steel plate armor",
+"caption": "European medieval plate armor suit with visor helmet, silver metallic",
+"flags": [],
 "kind": "sticker",
+"quality": 4,
 "tags": [
 "knight",
 "armor",
+"plate armor",
 "medieval",
 "steel",
-"plate",
-"soldier",
-"warrior"
+"suit of armor"
 ]
 },
 "lib:armor-007": {
 "by": "gemini",
-"caption": "Medieval knight in full plate armor with red cape",
+"caption": "Medieval knight suit of armor with red cape, silver and bronze",
+"flags": [],
 "kind": "sticker",
+"quality": 4,
 "tags": [
 "knight",
 "armor",
-"cape",
 "medieval",
-"plate",
+"cape",
+"plate armor",
 "steel",
-"warrior"
+"suit of armor"
 ]
 },
 "lib:armor-008": {
 "by": "gemini",
-"caption": "Ancient lamellar armor suit with red and steel plates",
+"caption": "Heavy scale lamellar armor suit without helmet, grey and bronze",
+"flags": [],
 "kind": "sticker",
+"quality": 4,
 "tags": [
 "armor",
 "lamellar",
-"ancient",
+"scale armor",
 "medieval",
-"suit",
-"military",
-"plates"
+"warrior",
+"body armor"
 ]
 },
 "lib:armor-009": {
 "by": "gemini",
-"caption": "Red and gold medieval heater shield with cross heraldry",
+"caption": "Red and gold medieval heater shield with central cross motif",
+"flags": [],
 "kind": "sticker",
+"quality": 4,
 "tags": [
 "shield",
-"medieval",
+"cross",
 "heraldry",
-"armor",
+"medieval",
 "knight",
-"crusader"
+"red",
+"gold"
 ]
 },
 "lib:armor-010": {
 "by": "gemini",
-"caption": "Blue and gold medieval heater shield with cross emblem",
+"caption": "Blue and gold medieval heraldic heater shield with cross design",
+"flags": [],
 "kind": "sticker",
+"quality": 4,
 "tags": [
 "shield",
-"medieval",
+"cross",
 "heraldry",
-"armor",
+"medieval",
 "knight",
-"blue"
+"blue",
+"gold"
 ]
 },
 "lib:armor-011": {
 "by": "gemini",
-"caption": "Golden oval shield with central starburst motif",
+"caption": "Golden oval shield sticker with embossed star motif emblem",
+"flags": [
+"blurry"
+],
 "kind": "sticker",
+"quality": 3,
 "tags": [
 "shield",
 "gold",
-"oval",
-"ancient",
+"emblem",
 "armor",
-"bronze"
+"oval",
+"roman",
+"sticker"
 ]
 },
 "lib:armor-012": {
 "by": "gemini",
-"caption": "Quartered medieval heater shield in red, yellow, and brown",
+"caption": "Medieval heater shield sticker with red and gold heraldic quartering",
+"flags": [
+"blurry"
+],
 "kind": "sticker",
+"quality": 3,
 "tags": [
 "shield",
 "medieval",
 "heraldry",
-"quartered",
+"crest",
 "armor",
-"knight"
+"knight",
+"sticker"
 ]
 },
 "lib:armor-013": {
 "by": "gemini",
-"caption": "Round metal buckler shield with central boss and radial spokes",
+"caption": "Round metallic shield sticker with radial spokes and central boss",
+"flags": [
+"blurry"
+],
 "kind": "sticker",
+"quality": 3,
 "tags": [
 "shield",
-"buckler",
-"round",
+"round shield",
 "metal",
-"viking",
-"armor"
+"bronze",
+"armor",
+"ancient",
+"sticker"
 ]
 },
 "lib:armor-014": {
 "by": "gemini",
-"caption": "Wooden recurve bow weapon for archery",
+"caption": "Wooden curved longbow sticker in brown tones",
+"flags": [
+"blurry"
+],
 "kind": "sticker",
+"quality": 3,
 "tags": [
 "bow",
+"longbow",
 "archery",
-"recurve",
-"wood",
 "weapon",
-"medieval"
+"wooden",
+"medieval",
+"sticker"
 ]
 },
 "lib:armor-015": {
 "by": "gemini",
-"caption": "Wooden quiver filled with arrows",
+"caption": "Wooden quiver sticker filled with arrows",
+"flags": [
+"blurry"
+],
 "kind": "sticker",
+"quality": 3,
 "tags": [
 "quiver",
 "arrows",
 "archery",
-"wood",
 "weapon",
-"medieval"
+"wood",
+"medieval",
+"sticker"
 ]
 },
 "lib:armor-016": {
 "by": "gemini",
-"caption": "Wooden medieval crossbow weapon",
+"caption": "Wooden crossbow sticker with drawn string",
+"flags": [
+"blurry"
+],
 "kind": "sticker",
+"quality": 3,
 "tags": [
 "crossbow",
 "weapon",
 "archery",
-"wood",
 "medieval",
-"bolt"
+"wooden",
+"sticker"
 ]
 },
 "lib:armor-017": {
