@@ -701,6 +701,21 @@
 "space horizon"
 ]
 },
+"broll:pixabay-10165": {
+"by": "gemini",
+"caption": "Daytime aerial view of Berlin TV Tower and city skyline, Germany",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"berlin",
+"germany",
+"skyline",
+"fernsehturm",
+"cityscape",
+"tv tower"
+]
+},
 "broll:pixabay-106139": {
 "by": "gemini",
 "caption": "Panoramic view of snowy mountains above low fog in Switzerland",
@@ -770,6 +785,38 @@
 "cityscape"
 ]
 },
+"broll:pixabay-11186": {
+"by": "gemini",
+"caption": "Glowing vintage oil lantern hanging in front of stacked firewood",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"lantern",
+"oil lamp",
+"firewood",
+"light",
+"vintage",
+"rustic",
+"cozy"
+]
+},
+"broll:pixabay-114600": {
+"by": "kilo",
+"caption": "Aerial view of fairytale castle on forested hill with mountains.",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"neuschwanstein",
+"castle",
+"germany",
+"bavaria",
+"aerial",
+"mountains",
+"forest"
+]
+},
 "broll:pixabay-11610": {
 "by": "kilo",
 "caption": "Hands slicing white cabbage on wooden board with knife.",
@@ -831,6 +878,22 @@
 "rocky hill",
 "ancient walls",
 "historic site"
+]
+},
+"broll:pixabay-132920": {
+"by": "kilo",
+"caption": "Wide river under dramatic cloudy sky with city skyline.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"rhine river",
+"germany",
+"valley",
+"river",
+"clouds",
+"city",
+"water"
 ]
 },
 "broll:pixabay-133077": {
@@ -1078,6 +1141,38 @@
 "aerial view"
 ]
 },
+"broll:pixabay-148501": {
+"by": "kilo",
+"caption": "Outdoor market stalls with awnings and shoppers on paved street.",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"street market",
+"shopping",
+"stalls",
+"awnings",
+"pedestrians",
+"europe",
+"city"
+]
+},
+"broll:pixabay-151765": {
+"by": "gemini",
+"caption": "Aerial view of Hoi An waterfront with boats at dusk, Vietnam",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"hoi an",
+"vietnam",
+"river",
+"waterfront",
+"boats",
+"dusk",
+"cityscape"
+]
+},
 "broll:pixabay-15183": {
 "by": "gemini",
 "caption": "Aerial wide view of Berlin street lined with buildings and distant tower",
@@ -1092,6 +1187,39 @@
 "germany",
 "street",
 "architecture"
+]
+},
+"broll:pixabay-15523": {
+"by": "gemini",
+"caption": "Dark silhouette of Berlin skyline and TV Tower at dusk, Germany",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 1,
+"tags": [
+"berlin",
+"night",
+"silhouette",
+"dark",
+"germany",
+"skyline",
+"dusk"
+]
+},
+"broll:pixabay-15641": {
+"by": "gemini",
+"caption": "Aerial view of Spree River and modern buildings in Berlin, Germany",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"berlin",
+"spree river",
+"germany",
+"cityscape",
+"architecture",
+"river"
 ]
 },
 "broll:pixabay-157293": {
@@ -1525,6 +1653,22 @@
 "trees",
 "asphalt",
 "highway"
+]
+},
+"broll:pixabay-190346": {
+"by": "kilo",
+"caption": "River scene with lantern-lit buildings and boats at dusk.",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"hoi an",
+"vietnam",
+"lanterns",
+"river",
+"boats",
+"ancient town",
+"evening"
 ]
 },
 "broll:pixabay-191588": {
@@ -2066,6 +2210,22 @@
 "sea foam"
 ]
 },
+"broll:pixabay-218354": {
+"by": "gemini",
+"caption": "Limestone karst mountain rising from calm water in Halong Bay, Vietnam",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"halong bay",
+"vietnam",
+"karst",
+"island",
+"sea",
+"nature",
+"landscape"
+]
+},
 "broll:pixabay-218402": {
 "by": "gemini",
 "caption": "Steel truss railway bridge crossing wide river under cloudy blue sky",
@@ -2312,6 +2472,22 @@
 "trees",
 "hut",
 "winter"
+]
+},
+"broll:pixabay-231906": {
+"by": "gemini",
+"caption": "Wide aerial shot of limestone karsts and boat in Halong Bay, Vietnam",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"halong bay",
+"vietnam",
+"karst",
+"islands",
+"sea",
+"boat",
+"landscape"
 ]
 },
 "broll:pixabay-231923": {
@@ -2776,6 +2952,22 @@
 "landscape",
 "aerial",
 "clouds"
+]
+},
+"broll:pixabay-278381": {
+"by": "kilo",
+"caption": "Castle rising above thick morning fog with pink sky.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"neuschwanstein",
+"castle",
+"germany",
+"fog",
+"clouds",
+"sunrise",
+"mist"
 ]
 },
 "broll:pixabay-2849": {
@@ -3462,6 +3654,22 @@
 "mountains"
 ]
 },
+"broll:pixabay-363550": {
+"by": "kilo",
+"caption": "Turquoise river flowing through narrow green canyon with boat.",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"rhine river",
+"germany",
+"gorge",
+"canyon",
+"turquoise water",
+"cliffs",
+"boat"
+]
+},
 "broll:pixabay-364783": {
 "by": "gemini",
 "caption": "Aerial view of green pine forest along wide river and cliffs",
@@ -3701,6 +3909,22 @@
 "medieval"
 ]
 },
+"broll:pixabay-42175": {
+"by": "kilo",
+"caption": "Hilltop castle overlooking river valley under cloudy sky.",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"rhine river",
+"germany",
+"castle",
+"hill",
+"valley",
+"river",
+"clouds"
+]
+},
 "broll:pixabay-44448": {
 "by": "gemini",
 "caption": "Cable-stayed bridge crossing sea strait with mountains, modern architecture",
@@ -3766,6 +3990,22 @@
 "snow",
 "sky",
 "peaks"
+]
+},
+"broll:pixabay-48881": {
+"by": "kilo",
+"caption": "Distant castle view nestled in green valley with rocky mountains.",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"neuschwanstein",
+"castle",
+"germany",
+"valley",
+"mountains",
+"lake",
+"landscape"
 ]
 },
 "broll:pixabay-50290": {
@@ -3953,6 +4193,22 @@
 "amphitheater",
 "ancient",
 "landmark"
+]
+},
+"broll:pixabay-70796": {
+"by": "gemini",
+"caption": "Aerial view of ocean waves crashing on sandy beach near forest",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"beach",
+"coast",
+"ocean",
+"waves",
+"sand",
+"aerial",
+"forest"
 ]
 },
 "broll:pixabay-7260": {

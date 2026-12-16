@@ -298,5 +298,28 @@
    "medieval woodcut print"
   ],
   "by": "gemini/gemini-3.6-flash"
+ },
+ "b3ef7888849a": {
+  "idea": "Germany: Every Border Change on a Map (600 BC – 1990) (1M \"Complete History of Germany on a Map\")",
+  "queries": [
+   "Berlin skyline",
+   "Neuschwanstein castle",
+   "Rhine River valley"
+  ],
+  "pictures": [
+   "historical German map",
+   "19th century Prussia map"
+  ],
+  "by": "groq/openai/gpt-oss-120b"
+ },
+ "f9b0b060c78b": {
+  "idea": "Vietnam in N Minutes: first-time travel guide, north to south (474K; e-visa rules from evisa.gov.vn)",
+  "queries": [
+   "Halong Bay",
+   "Hoi An lanterns",
+   "Saigon street market"
+  ],
+  "pictures": [],
+  "by": "groq/openai/gpt-oss-120b"
  }
 }
