@@ -1,11 +1,10 @@
 {
- "checked_at": "2026-12-14 21:00 UTC",
+ "checked_at": "2026-12-16 00:28 UTC",
  "working": [
   "gemini",
   "groq",
   "cloudflare",
-  "kilo",
-  "ovh"
+  "kilo"
  ],
  "providers": [
   {
@@ -20,9 +19,12 @@
    "commercial": true,
    "available": true,
    "ok": true,
-   "model": "gemini-3.6-flash",
-   "seconds": 6.9,
-   "errors": []
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 0.5,
+   "errors": [
+    "gemini-3.6-flash: HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
+    "gemini-3.8-flash: TimeoutError: The read operation timed out"
+   ]
   },
   {
    "id": "groq",
@@ -37,7 +39,7 @@
    "available": true,
    "ok": true,
    "model": "openai/gpt-oss-120b",
-   "seconds": 0.4,
+   "seconds": 0.5,
    "errors": []
   },
   {
@@ -94,7 +96,7 @@
    "available": true,
    "ok": true,
    "model": "@cf/openai/gpt-oss-120b",
-   "seconds": 2.5,
+   "seconds": 1.0,
    "errors": []
   },
   {
@@ -136,7 +138,7 @@
    "available": true,
    "ok": true,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "seconds": 3.8,
+   "seconds": 3.7,
    "errors": []
   },
   {
@@ -150,10 +152,14 @@
    "limits": "No signup. 2 requests/minute per IP per model.",
    "commercial": true,
    "available": true,
-   "ok": true,
-   "model": "Qwen3.5-397B-A17B",
-   "seconds": 6.7,
-   "errors": []
+   "ok": false,
+   "model": null,
+   "seconds": null,
+   "errors": [
+    "Qwen3.5-397B-A17B: HTTP 429: {\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"aa370f3e93729b131b0b861597fcb757\"\n}",
+    "gpt-oss-120b: HTTP 429: {\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"e09f1d3e96196548b4a36067fe13af0d\"\n}",
+    "Qwen2.5-VL-72B-Instruct: HTTP 429: {\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"a1529175f6a68a4fb7d6ac6d0eb65441\"\n}"
+   ]
   },
   {
    "id": "llm7",
@@ -170,7 +176,7 @@
    "model": null,
    "seconds": null,
    "errors": [
-    "gpt-oss:20b: HTTP 429: {\"error\":{\"message\":\"Your free token allowance has been reached. Please retry in 3600 seconds. To continue with pay-as-you-go, add funds to your accou"
+    "gpt-oss:20b: HTTP 429: {\"error\":{\"message\":\"Your free token allowance has been reached. Please retry in 63087 seconds. To continue with pay-as-you-go, add funds to your acco"
    ]
   }
  ],
