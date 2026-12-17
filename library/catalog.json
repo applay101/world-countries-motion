@@ -217,6 +217,23 @@
 "terracotta"
 ]
 },
+"broll:aic-16336": {
+"by": "cloudflare",
+"caption": "Medieval religious triptych painting with saints and Mary",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"religion",
+"triptych",
+"medieval",
+"art",
+"painting",
+"saints",
+"christianity",
+"germany"
+]
+},
 "broll:aic-16544": {
 "by": "gemini",
 "caption": "Impressionist oil painting of misty Thames river and London Parliament building",
@@ -267,6 +284,23 @@
 "greek",
 "roman",
 "artifact"
+]
+},
+"broll:aic-185222": {
+"by": "cloudflare",
+"caption": "Japanese ink wash scroll painting with calligraphy and figures",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"japan",
+"scroll",
+"ink",
+"calligraphy",
+"samurai",
+"art",
+"painting",
+"wash"
 ]
 },
 "broll:aic-18751": {
@@ -368,6 +402,23 @@
 "ocean"
 ]
 },
+"broll:aic-25332": {
+"by": "cloudflare",
+"caption": "Intricate carved ivory triptych with religious figures",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"ivory",
+"carving",
+"triptych",
+"sculpture",
+"religious",
+"medieval",
+"art",
+"detail"
+]
+},
 "broll:aic-27984": {
 "by": "gemini",
 "caption": "Oil painting of woman leaning on table looking at goldfish bowl",
@@ -451,6 +502,24 @@
 "artifact"
 ]
 },
+"broll:aic-42828": {
+"by": "gemini",
+"caption": "Vintage ink wash drawing of a duck flying carrying paper",
+"flags": [
+"pillarbox"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"illustration",
+"drawing",
+"duck",
+"bird",
+"sketch",
+"vintage art",
+"lithograph"
+]
+},
 "broll:aic-43771": {
 "by": "cloudflare",
 "caption": "Ornate gold and blue neoclassical palace interior with chandelier",
@@ -503,6 +572,24 @@
 "statue"
 ]
 },
+"broll:aic-48715": {
+"by": "gemini",
+"caption": "Medieval carved wooden reliquary bust of a crowned female figure",
+"flags": [
+"pillarbox"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"sculpture",
+"medieval",
+"wood carving",
+"reliquary",
+"bust",
+"statue",
+"crown"
+]
+},
 "broll:aic-495": {
 "by": "gemini",
 "caption": "Dutch oil painting of sailboats on calm water under cloudy sky",
@@ -517,6 +604,24 @@
 "sea",
 "ocean",
 "art"
+]
+},
+"broll:aic-59891": {
+"by": "gemini",
+"caption": "Renaissance oil painting of a young scholar by a window",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"renaissance",
+"portrait",
+"painting",
+"scholar",
+"oil painting",
+"artist",
+"history"
 ]
 },
 "broll:aic-61600": {
@@ -535,6 +640,42 @@
 "classical"
 ]
 },
+"broll:aic-68041": {
+"by": "cloudflare",
+"caption": "Monochrome ink painting of bamboo stalks, Japanese style",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"bamboo",
+"ink",
+"monochrome",
+"japan",
+"nature",
+"plant",
+"art",
+"painting"
+]
+},
+"broll:aic-75361": {
+"by": "cloudflare",
+"caption": "Ancient landscape handscroll painting with trees and mountains",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"landscape",
+"painting",
+"ancient",
+"nature",
+"trees",
+"mountains",
+"scroll",
+"art"
+]
+},
 "broll:aic-7896": {
 "by": "gemini",
 "caption": "Chinese export porcelain painted plate depicting landscape and figures, Qing dynasty",
@@ -550,6 +691,40 @@
 "ceramic dish",
 "qing dynasty",
 "asian art"
+]
+},
+"broll:aic-79505": {
+"by": "cloudflare",
+"caption": "Detailed ink painting of rocky mountains and small figures",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"mountains",
+"ink",
+"painting",
+"figures",
+"landscape",
+"art",
+"ancient",
+"scroll"
+]
+},
+"broll:aic-80072": {
+"by": "cloudflare",
+"caption": "Traditional Japanese ink wash landscape painting with misty mountains",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"japan",
+"landscape",
+"ink",
+"mountains",
+"mist",
+"zen",
+"art",
+"painting"
 ]
 },
 "broll:aic-90048": {
@@ -994,6 +1169,22 @@
 "architecture"
 ]
 },
+"broll:pixabay-13771": {
+"by": "gemini",
+"caption": "Aerial view of Algarve sandstone cliffs and beach, Portugal",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"algarve",
+"portugal",
+"cliffs",
+"coast",
+"beach",
+"ocean",
+"aerial"
+]
+},
 "broll:pixabay-13777": {
 "by": "gemini",
 "caption": "Sky lanterns floating in night sky during festival in Chiang Mai",
@@ -1155,6 +1346,22 @@
 "pedestrians",
 "europe",
 "city"
+]
+},
+"broll:pixabay-149736": {
+"by": "gemini",
+"caption": "Steep rocky coastal cliffs and turquoise ocean in Algarve, Portugal",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"algarve",
+"portugal",
+"cliff",
+"coastline",
+"ocean",
+"rocky",
+"shore"
 ]
 },
 "broll:pixabay-151765": {
@@ -1815,6 +2022,22 @@
 "landscape"
 ]
 },
+"broll:pixabay-201766": {
+"by": "gemini",
+"caption": "Stormy ocean swells rolling under gloomy gray sky in Japan",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"ocean",
+"waves",
+"storm",
+"rough sea",
+"surf",
+"japan",
+"pacific"
+]
+},
 "broll:pixabay-202368": {
 "by": "gemini",
 "caption": "London Eye illuminated at night behind trees with blue festive lights",
@@ -1866,6 +2089,22 @@
 "landscape",
 "summit",
 "dark"
+]
+},
+"broll:pixabay-202982": {
+"by": "gemini",
+"caption": "Snow-capped Mount Fuji rising above dark forested mountain ridges, Japan",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"mount fuji",
+"fujisan",
+"japan",
+"volcano",
+"mountain",
+"landscape",
+"dusk"
 ]
 },
 "broll:pixabay-203401": {
@@ -1931,6 +2170,21 @@
 "atmosphere",
 "horizon",
 "orbit"
+]
+},
+"broll:pixabay-205346": {
+"by": "gemini",
+"caption": "Steel truss bridge crossing wide river with Mount Fuji in background",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"mount fuji",
+"japan",
+"railway bridge",
+"truss bridge",
+"river",
+"volcano"
 ]
 },
 "broll:pixabay-206369": {
@@ -2474,6 +2728,22 @@
 "winter"
 ]
 },
+"broll:pixabay-230779": {
+"by": "gemini",
+"caption": "Top-down aerial view of sea stack and beach in Algarve, Portugal",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"algarve",
+"portugal",
+"aerial",
+"sea stack",
+"coastline",
+"ocean",
+"beach"
+]
+},
 "broll:pixabay-231906": {
 "by": "gemini",
 "caption": "Wide aerial shot of limestone karsts and boat in Halong Bay, Vietnam",
@@ -2550,6 +2820,22 @@
 "working"
 ]
 },
+"broll:pixabay-23258": {
+"by": "gemini",
+"caption": "Bustling pedestrian shopping street lined with neon signs in Seoul",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"seoul",
+"south korea",
+"myeongdong",
+"shopping street",
+"city",
+"crowd",
+"urban"
+]
+},
 "broll:pixabay-234930": {
 "by": "cloudflare",
 "caption": "Snow-capped mountain peak above a dense green forest",
@@ -2613,6 +2899,21 @@
 "city lights",
 "dark space",
 "globe"
+]
+},
+"broll:pixabay-240841": {
+"by": "gemini",
+"caption": "Red multi-tiered Chureito Pagoda amidst autumn foliage in Japan",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"chureito pagoda",
+"pagoda",
+"japan",
+"autumn",
+"shrine",
+"architecture"
 ]
 },
 "broll:pixabay-243075": {
@@ -3574,6 +3875,38 @@
 "dusk"
 ]
 },
+"broll:pixabay-344382": {
+"by": "gemini",
+"caption": "Aerial view of a sandy beach and turquoise ocean coastline",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aerial",
+"coastline",
+"beach",
+"ocean",
+"tropical",
+"seashore",
+"turquoise"
+]
+},
+"broll:pixabay-344384": {
+"by": "gemini",
+"caption": "Aerial view of a rocky arid peninsula surrounded by ocean waters",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aerial",
+"peninsula",
+"ocean",
+"rocky island",
+"coast",
+"cliffs",
+"geography"
+]
+},
 "broll:pixabay-34734": {
 "by": "kilo",
 "caption": "Colorful geometric museum building by water and road.",
@@ -3654,6 +3987,24 @@
 "mountains"
 ]
 },
+"broll:pixabay-3627": {
+"by": "gemini",
+"caption": "Low-angle view of pedestrians' feet and shoes walking on pavement",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"shoes",
+"walking",
+"pedestrians",
+"street",
+"crowd",
+"low angle",
+"feet"
+]
+},
 "broll:pixabay-363550": {
 "by": "kilo",
 "caption": "Turquoise river flowing through narrow green canyon with boat.",
@@ -3716,6 +4067,22 @@
 "stone fortress",
 "mountain ridge",
 "historical landmark"
+]
+},
+"broll:pixabay-367723": {
+"by": "gemini",
+"caption": "Rough white waves crashing against a rocky coastal slope",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"stormy",
+"ocean",
+"waves",
+"crashing waves",
+"rocky coast",
+"surf",
+"shore"
 ]
 },
 "broll:pixabay-36990": {
@@ -3812,6 +4179,22 @@
 "clouds",
 "nature",
 "moody"
+]
+},
+"broll:pixabay-4006": {
+"by": "gemini",
+"caption": "Gentle ocean waves washing onto sandy beach during golden sunset",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"sunset",
+"beach",
+"waves",
+"golden hour",
+"shore",
+"sand",
+"ocean"
 ]
 },
 "broll:pixabay-40763": {
@@ -4227,6 +4610,22 @@
 "bridge",
 "city lights",
 "usa"
+]
+},
+"broll:pixabay-7328": {
+"by": "gemini",
+"caption": "Top-down overhead view of snow-covered pine forest in winter",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"winter",
+"aerial",
+"forest",
+"snow",
+"pine trees",
+"overhead",
+"cold"
 ]
 },
 "broll:pixabay-76437": {
@@ -4887,6 +5286,22 @@
 "traditional clothing",
 "turkish illustration",
 "historical costume"
+]
+},
+"broll:wm-633d02d196": {
+"by": "cloudflare",
+"caption": "Vintage colorful map of 19th century Prussia, Europe",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"prussia",
+"map",
+"vintage",
+"history",
+"germany",
+"cartography",
+"antique"
 ]
 },
 "broll:wm-664109a528": {

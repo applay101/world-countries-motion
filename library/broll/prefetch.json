@@ -321,5 +321,26 @@
   ],
   "pictures": [],
   "by": "groq/openai/gpt-oss-120b"
+ },
+ "c4743f1572f5": {
+  "idea": "[tutorial] Portugal Digital Nomad Visa (D8): requirements and steps (vistos.mne.gov.pt, aima.gov.pt)",
+  "queries": [
+   "Algarve coast cliffs",
+   "Porto riverfront aerial"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.6-flash"
+ },
+ "2b670f062780": {
+  "idea": "Why Couldn't the Mongols Conquer Japan? (719K \"Why…\" short history format)",
+  "queries": [
+   "Mount Fuji landscape",
+   "Japan stormy ocean waves"
+  ],
+  "pictures": [
+   "Japanese samurai scroll painting",
+   "Mongol invasion handscroll art"
+  ],
+  "by": "gemini/gemini-3.6-flash"
  }
 }
