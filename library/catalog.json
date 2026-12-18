@@ -659,6 +659,21 @@
 "painting"
 ]
 },
+"broll:aic-70958": {
+"by": "cloudflare",
+"caption": "Black and white relief carving of religious figures",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"relief",
+"carving",
+"religious",
+"icon",
+"figures",
+"monochrome"
+]
+},
 "broll:aic-75361": {
 "by": "cloudflare",
 "caption": "Ancient landscape handscroll painting with trees and mountains",
@@ -725,6 +740,21 @@
 "zen",
 "art",
 "painting"
+]
+},
+"broll:aic-8991": {
+"by": "cloudflare",
+"caption": "Abstract expressionist painting with colorful shapes and lines",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"abstract",
+"painting",
+"art",
+"colorful",
+"expressionism",
+"canvas"
 ]
 },
 "broll:aic-90048": {
@@ -1055,6 +1085,24 @@
 "historic site"
 ]
 },
+"broll:pixabay-132802": {
+"by": "gemini",
+"caption": "Toronto skyline and CN Tower at sunrise in golden sunlight, Canada",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"toronto",
+"canada",
+"skyline",
+"cn tower",
+"cityscape",
+"sunrise",
+"buildings"
+]
+},
 "broll:pixabay-132920": {
 "by": "kilo",
 "caption": "Wide river under dramatic cloudy sky with city skyline.",
@@ -1136,6 +1184,21 @@
 "landmark",
 "architecture",
 "ancient"
+]
+},
+"broll:pixabay-135797": {
+"by": "cloudflare",
+"caption": "Aerial view of green golf course and coastal residential area",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aerial",
+"golf course",
+"suburbia",
+"coastline",
+"palm trees",
+"landscape"
 ]
 },
 "broll:pixabay-1366": {
@@ -1498,6 +1561,22 @@
 "dubai"
 ]
 },
+"broll:pixabay-160": {
+"by": "gemini",
+"caption": "View from propeller plane window over muddy river delta coastline",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"airplane",
+"window view",
+"propeller",
+"flight",
+"aerial",
+"coastline",
+"river delta"
+]
+},
 "broll:pixabay-161045": {
 "by": "gemini",
 "caption": "Top-down aerial view of sandy beach with colorful umbrellas and ocean",
@@ -1512,6 +1591,22 @@
 "sand",
 "umbrellas",
 "coast"
+]
+},
+"broll:pixabay-16375": {
+"by": "cloudflare",
+"caption": "Snow-capped mountain and pine forest reflecting in calm blue lake",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"canada",
+"mountains",
+"lake",
+"reflection",
+"pine forest",
+"nature",
+"wilderness"
 ]
 },
 "broll:pixabay-163969": {
@@ -1630,6 +1725,22 @@
 "mountain",
 "hiking",
 "landmark"
+]
+},
+"broll:pixabay-173137": {
+"by": "cloudflare",
+"caption": "City skyline under a vibrant orange and pink sunset sky",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"moscow",
+"russia",
+"skyline",
+"sunset",
+"cityscape",
+"skyscrapers",
+"urban"
 ]
 },
 "broll:pixabay-173522": {
@@ -1827,6 +1938,22 @@
 "coast"
 ]
 },
+"broll:pixabay-188778": {
+"by": "gemini",
+"caption": "Two people walking down snow-covered forest trail surrounded by trees",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"snow",
+"winter",
+"forest",
+"walking",
+"trees",
+"path",
+"winter forest"
+]
+},
 "broll:pixabay-1890": {
 "by": "gemini",
 "caption": "Top-down aerial shot of steep cliff rocks and green ocean",
@@ -1891,6 +2018,22 @@
 "europe",
 "fortress",
 "building"
+]
+},
+"broll:pixabay-192649": {
+"by": "gemini",
+"caption": "Aerial view of snow-covered coniferous forest under clear blue sky",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"snow",
+"winter",
+"forest",
+"aerial",
+"taiga",
+"trees",
+"landscape"
 ]
 },
 "broll:pixabay-19627": {
@@ -2153,6 +2296,40 @@
 "architecture",
 "high-rise",
 "city"
+]
+},
+"broll:pixabay-203872": {
+"by": "cloudflare",
+"caption": "Dark teal mountain lake reflecting jagged peaks at twilight",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"canada",
+"mountains",
+"lake",
+"reflection",
+"twilight",
+"dusk",
+"alpine"
+]
+},
+"broll:pixabay-204095": {
+"by": "cloudflare",
+"caption": "Golden sunset light over mountains reflecting in a calm lake",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"canada",
+"mountains",
+"lake",
+"reflection",
+"sunset",
+"golden hour",
+"alpine"
 ]
 },
 "broll:pixabay-204738": {
@@ -2980,6 +3157,22 @@
 "nature"
 ]
 },
+"broll:pixabay-253436": {
+"by": "cloudflare",
+"caption": "Coastal city nestled against mountains at sunset with ocean waves",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"cape town",
+"south africa",
+"mountains",
+"ocean",
+"coast",
+"aerial",
+"sunset"
+]
+},
 "broll:pixabay-25593": {
 "by": "cloudflare",
 "caption": "Aerial view of airport runway and green forest",
@@ -3372,6 +3565,22 @@
 "animals"
 ]
 },
+"broll:pixabay-291426": {
+"by": "cloudflare",
+"caption": "Colorful Saint Basil's Cathedral at dusk with construction cranes",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"moscow",
+"russia",
+"saint basil",
+"cathedral",
+"architecture",
+"domes",
+"orthodox"
+]
+},
 "broll:pixabay-292827": {
 "by": "cloudflare",
 "caption": "Turquoise alpine lake surrounded by rocky mountains and pine forests",
@@ -3691,6 +3900,38 @@
 "trees",
 "architecture",
 "pink"
+]
+},
+"broll:pixabay-327907": {
+"by": "gemini",
+"caption": "Aerial view of green residential trees and Toronto skyline, Canada",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"toronto",
+"canada",
+"aerial",
+"suburb",
+"trees",
+"skyline",
+"city"
+]
+},
+"broll:pixabay-328167": {
+"by": "gemini",
+"caption": "Bull moose with large antlers standing in brown winter brush",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"moose",
+"wildlife",
+"animal",
+"antlers",
+"nature",
+"winter",
+"siberia"
 ]
 },
 "broll:pixabay-3285": {
@@ -4308,6 +4549,38 @@
 "clouds"
 ]
 },
+"broll:pixabay-42825": {
+"by": "gemini",
+"caption": "Toronto skyline with CN Tower across water under cloudy sky, Canada",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"toronto",
+"canada",
+"skyline",
+"cn tower",
+"water",
+"cityscape",
+"lake ontario"
+]
+},
+"broll:pixabay-43252": {
+"by": "cloudflare",
+"caption": "Close up of colorful onion domes of Saint Basil's Cathedral",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"moscow",
+"russia",
+"saint basil",
+"cathedral",
+"onion domes",
+"architecture",
+"colorful"
+]
+},
 "broll:pixabay-44448": {
 "by": "gemini",
 "caption": "Cable-stayed bridge crossing sea strait with mountains, modern architecture",
@@ -4373,6 +4646,22 @@
 "snow",
 "sky",
 "peaks"
+]
+},
+"broll:pixabay-47905": {
+"by": "gemini",
+"caption": "Wind turbines emerging above thick white clouds, aerial view, modern",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"wind turbine",
+"wind farm",
+"fog",
+"clouds",
+"aerial",
+"renewable energy",
+"green energy"
 ]
 },
 "broll:pixabay-48881": {
@@ -4560,6 +4849,22 @@
 "urban landscape",
 "cypress trees",
 "european city"
+]
+},
+"broll:pixabay-6522": {
+"by": "cloudflare",
+"caption": "White clouds and blue sky viewed from an airplane wing",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"clouds",
+"airplane",
+"sky",
+"flight",
+"aerial",
+"wing",
+"blue"
 ]
 },
 "broll:pixabay-68343": {
@@ -4856,6 +5161,23 @@
 "valley",
 "hills",
 "landscape"
+]
+},
+"broll:pixabay-995": {
+"by": "cloudflare",
+"caption": "View of white clouds through an airplane window",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"clouds",
+"airplane",
+"window",
+"flight",
+"aerial",
+"sky"
 ]
 },
 "broll:pixabay-99704": {

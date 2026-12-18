@@ -342,5 +342,28 @@
    "Mongol invasion handscroll art"
   ],
   "by": "gemini/gemini-3.6-flash"
+ },
+ "8e9ae6f12ebc": {
+  "idea": "HISTORY: The ENTIRE History of Russia in 12 Minutes (1.26M \"1500 Years of Russian History\"; neutral, stops before curren",
+  "queries": [
+   "Moscow Saint Basil cathedral",
+   "Siberian winter forest snow",
+   "Saint Petersburg aerial skyline"
+  ],
+  "pictures": [
+   "Russian orthodox icon painting",
+   "Russian empire vintage map"
+  ],
+  "by": "gemini/gemini-3.6-flash"
+ },
+ "4e6e61855f82": {
+  "idea": "[tutorial] Canada eTA: who needs it and how to apply (canada.ca)",
+  "queries": [
+   "Toronto skyline CN tower",
+   "Canada mountain lake reflection",
+   "airplane window view clouds"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.6-flash"
  }
 }
