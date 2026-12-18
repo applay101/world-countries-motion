@@ -1,11 +1,10 @@
 {
- "checked_at": "2026-12-17 11:01 UTC",
+ "checked_at": "2026-12-18 10:39 UTC",
  "working": [
   "gemini",
   "groq",
   "cloudflare",
-  "kilo",
-  "ovh"
+  "kilo"
  ],
  "providers": [
   {
@@ -20,9 +19,12 @@
    "commercial": true,
    "available": true,
    "ok": true,
-   "model": "gemini-3.6-flash",
-   "seconds": 35.3,
-   "errors": []
+   "model": "gemini-3.5-flash-lite",
+   "seconds": 3.5,
+   "errors": [
+    "gemini-3.6-flash: TimeoutError: The read operation timed out",
+    "gemini-3.8-flash: TimeoutError: The read operation timed out"
+   ]
   },
   {
    "id": "groq",
@@ -37,7 +39,7 @@
    "available": true,
    "ok": true,
    "model": "openai/gpt-oss-120b",
-   "seconds": 0.5,
+   "seconds": 0.4,
    "errors": []
   },
   {
@@ -136,7 +138,7 @@
    "available": true,
    "ok": true,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "seconds": 5.0,
+   "seconds": 1.5,
    "errors": []
   },
   {
@@ -150,12 +152,13 @@
    "limits": "No signup. 2 requests/minute per IP per model.",
    "commercial": true,
    "available": true,
-   "ok": true,
-   "model": "Qwen2.5-VL-72B-Instruct",
-   "seconds": 0.9,
+   "ok": false,
+   "model": null,
+   "seconds": null,
    "errors": [
-    "Qwen3.5-397B-A17B: cut off by max_tokens (reasoning used them up)",
-    "gpt-oss-120b: HTTP 429: {\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"e7c74f737338733c063ef53898512262\"\n}"
+    "Qwen3.5-397B-A17B: HTTP 429: {\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"e39e5e102e833735e65dcb1516c7e649\"\n}",
+    "gpt-oss-120b: HTTP 429: {\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"7b185079d2615a389ce7cd513386510a\"\n}",
+    "Qwen2.5-VL-72B-Instruct: HTTP 429: {\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"b5d4fc6f49edb86fd0d63867cac88f17\"\n}"
    ]
   },
   {
@@ -183,7 +186,7 @@
    {
     "name": "Inpherio",
     "url": "https://inpherio.co.uk/register",
-    "about": "Permanent free tier, no credit card: any account with a verified email can call the models marked Free*, up to 100 free calls a day across them. A UK marketplace where independent hosts serve open mod"
+    "about": "Permanent free tier, no credit card: an account with a verified email and two-factor sign-in (2FA) can call the models marked Free*, up to 25 free calls a day across them. A UK marketplace where indep"
    },
    {
     "name": "Vaaya",
