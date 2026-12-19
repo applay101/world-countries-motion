@@ -86,6 +86,23 @@
 "art"
 ]
 },
+"broll:aic-126436": {
+"by": "cloudflare",
+"caption": "Ancient Roman mosaic of a person and spotted animal",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"mosaic",
+"roman",
+"ancient",
+"art",
+"archaeology",
+"history",
+"artifact",
+"pattern"
+]
+},
 "broll:aic-14691": {
 "by": "gemini",
 "caption": "Medieval illuminated manuscript initial showing figures around a table",
@@ -284,6 +301,25 @@
 "greek",
 "roman",
 "artifact"
+]
+},
+"broll:aic-184325": {
+"by": "gemini",
+"caption": "Ancient Roman millefiori mosaic glass bowl with colorful swirled patterns",
+"flags": [
+"pillarbox",
+"blurry"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"roman glass",
+"millefiori",
+"ancient glass",
+"mosaic bowl",
+"roman artifact",
+"archaeology",
+"glassware"
 ]
 },
 "broll:aic-185222": {
@@ -808,6 +844,25 @@
 "solidus"
 ]
 },
+"broll:aic-9978": {
+"by": "gemini",
+"caption": "Obverse and reverse of an ancient Roman silver denarius coin",
+"flags": [
+"letterbox",
+"empty space"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"roman coin",
+"denarius",
+"ancient numismatics",
+"silver coin",
+"roman republic",
+"currency",
+"antiquity"
+]
+},
 "broll:nasa-GSFC_20150721_Aerosols_m11899_Snow_Darkening_Effect": {
 "by": "cloudflare",
 "caption": "Earth's horizon with white clouds against black space",
@@ -1248,6 +1303,22 @@
 "aerial"
 ]
 },
+"broll:pixabay-13772": {
+"by": "gemini",
+"caption": "Aerial view of surfers paddling in deep blue ocean waves",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"ocean",
+"waves",
+"surfers",
+"surfing",
+"aerial",
+"sea",
+"water"
+]
+},
 "broll:pixabay-13777": {
 "by": "gemini",
 "caption": "Sky lanterns floating in night sky during festival in Chiang Mai",
@@ -1409,6 +1480,23 @@
 "pedestrians",
 "europe",
 "city"
+]
+},
+"broll:pixabay-149700": {
+"by": "cloudflare",
+"caption": "Ancient Roman stone aqueduct in a green field",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"aqueduct",
+"roman",
+"ruins",
+"ancient",
+"italy",
+"architecture",
+"stone",
+"landscape"
 ]
 },
 "broll:pixabay-149736": {
@@ -1577,6 +1665,22 @@
 "river delta"
 ]
 },
+"broll:pixabay-160767": {
+"by": "gemini",
+"caption": "Top down aerial view of turquoise sea waves foaming against rocks",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"seafoam",
+"ocean",
+"waves",
+"turquoise",
+"aerial",
+"top down",
+"coast"
+]
+},
 "broll:pixabay-161045": {
 "by": "gemini",
 "caption": "Top-down aerial view of sandy beach with colorful umbrellas and ocean",
@@ -1712,6 +1816,21 @@
 "drone"
 ]
 },
+"broll:pixabay-172469": {
+"by": "gemini",
+"caption": "Ancient Roman marble columns standing among stone ruins under clear sky",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"roman ruins",
+"columns",
+"ancient rome",
+"archaeology",
+"antiquity",
+"architecture"
+]
+},
 "broll:pixabay-172545": {
 "by": "kilo",
 "caption": "Great Wall watchtower on green mountain ridge under blue sky.",
@@ -1838,6 +1957,25 @@
 "ocean",
 "fishing",
 "green net"
+]
+},
+"broll:pixabay-18241": {
+"by": "cloudflare",
+"caption": "Hazy aerial view of Tokyo skyscrapers in Japan",
+"flags": [
+"hazy"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"tokyo",
+"skyline",
+"cityscape",
+"skyscrapers",
+"japan",
+"urban",
+"haze",
+"fog"
 ]
 },
 "broll:pixabay-18392": {
@@ -2743,6 +2881,25 @@
 "sunset"
 ]
 },
+"broll:pixabay-225661": {
+"by": "cloudflare",
+"caption": "Night view of city skyline with colorful fireworks",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"fireworks",
+"night",
+"city",
+"skyline",
+"celebration",
+"lights",
+"urban",
+"cityscape"
+]
+},
 "broll:pixabay-22608": {
 "by": "gemini",
 "caption": "Modern cable-stayed bridge over river at sunset, Portland USA",
@@ -3093,6 +3250,23 @@
 "architecture"
 ]
 },
+"broll:pixabay-241395": {
+"by": "cloudflare",
+"caption": "Aerial view of Tokyo Tower and city skyline at dusk",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"tokyo",
+"tower",
+"japan",
+"skyline",
+"cityscape",
+"landmark",
+"urban",
+"dusk"
+]
+},
 "broll:pixabay-243075": {
 "by": "gemini",
 "caption": "Tokyo Skytree and dense cityscape at dramatic sunset Japan",
@@ -3318,6 +3492,23 @@
 "wall"
 ]
 },
+"broll:pixabay-268542": {
+"by": "cloudflare",
+"caption": "Coastal stone ruins and buildings by the sea",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"ruins",
+"coast",
+"sea",
+"ocean",
+"architecture",
+"mediterranean",
+"historical",
+"shoreline"
+]
+},
 "broll:pixabay-27025": {
 "by": "gemini",
 "caption": "London Eye Ferris wheel along River Thames under overcast sky, London",
@@ -3398,6 +3589,23 @@
 "skyline"
 ]
 },
+"broll:pixabay-272520": {
+"by": "cloudflare",
+"caption": "Aerial view of the illuminated Colosseum in Rome at dusk",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"colosseum",
+"rome",
+"italy",
+"amphitheater",
+"ancient",
+"landmark",
+"aerial",
+"dusk"
+]
+},
 "broll:pixabay-274733": {
 "by": "gemini",
 "caption": "Aerial drone shot of turquoise waves breaking on tropical coastline beach",
@@ -3462,6 +3670,23 @@
 "clouds",
 "sunrise",
 "mist"
+]
+},
+"broll:pixabay-281603": {
+"by": "cloudflare",
+"caption": "Ancient stone aqueduct bridge over a river in forest",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aqueduct",
+"bridge",
+"river",
+"forest",
+"ancient",
+"ruins",
+"landscape",
+"stone"
 ]
 },
 "broll:pixabay-2849": {
@@ -3712,6 +3937,24 @@
 "jetliner"
 ]
 },
+"broll:pixabay-29806": {
+"by": "gemini",
+"caption": "Silhouettes of travelers inside airport terminal looking out onto tarmac",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"airport",
+"terminal",
+"silhouette",
+"travelers",
+"tarmac",
+"travel",
+"aviation"
+]
+},
 "broll:pixabay-29994": {
 "by": "kilo",
 "caption": "Golden Buddha statue head against blue sky and trees.",
@@ -3774,6 +4017,24 @@
 "turquoise",
 "island",
 "luxury"
+]
+},
+"broll:pixabay-30870": {
+"by": "gemini",
+"caption": "Backlit travelers walking with luggage inside modern airport terminal",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"airport",
+"travelers",
+"luggage",
+"terminal",
+"backlit",
+"walking",
+"transit"
 ]
 },
 "broll:pixabay-31377": {
@@ -4193,6 +4454,25 @@
 "landscape",
 "mongolia",
 "clouds"
+]
+},
+"broll:pixabay-3586": {
+"by": "gemini",
+"caption": "Airplanes parked on wet airport tarmac during heavy fog and rain",
+"flags": [
+"overexposed",
+"low contrast"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"airplanes",
+"tarmac",
+"runway",
+"rain",
+"fog",
+"airport",
+"aviation"
 ]
 },
 "broll:pixabay-3593": {
@@ -4775,6 +5055,22 @@
 "stars"
 ]
 },
+"broll:pixabay-56459": {
+"by": "gemini",
+"caption": "Ancient ruins of Roman Forum with Temple of Saturn in Rome",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"roman forum",
+"temple of saturn",
+"rome",
+"italy",
+"ancient rome",
+"ruins",
+"archaeology"
+]
+},
 "broll:pixabay-56792": {
 "by": "kilo",
 "caption": "Stone castle courtyard with many brick chimneys.",
@@ -4963,6 +5259,24 @@
 "aerial",
 "gliding",
 "ocean"
+]
+},
+"broll:pixabay-7733": {
+"by": "gemini",
+"caption": "Panoramic landscape view over ancient Roman Forum towards the Colosseum",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"roman forum",
+"colosseum",
+"rome",
+"italy",
+"panoramic",
+"ruins",
+"ancient history"
 ]
 },
 "broll:pixabay-78557": {
@@ -5373,6 +5687,25 @@
 "history"
 ]
 },
+"broll:wm-3e2a6ee7dd": {
+"by": "gemini",
+"caption": "Ancient Roman mosaic portrait of a bearded man flanked by birds",
+"flags": [
+"pillarbox",
+"blurry",
+"low-res"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"roman mosaic",
+"ancient rome",
+"mosaic portrait",
+"antiquity",
+"archaeology",
+"tesserae"
+]
+},
 "broll:wm-3fc3e5e303": {
 "by": "gemini",
 "caption": "Vintage illustrated map of Cape Cod Massachusetts in blue and cream",
@@ -5654,6 +5987,25 @@
 "history",
 "europe",
 "mediterranean"
+]
+},
+"broll:wm-766cf084de": {
+"by": "gemini",
+"caption": "Ancient Roman wall fresco detail showing yellow, red, and black panels",
+"flags": [
+"pillarbox",
+"blurry",
+"low-res"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"roman fresco",
+"pompeii",
+"wall painting",
+"ancient rome",
+"herculaneum",
+"roman art"
 ]
 },
 "broll:wm-76ca5b54f1": {
@@ -5999,6 +6351,24 @@
 "painting",
 "maritime",
 "boat"
+]
+},
+"broll:wm-d4ef424b93": {
+"by": "gemini",
+"caption": "Ancient Roman fresco depicting a bridal scene with draped classical figures",
+"flags": [
+"letterbox",
+"blurry"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"aldobrandini wedding",
+"roman fresco",
+"wall painting",
+"ancient rome",
+"classical art",
+"roman antiquity"
 ]
 },
 "broll:wm-dd3cfb27c1": {

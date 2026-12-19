@@ -365,5 +365,27 @@
   ],
   "pictures": [],
   "by": "gemini/gemini-3.6-flash"
+ },
+ "23476c939bb9": {
+  "idea": "[tutorial] Japan: how to use Visit Japan Web and the new entry rules (official vjw-lp.digital.go.jp / mofa.go.jp)",
+  "queries": [
+   "Tokyo skyline aerial",
+   "Haneda airport terminal"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.6-flash"
+ },
+ "134b2090e152": {
+  "idea": "POV: You live in ancient Rome for a day (street + crowd scenes, history facts)",
+  "queries": [
+   "Rome Colosseum drone",
+   "Roman forum ruins",
+   "ancient aqueduct landscape"
+  ],
+  "pictures": [
+   "Roman mosaic portrait",
+   "ancient Roman fresco"
+  ],
+  "by": "gemini/gemini-3.6-flash"
  }
 }
