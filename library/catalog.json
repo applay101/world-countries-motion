@@ -1356,6 +1356,26 @@
 "view"
 ]
 },
+"broll:pixabay-138613": {
+"by": "gemini",
+"caption": "Wide panoramic view of residential city skyline behind green tree canopy",
+"flags": [
+"blurry",
+"dark"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"skyline",
+"city",
+"urban",
+"trees",
+"park",
+"buildings",
+"madrid",
+"horizon"
+]
+},
 "broll:pixabay-141044": {
 "by": "gemini",
 "caption": "Aerial view of busy shipping container port with cranes and cargo ships",
@@ -2043,6 +2063,23 @@
 "woodland"
 ]
 },
+"broll:pixabay-186115": {
+"by": "gemini",
+"caption": "Top-down aerial view of white ocean foam breaking on golden sand",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"waves",
+"foam",
+"sand",
+"beach",
+"aerial",
+"ocean",
+"shoreline",
+"coast"
+]
+},
 "broll:pixabay-187401": {
 "by": "gemini",
 "caption": "High angle aerial view of Santa Justa Lift in Lisbon, Portugal",
@@ -2174,6 +2211,25 @@
 "landscape"
 ]
 },
+"broll:pixabay-19368": {
+"by": "gemini",
+"caption": "Aerial view of crashing turquoise waves against dark rocky coast, Spain",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"coast",
+"ocean",
+"cliffs",
+"waves",
+"sea",
+"rocky",
+"lighthouse",
+"aerial"
+]
+},
 "broll:pixabay-19627": {
 "by": "kilo",
 "caption": "Night city skyline with illuminated skyscrapers and busy highway.",
@@ -2204,6 +2260,23 @@
 "cityscape",
 "lights",
 "urban"
+]
+},
+"broll:pixabay-198064": {
+"by": "gemini",
+"caption": "Aerial cityscape view of modern skyscrapers rising above urban rooftops, Madrid",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"madrid",
+"cityscape",
+"skyscrapers",
+"skyline",
+"urban",
+"buildings",
+"architecture",
+"spain"
 ]
 },
 "broll:pixabay-198475": {
@@ -2745,6 +2818,23 @@
 "creek",
 "nature",
 "cascade"
+]
+},
+"broll:pixabay-217381": {
+"by": "gemini",
+"caption": "Spanish flag waving on pole with Madrid city buildings in background",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"spain",
+"flag",
+"spanish flag",
+"madrid",
+"cityscape",
+"banner",
+"national",
+"aerial"
 ]
 },
 "broll:pixabay-218213": {
@@ -4506,6 +4596,23 @@
 "aerial",
 "winter",
 "mountains"
+]
+},
+"broll:pixabay-361729": {
+"by": "gemini",
+"caption": "Aerial landscape of white chalk coastal cliffs along blue ocean water",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"cliffs",
+"coast",
+"coastline",
+"ocean",
+"sea",
+"aerial",
+"shore",
+"landscape"
 ]
 },
 "broll:pixabay-3627": {

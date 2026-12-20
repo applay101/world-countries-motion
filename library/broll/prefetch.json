@@ -387,5 +387,22 @@
    "ancient Roman fresco"
   ],
   "by": "gemini/gemini-3.6-flash"
+ },
+ "bf966f9cbc2c": {
+  "idea": "How old is every country? (world ranking, map timelapse)",
+  "queries": [],
+  "pictures": [
+   "antique world map"
+  ],
+  "by": "gemini/gemini-3.6-flash"
+ },
+ "b57553e48fad": {
+  "idea": "[tutorial] Spain: how to get an NIE number as a foreigner",
+  "queries": [
+   "Madrid city skyline",
+   "Barcelona coast aerial"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.6-flash"
  }
 }
