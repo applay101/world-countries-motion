@@ -5,7 +5,7 @@
   "version": "v4.0.550",
   "date": "2026-12-14",
   "url": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.550",
-  "new": true,
+  "new": false,
   "first_seen": false
  },
  {
@@ -29,10 +29,10 @@
  {
   "repo": "mrdoob/three.js",
   "label": "Three.js (3D)",
-  "version": "r187",
-  "date": "2026-10-30",
-  "url": "https://github.com/mrdoob/three.js/releases/tag/r187",
-  "new": false,
+  "version": "r188",
+  "date": "2026-12-21",
+  "url": "https://github.com/mrdoob/three.js/releases/tag/r188",
+  "new": true,
   "first_seen": false
  },
  {
@@ -56,9 +56,9 @@
  {
   "repo": "WyattBlue/auto-editor",
   "label": "auto-editor (silence trimming)",
-  "version": "31.12.0",
-  "date": "2026-12-07",
-  "url": "https://github.com/WyattBlue/auto-editor/releases/tag/31.12.0",
+  "version": "31.13.0",
+  "date": "2026-12-19",
+  "url": "https://github.com/WyattBlue/auto-editor/releases/tag/31.13.0",
   "new": true,
   "first_seen": false
  },
@@ -74,9 +74,9 @@
  {
   "repo": "danielgatis/rembg",
   "label": "rembg (sticker cut-out)",
-  "version": "v2.0.92",
-  "date": "2026-12-11",
-  "url": "https://github.com/danielgatis/rembg/releases/tag/v2.0.92",
+  "version": "v2.0.94",
+  "date": "2026-12-18",
+  "url": "https://github.com/danielgatis/rembg/releases/tag/v2.0.94",
   "new": true,
   "first_seen": false
  },
@@ -110,18 +110,18 @@
  {
   "repo": "pollinations/pollinations",
   "label": "Pollinations (free image/video API)",
-  "version": "dccace8",
-  "date": "2026-12-14",
-  "url": "https://github.com/pollinations/pollinations/commit/dccace8fb31b2b7e9aae793cc4a7385e0605b05d",
+  "version": "8390c77",
+  "date": "2026-12-21",
+  "url": "https://github.com/pollinations/pollinations/commit/8390c778bfccbaecc08c7b8e0173ec8ff3eeccdd",
   "new": true,
   "first_seen": false
  },
  {
   "repo": "mnfst/awesome-free-llm-apis",
   "label": "Awesome Free LLM APIs (free model list)",
-  "version": "a398da5",
-  "date": "2026-12-14",
-  "url": "https://github.com/mnfst/awesome-free-llm-apis/commit/a398da55c0583f697c05fab4b0afc67d717a8d6d",
+  "version": "bf201c5",
+  "date": "2026-12-18",
+  "url": "https://github.com/mnfst/awesome-free-llm-apis/commit/bf201c51ade2300107bc46f136bb68386a585a26",
   "new": true,
   "first_seen": false
  }
