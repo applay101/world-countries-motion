@@ -404,5 +404,25 @@
   ],
   "pictures": [],
   "by": "gemini/gemini-3.6-flash"
+ },
+ "1a6b30bbc2c5": {
+  "idea": "[tutorial] Spain Digital Nomad Visa: requirements and how to apply",
+  "queries": [
+   "Barcelona skyline",
+   "Madrid cityscape",
+   "Spanish coastline"
+  ],
+  "pictures": [],
+  "by": "groq/openai/gpt-oss-120b"
+ },
+ "cb52e96264b3": {
+  "idea": "[tutorial] Spain non-lucrative residence visa: requirements and steps",
+  "queries": [
+   "Alhambra palace exterior",
+   "Seville historic center",
+   "Costa del Sol beach"
+  ],
+  "pictures": [],
+  "by": "groq/openai/gpt-oss-120b"
  }
 }

@@ -1685,6 +1685,21 @@
 "river delta"
 ]
 },
+"broll:pixabay-160701": {
+"by": "cloudflare",
+"caption": "Wide aerial view of a city skyline under blue sky",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"cityscape",
+"aerial",
+"city",
+"skyline",
+"urban",
+"buildings"
+]
+},
 "broll:pixabay-160767": {
 "by": "gemini",
 "caption": "Top down aerial view of turquoise sea waves foaming against rocks",
@@ -3374,6 +3389,38 @@
 "twilight"
 ]
 },
+"broll:pixabay-24460": {
+"by": "cloudflare",
+"caption": "Turkish and Spanish flags flying near mountains and sea",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"flags",
+"turkey",
+"spain",
+"mountain",
+"sea",
+"coast",
+"ocean"
+]
+},
+"broll:pixabay-24462": {
+"by": "groq",
+"caption": "Wooden pier with Spanish flags, rocky coast, blue sea",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"spain",
+"coast",
+"pier",
+"flag",
+"sea",
+"mediterranean",
+"harbor"
+]
+},
 "broll:pixabay-245673": {
 "by": "kilo",
 "caption": "Sloth hanging from tree branch surrounded by green leaves.",
@@ -3630,6 +3677,21 @@
 "peak",
 "snow",
 "summit"
+]
+},
+"broll:pixabay-272166": {
+"by": "cloudflare",
+"caption": "Aerial view of city buildings and a historic tower",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aerial",
+"city",
+"architecture",
+"tower",
+"urban",
+"cityscape"
 ]
 },
 "broll:pixabay-272513": {
@@ -4159,6 +4221,38 @@
 "urban"
 ]
 },
+"broll:pixabay-31510": {
+"by": "cloudflare",
+"caption": "People walking on a wide pedestrian city street",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"street",
+"pedestrians",
+"walking",
+"city",
+"urban",
+"people",
+"trees"
+]
+},
+"broll:pixabay-31949": {
+"by": "cloudflare",
+"caption": "Grand classical buildings on a city street in Madrid, Spain",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"madrid",
+"spain",
+"architecture",
+"cityscape",
+"street",
+"urban",
+"buildings"
+]
+},
 "broll:pixabay-31956": {
 "by": "kilo",
 "caption": "City skyline with tall spire at sunset.",
@@ -4546,6 +4640,40 @@
 "clouds"
 ]
 },
+"broll:pixabay-3514": {
+"by": "cloudflare",
+"caption": "Blurry close up of a blue city bus",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 1,
+"tags": [
+"bus",
+"vehicle",
+"blue",
+"blurry",
+"transport",
+"city"
+]
+},
+"broll:pixabay-3517": {
+"by": "cloudflare",
+"caption": "Abstract blurry dark image with light streaks",
+"flags": [
+"blurry",
+"dark"
+],
+"kind": "broll",
+"quality": 1,
+"tags": [
+"abstract",
+"blurry",
+"dark",
+"light",
+"motion"
+]
+},
 "broll:pixabay-3586": {
 "by": "gemini",
 "caption": "Airplanes parked on wet airport tarmac during heavy fog and rain",
@@ -4761,6 +4889,22 @@
 "landscape",
 "scenic",
 "valley"
+]
+},
+"broll:pixabay-376527": {
+"by": "groq",
+"caption": "Aerial view of white coastal city, pine trees, blue sea",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"spain",
+"coastal city",
+"aerial",
+"mediterranean",
+"architecture",
+"sea",
+"landscape"
 ]
 },
 "broll:pixabay-37663": {
@@ -5016,6 +5160,23 @@
 "heraldry",
 "sculpture",
 "medieval"
+]
+},
+"broll:pixabay-46568": {
+"by": "cloudflare",
+"caption": "Turquoise sea and rocky coastline with green hills, Spain",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"beach",
+"ocean",
+"coast",
+"mediterranean",
+"turquoise",
+"rocks",
+"nature",
+"spain"
 ]
 },
 "broll:pixabay-46936": {
