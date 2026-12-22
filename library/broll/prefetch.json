@@ -424,5 +424,24 @@
   ],
   "pictures": [],
   "by": "groq/openai/gpt-oss-120b"
+ },
+ "390685eabda0": {
+  "idea": "[tutorial] Spain: how to register on the padrón (empadronamiento)",
+  "queries": [
+   "Barcelona beach promenade",
+   "Granada Alhambra exterior"
+  ],
+  "pictures": [],
+  "by": "groq/openai/gpt-oss-120b"
+ },
+ "c87ce37679b5": {
+  "idea": "Why do most Canadians live close to the US border? (\"why\" format, map-heavy)",
+  "queries": [
+   "Toronto skyline view",
+   "Niagara Falls Canada",
+   "Canadian Rockies panorama"
+  ],
+  "pictures": [],
+  "by": "groq/openai/gpt-oss-120b"
  }
 }

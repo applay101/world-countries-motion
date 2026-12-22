@@ -993,6 +993,42 @@
 "sunrise"
 ]
 },
+"broll:pixabay-107453": {
+"by": "gemini",
+"caption": "Wide twilight view of Placa d Espanya from Montjuic, Spain",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"barcelona",
+"spain",
+"placa despanya",
+"montjuic",
+"cityscape",
+"dusk",
+"twilight"
+]
+},
+"broll:pixabay-107461": {
+"by": "gemini",
+"caption": "Gaudi modernist tower framed by green foliage overlooking city skyline, Spain",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"barcelona",
+"park guell",
+"gaudi",
+"spain",
+"tower",
+"architecture",
+"cityscape"
+]
+},
 "broll:pixabay-10784": {
 "by": "cloudflare",
 "caption": "Aerial view of turquoise cove beach with cliffs and swimmers",
@@ -1045,6 +1081,22 @@
 "cityscape"
 ]
 },
+"broll:pixabay-111204": {
+"by": "gemini",
+"caption": "Dubai city skyline at sunset with Burj Khalifa, orange sky, UAE",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"dubai",
+"skyline",
+"burj khalifa",
+"sunset",
+"city",
+"skyscrapers",
+"middle east"
+]
+},
 "broll:pixabay-11186": {
 "by": "gemini",
 "caption": "Glowing vintage oil lantern hanging in front of stacked firewood",
@@ -1059,6 +1111,24 @@
 "vintage",
 "rustic",
 "cozy"
+]
+},
+"broll:pixabay-112021": {
+"by": "gemini",
+"caption": "Water rushing down rocky mountain waterfall stream in natural canyon",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"waterfall",
+"stream",
+"cascade",
+"rocks",
+"nature",
+"water",
+"river"
 ]
 },
 "broll:pixabay-114600": {
@@ -1108,6 +1178,23 @@
 "water",
 "landscape",
 "nature"
+]
+},
+"broll:pixabay-126864": {
+"by": "gemini",
+"caption": "View of city landscape framed by Moorish arched window, Granada Spain",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"alhambra",
+"granada",
+"arch",
+"moorish",
+"spain",
+"window",
+"view",
+"architecture"
 ]
 },
 "broll:pixabay-127761": {
@@ -1454,6 +1541,22 @@
 "riverfront"
 ]
 },
+"broll:pixabay-146627": {
+"by": "gemini",
+"caption": "Man walking through pine forest path, green and brown tones",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"hiker",
+"forest",
+"walking",
+"woods",
+"nature",
+"trekking",
+"outdoor"
+]
+},
 "broll:pixabay-148042": {
 "by": "gemini",
 "caption": "Aerial view of dense lush green rainforest covered mountains",
@@ -1748,6 +1851,23 @@
 "wilderness"
 ]
 },
+"broll:pixabay-16377": {
+"by": "gemini",
+"caption": "Snow-capped mountain peaks reflecting in clear lake water, Canada",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"mountains",
+"rockies",
+"lake",
+"reflection",
+"canada",
+"snow",
+"nature",
+"landscape"
+]
+},
 "broll:pixabay-163969": {
 "by": "gemini",
 "caption": "Aerial view of Monument to the Discoveries on Lisbon waterfront, Portugal",
@@ -1851,6 +1971,24 @@
 "drone"
 ]
 },
+"broll:pixabay-16995": {
+"by": "gemini",
+"caption": "Aerial view of broad city avenue with buildings and trees, Barcelona Spain",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"barcelona",
+"spain",
+"cityscape",
+"aerial",
+"avenue",
+"street",
+"urban"
+]
+},
 "broll:pixabay-172469": {
 "by": "gemini",
 "caption": "Ancient Roman marble columns standing among stone ruins under clear sky",
@@ -1943,6 +2081,22 @@
 "sea",
 "water",
 "aerial"
+]
+},
+"broll:pixabay-179092": {
+"by": "gemini",
+"caption": "Niagara Falls at sunset with colorful purple sky, Canada",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"niagara falls",
+"sunset",
+"waterfall",
+"purple sky",
+"dusk",
+"canada",
+"river"
 ]
 },
 "broll:pixabay-179221": {
@@ -2126,6 +2280,22 @@
 "cliff",
 "elevator",
 "coast"
+]
+},
+"broll:pixabay-188112": {
+"by": "gemini",
+"caption": "Wooden lifeguard tower standing on sandy beach at sunset, Spain",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"beach",
+"lifeguard tower",
+"coast",
+"sand",
+"ocean",
+"sunset",
+"spain"
 ]
 },
 "broll:pixabay-188778": {
@@ -2655,6 +2825,22 @@
 "scenic view"
 ]
 },
+"broll:pixabay-208947": {
+"by": "gemini",
+"caption": "Red Whirlpool Aero Car cable car over turquoise water, Canada",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"cable car",
+"aero car",
+"whirlpool",
+"niagara",
+"river",
+"tourist",
+"transport"
+]
+},
 "broll:pixabay-209489": {
 "by": "kilo",
 "caption": "Green mountain slope leading to rocky peak under clouds.",
@@ -2970,6 +3156,23 @@
 "coast"
 ]
 },
+"broll:pixabay-22512": {
+"by": "gemini",
+"caption": "Aerial view of sharp rocky mountain peak with snow patches",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"mountain",
+"peak",
+"summit",
+"rockies",
+"snow",
+"aerial",
+"alpine",
+"ridge"
+]
+},
 "broll:pixabay-22544": {
 "by": "gemini",
 "caption": "Aerial view of coastal highway bridge leading toward city skyline at sunset",
@@ -3243,6 +3446,24 @@
 "nature"
 ]
 },
+"broll:pixabay-232185": {
+"by": "gemini",
+"caption": "High cliff wall and rock formations with green foliage at sunset",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"cliffs",
+"rock formation",
+"canyon",
+"gorge",
+"nature",
+"landscape",
+"sunset"
+]
+},
 "broll:pixabay-232538": {
 "by": "gemini",
 "caption": "Close-up of female hands typing on white computer keyboard",
@@ -3272,6 +3493,24 @@
 "shopping street",
 "city",
 "crowd",
+"urban"
+]
+},
+"broll:pixabay-2337": {
+"by": "gemini",
+"caption": "City skyline with steam rising from rooftops during winter sunrise",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"skyline",
+"city",
+"winter",
+"steam",
+"sunrise",
+"skyscrapers",
 "urban"
 ]
 },
@@ -3856,6 +4095,22 @@
 "maritime"
 ]
 },
+"broll:pixabay-28669": {
+"by": "gemini",
+"caption": "Rushing green water flowing over waterfall brink, Niagara Falls, Canada",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"waterfall",
+"rushing water",
+"niagara falls",
+"cascade",
+"river",
+"aerial",
+"nature"
+]
+},
 "broll:pixabay-28695": {
 "by": "gemini",
 "caption": "City of London skyscrapers seen over River Thames at golden hour",
@@ -3956,6 +4211,22 @@
 "architecture",
 "domes",
 "orthodox"
+]
+},
+"broll:pixabay-29224": {
+"by": "gemini",
+"caption": "Gothic cathedral walls and stone gargoyles in narrow alley, Spain",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"gothic",
+"cathedral",
+"barcelona",
+"spain",
+"gargoyles",
+"architecture",
+"alley"
 ]
 },
 "broll:pixabay-292827": {
@@ -4187,6 +4458,22 @@
 "backlit",
 "walking",
 "transit"
+]
+},
+"broll:pixabay-31090": {
+"by": "gemini",
+"caption": "City skyline behind palm tree lined marina at sunset",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"skyline",
+"marina",
+"palm trees",
+"cityscape",
+"harbor",
+"waterfront",
+"coast"
 ]
 },
 "broll:pixabay-31377": {
@@ -4825,6 +5112,23 @@
 "historical landmark"
 ]
 },
+"broll:pixabay-367098": {
+"by": "gemini",
+"caption": "Aerial top-down view of sandy beach coast and blue sea waves",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aerial",
+"top down",
+"beach",
+"coast",
+"waves",
+"ocean",
+"sand",
+"shore"
+]
+},
 "broll:pixabay-367723": {
 "by": "gemini",
 "caption": "Rough white waves crashing against a rocky coastal slope",
@@ -5385,6 +5689,22 @@
 "china"
 ]
 },
+"broll:pixabay-58398": {
+"by": "gemini",
+"caption": "Aerial view of Mediterranean coastline and beach in Barcelona, Spain",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aerial",
+"barcelona",
+"spain",
+"coastline",
+"beach",
+"mediterranean",
+"sea"
+]
+},
 "broll:pixabay-58580": {
 "by": "kilo",
 "caption": "City skyline at sunset with river and traffic trails.",
@@ -5413,6 +5733,40 @@
 "urban landscape",
 "cypress trees",
 "european city"
+]
+},
+"broll:pixabay-64759": {
+"by": "gemini",
+"caption": "Fluffy white cumulus clouds moving in light blue sky",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"clouds",
+"sky",
+"cumulus",
+"weather",
+"atmosphere",
+"overcast"
+]
+},
+"broll:pixabay-64767": {
+"by": "gemini",
+"caption": "Soft white cloud formations across bright daylight sky",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 2,
+"tags": [
+"clouds",
+"sky",
+"cumulus",
+"weather",
+"daylight",
+"fluffy"
 ]
 },
 "broll:pixabay-6522": {
@@ -5564,6 +5918,24 @@
 "luxury"
 ]
 },
+"broll:pixabay-7992": {
+"by": "gemini",
+"caption": "Symmetrical facade of historic baroque palace with green lawn, Germany",
+"flags": [
+"dark"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"palace",
+"castle",
+"baroque",
+"manor",
+"facade",
+"architecture",
+"estate"
+]
+},
 "broll:pixabay-80724": {
 "by": "kilo",
 "caption": "City skyline with tall tower at golden hour sunset.",
@@ -5694,6 +6066,24 @@
 "classroom",
 "students",
 "learning"
+]
+},
+"broll:pixabay-91": {
+"by": "gemini",
+"caption": "Out-of-focus view of coastal city beach and ocean skyline",
+"flags": [
+"blurry"
+],
+"kind": "broll",
+"quality": 1,
+"tags": [
+"beach",
+"coast",
+"city",
+"skyline",
+"ocean",
+"sea",
+"shore"
 ]
 },
 "broll:pixabay-91744": {
