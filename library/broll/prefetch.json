@@ -443,5 +443,27 @@
   ],
   "pictures": [],
   "by": "groq/openai/gpt-oss-120b"
+ },
+ "6d84e8df927d": {
+  "idea": "Spain vs Portugal: which is better to live in? (versus: cost of living, salaries, weather, visas; official stats)",
+  "queries": [
+   "Lisbon waterfront",
+   "Alhambra courtyard"
+  ],
+  "pictures": [],
+  "by": "groq/openai/gpt-oss-120b"
+ },
+ "06005a3a7607": {
+  "idea": "Why almost all Egyptians live along the Nile (\"why\" format, map-heavy)",
+  "queries": [
+   "Nile river aerial",
+   "Egypt desert landscape",
+   "Cairo Nile promenade"
+  ],
+  "pictures": [
+   "ancient Egyptian map",
+   "Egyptian tomb painting"
+  ],
+  "by": "groq/openai/gpt-oss-120b"
  }
 }

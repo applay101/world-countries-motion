@@ -642,6 +642,53 @@
 "art"
 ]
 },
+"broll:aic-5519": {
+"by": "cloudflare",
+"caption": "Ancient Egyptian tomb painting of a man, gold and brown",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"egypt",
+"ancient",
+"tomb",
+"painting",
+"pharaoh",
+"history",
+"artifact"
+]
+},
+"broll:aic-5520": {
+"by": "gemini",
+"caption": "Fayum mummy portrait of a man, gold laurel wreath, Roman Egypt",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"fayum portrait",
+"egyptian",
+"roman egypt",
+"mummy",
+"artifact",
+"painting"
+]
+},
+"broll:aic-594": {
+"by": "gemini",
+"caption": "Ancient Egyptian gold ring featuring a carved green scarab beetle",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"scarab",
+"ring",
+"jewelry",
+"gold",
+"egyptian",
+"artifact",
+"ancient"
+]
+},
 "broll:aic-59891": {
 "by": "gemini",
 "caption": "Renaissance oil painting of a young scholar by a window",
@@ -674,6 +721,21 @@
 "roman",
 "greek",
 "classical"
+]
+},
+"broll:aic-64339": {
+"by": "gemini",
+"caption": "Painted ancient Egyptian mummy cartonnage case decorated with deities and symbols",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"mummy",
+"cartonnage",
+"sarcophagus",
+"egyptian",
+"tomb",
+"artifact"
 ]
 },
 "broll:aic-68041": {
@@ -776,6 +838,22 @@
 "zen",
 "art",
 "painting"
+]
+},
+"broll:aic-805": {
+"by": "gemini",
+"caption": "Ancient Egyptian papyrus scroll written in hieratic script with illustrations",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"papyrus",
+"scroll",
+"hieratic",
+"manuscript",
+"egyptian",
+"text",
+"ancient"
 ]
 },
 "broll:aic-8991": {
@@ -1180,6 +1258,22 @@
 "nature"
 ]
 },
+"broll:pixabay-124755": {
+"by": "cloudflare",
+"caption": "Close-up of purple agapanthus flowers",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"purple",
+"flowers",
+"agapanthus",
+"nature",
+"macro",
+"blossom",
+"flora"
+]
+},
 "broll:pixabay-126864": {
 "by": "gemini",
 "caption": "View of city landscape framed by Moorish arched window, Granada Spain",
@@ -1225,6 +1319,38 @@
 "rocky hill",
 "ancient walls",
 "historic site"
+]
+},
+"broll:pixabay-130071": {
+"by": "cloudflare",
+"caption": "Aerial view of white courtyard buildings and green dome",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"aerial",
+"courtyard",
+"architecture",
+"white buildings",
+"green dome",
+"mediterranean"
+]
+},
+"broll:pixabay-13088": {
+"by": "cloudflare",
+"caption": "Red suspension bridge over the Tagus river in Lisbon, Portugal",
+"flags": [
+"hazy"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"bridge",
+"lisbon",
+"portugal",
+"suspension bridge",
+"river",
+"cityscape"
 ]
 },
 "broll:pixabay-132802": {
@@ -1833,6 +1959,22 @@
 "sand",
 "umbrellas",
 "coast"
+]
+},
+"broll:pixabay-161392": {
+"by": "cloudflare",
+"caption": "Aerial view of a river winding through lush greenery, Egypt",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"nile",
+"river",
+"egypt",
+"aerial",
+"landscape",
+"greenery",
+"nature"
 ]
 },
 "broll:pixabay-16375": {
@@ -2872,6 +3014,22 @@
 "buddhism"
 ]
 },
+"broll:pixabay-211152": {
+"by": "cloudflare",
+"caption": "Lush tropical garden with a narrow swimming pool",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"tropical",
+"garden",
+"pool",
+"greenery",
+"plants",
+"jungle",
+"resort"
+]
+},
 "broll:pixabay-211544": {
 "by": "gemini",
 "caption": "Sydney skyline across harbor on cloudy day, Australia",
@@ -2904,6 +3062,21 @@
 "city",
 "dusk",
 "river"
+]
+},
+"broll:pixabay-212637": {
+"by": "cloudflare",
+"caption": "Smiling woman with glasses using a smartphone",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"woman",
+"smartphone",
+"smiling",
+"glasses",
+"lifestyle",
+"mobile phone"
 ]
 },
 "broll:pixabay-213764": {
@@ -3139,6 +3312,25 @@
 "nature"
 ]
 },
+"broll:pixabay-223565": {
+"by": "cloudflare",
+"caption": "Pyramid in the distance under a hazy sun",
+"flags": [
+"dark",
+"hazy"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"egypt",
+"pyramid",
+"desert",
+"sun",
+"haze",
+"giza",
+"landmark"
+]
+},
 "broll:pixabay-225046": {
 "by": "gemini",
 "caption": "Aerial view of turquoise ocean coastline and beach resort in Mexico",
@@ -3305,6 +3497,38 @@
 "architecture",
 "water",
 "urban"
+]
+},
+"broll:pixabay-228294": {
+"by": "cloudflare",
+"caption": "Aerial view of a large concrete dam, Egypt",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"dam",
+"nile",
+"egypt",
+"infrastructure",
+"water",
+"river",
+"engineering"
+]
+},
+"broll:pixabay-228297": {
+"by": "cloudflare",
+"caption": "Modern white skyscraper in an Egyptian city landscape",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"skyscraper",
+"city",
+"egypt",
+"architecture",
+"urban",
+"building",
+"aerial"
 ]
 },
 "broll:pixabay-228694": {
@@ -3530,6 +3754,23 @@
 "peak"
 ]
 },
+"broll:pixabay-235285": {
+"by": "cloudflare",
+"caption": "Busy canal street with neon signs at night in Japan",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"japan",
+"night",
+"canal",
+"neon",
+"city",
+"street",
+"urban",
+"osaka"
+]
+},
 "broll:pixabay-23848": {
 "by": "kilo",
 "caption": "Dense modern skyscrapers under cloudy sky.",
@@ -3691,6 +3932,22 @@
 "landscape"
 ]
 },
+"broll:pixabay-248445": {
+"by": "cloudflare",
+"caption": "Silhouette of camels and people in desert at sunset",
+"flags": [],
+"kind": "broll",
+"quality": 5,
+"tags": [
+"sunset",
+"desert",
+"silhouette",
+"camel",
+"caravan",
+"sand",
+"orange sky"
+]
+},
 "broll:pixabay-251873": {
 "by": "cloudflare",
 "caption": "Brown dog sitting in a snowy landscape",
@@ -3705,6 +3962,21 @@
 "pet",
 "brown",
 "nature"
+]
+},
+"broll:pixabay-252077": {
+"by": "cloudflare",
+"caption": "Camels with colorful saddles in front of Giza pyramids, Egypt",
+"flags": [],
+"kind": "broll",
+"quality": 4,
+"tags": [
+"camels",
+"pyramids",
+"egypt",
+"desert",
+"giza",
+"sahara"
 ]
 },
 "broll:pixabay-253436": {
@@ -5129,6 +5401,21 @@
 "shore"
 ]
 },
+"broll:pixabay-3674": {
+"by": "cloudflare",
+"caption": "Empty paved road next to a large rocky cliff",
+"flags": [],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"road",
+"pavement",
+"cliff",
+"empty",
+"landscape",
+"outdoor"
+]
+},
 "broll:pixabay-367723": {
 "by": "gemini",
 "caption": "Rough white waves crashing against a rocky coastal slope",
@@ -5500,6 +5787,24 @@
 "peaks"
 ]
 },
+"broll:pixabay-4755": {
+"by": "cloudflare",
+"caption": "Aerial view of Lisbon waterfront and bay, Portugal",
+"flags": [
+"hazy"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"lisbon",
+"portugal",
+"waterfront",
+"bay",
+"city",
+"aerial",
+"ocean"
+]
+},
 "broll:pixabay-47905": {
 "by": "gemini",
 "caption": "Wind turbines emerging above thick white clouds, aerial view, modern",
@@ -5718,6 +6023,24 @@
 "traffic",
 "urban",
 "orange sky"
+]
+},
+"broll:pixabay-6417": {
+"by": "cloudflare",
+"caption": "Aerial view of red-roofed buildings near the coast, Portugal",
+"flags": [
+"hazy"
+],
+"kind": "broll",
+"quality": 3,
+"tags": [
+"lisbon",
+"portugal",
+"city",
+"aerial",
+"red roofs",
+"coast",
+"ocean"
 ]
 },
 "broll:pixabay-6418": {
