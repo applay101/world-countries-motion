@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-22 11:42 UTC",
+ "checked_at": "2026-12-23 11:34 UTC",
  "working": [
   "gemini",
   "groq",
@@ -20,12 +20,9 @@
    "commercial": true,
    "available": true,
    "ok": true,
-   "model": "gemini-3.5-flash-lite",
-   "seconds": 0.7,
-   "errors": [
-    "gemini-3.6-flash: HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try ",
-    "gemini-3.8-flash: HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try "
-   ]
+   "model": "gemini-3.6-flash",
+   "seconds": 20.2,
+   "errors": []
   },
   {
    "id": "groq",
@@ -40,7 +37,7 @@
    "available": true,
    "ok": true,
    "model": "openai/gpt-oss-120b",
-   "seconds": 0.3,
+   "seconds": 0.4,
    "errors": []
   },
   {
@@ -97,7 +94,7 @@
    "available": true,
    "ok": true,
    "model": "@cf/openai/gpt-oss-120b",
-   "seconds": 1.3,
+   "seconds": 0.6,
    "errors": []
   },
   {
@@ -139,7 +136,7 @@
    "available": true,
    "ok": true,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "seconds": 1.5,
+   "seconds": 2.0,
    "errors": []
   },
   {
@@ -155,7 +152,7 @@
    "available": true,
    "ok": true,
    "model": "Qwen3.5-397B-A17B",
-   "seconds": 3.2,
+   "seconds": 3.1,
    "errors": []
   },
   {
@@ -193,7 +190,7 @@
    {
     "name": "Vaaya",
     "url": "https://vaaya.ai/free-llm-api/key",
-    "about": "Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models. Sign-up needs a GitHub account at least 90 days old."
+    "about": "Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models, plus 1,000,000 embedding tokens/day. Sign-up needs a GitHub account at least 90 days old."
    }
   ],
   "other_models": [
