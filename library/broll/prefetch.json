@@ -465,5 +465,25 @@
    "Egyptian tomb painting"
   ],
   "by": "groq/openai/gpt-oss-120b"
+ },
+ "2191ec6438e3": {
+  "idea": "Countries that pay you to move there (only real, official programmes)",
+  "queries": [
+   "tuscany village aerial",
+   "swiss alps valley",
+   "japanese countryside house"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.6-flash"
+ },
+ "ea387ba090a4": {
+  "idea": "Digital nomad visas in Europe ranked: Spain, Portugal, Greece, Croatia, Italy (official sources)",
+  "queries": [
+   "barcelona skyline aerial",
+   "santorini coast view",
+   "dubrovnik old town"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.6-flash"
  }
 }
