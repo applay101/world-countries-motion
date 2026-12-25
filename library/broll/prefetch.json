@@ -485,5 +485,23 @@
   ],
   "pictures": [],
   "by": "gemini/gemini-3.6-flash"
+ },
+ "915671f841ca": {
+  "idea": "The safest countries in the world (latest Global Peace Index): countdown",
+  "queries": [
+   "Reykjavik city aerial",
+   "Swiss mountain village"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.8-flash"
+ },
+ "c3d5f3d88f20": {
+  "idea": "Why is Australia almost empty? (\"why\" format)",
+  "queries": [
+   "Australian outback aerial",
+   "Red desert landscape"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.8-flash"
  }
 }
