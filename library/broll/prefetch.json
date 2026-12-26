@@ -503,5 +503,27 @@
   ],
   "pictures": [],
   "by": "gemini/gemini-3.8-flash"
+ },
+ "0e7f9196044d": {
+  "idea": "The cheapest countries to live in Europe (Eurostat price levels): countdown",
+  "queries": [
+   "sofia bulgaria skyline",
+   "bucharest aerial view",
+   "european local market"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.6-flash"
+ },
+ "20fcc9640efe": {
+  "idea": "Why Norway is so rich (\"why\" format: oil fund, official figures)",
+  "queries": [
+   "norway fjord aerial",
+   "oslo city skyline",
+   "offshore oil rig"
+  ],
+  "pictures": [
+   "viking ship artifact"
+  ],
+  "by": "gemini/gemini-3.6-flash"
  }
 }
