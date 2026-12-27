@@ -525,5 +525,26 @@
    "viking ship artifact"
   ],
   "by": "gemini/gemini-3.6-flash"
+ },
+ "7cb9e5e737d3": {
+  "idea": "The happiest countries in the world (latest World Happiness Report): countdown",
+  "queries": [
+   "copenhagen harbor aerial",
+   "norwegian fjord sunset"
+  ],
+  "pictures": [],
+  "by": "gemini/gemini-3.6-flash"
+ },
+ "d15e30ebbf1a": {
+  "idea": "HISTORY: The ENTIRE History of Spain in 10 Minutes",
+  "queries": [
+   "alhambra granada aerial",
+   "aqueduct of segovia"
+  ],
+  "pictures": [
+   "antique map spain",
+   "roman mosaic spain"
+  ],
+  "by": "gemini/gemini-3.6-flash"
  }
 }
