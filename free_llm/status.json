@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26 11:02 UTC",
+ "checked_at": "2026-12-27 11:13 UTC",
  "working": [
   "gemini",
   "groq",
@@ -20,12 +20,9 @@
    "commercial": true,
    "available": true,
    "ok": true,
-   "model": "gemini-3.5-flash-lite",
-   "seconds": 0.4,
-   "errors": [
-    "gemini-3.6-flash: TimeoutError: The read operation timed out",
-    "gemini-3.8-flash: HTTP 503: [{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try "
-   ]
+   "model": "gemini-3.6-flash",
+   "seconds": 12.0,
+   "errors": []
   },
   {
    "id": "groq",
@@ -40,7 +37,7 @@
    "available": true,
    "ok": true,
    "model": "openai/gpt-oss-120b",
-   "seconds": 0.3,
+   "seconds": 0.4,
    "errors": []
   },
   {
@@ -97,7 +94,7 @@
    "available": true,
    "ok": true,
    "model": "@cf/openai/gpt-oss-120b",
-   "seconds": 0.9,
+   "seconds": 1.9,
    "errors": []
   },
   {
@@ -139,7 +136,7 @@
    "available": true,
    "ok": true,
    "model": "kilo-auto/free",
-   "seconds": 0.8,
+   "seconds": 2.3,
    "errors": [
     "nvidia/nemotron-3-ultra-550b-a55b:free: HTTP 404: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7c"
    ]
@@ -156,9 +153,11 @@
    "commercial": true,
    "available": true,
    "ok": true,
-   "model": "Qwen3.5-397B-A17B",
-   "seconds": 3.0,
-   "errors": []
+   "model": "gpt-oss-120b",
+   "seconds": 0.7,
+   "errors": [
+    "Qwen3.5-397B-A17B: cut off by max_tokens (reasoning used them up)"
+   ]
   },
   {
    "id": "llm7",
