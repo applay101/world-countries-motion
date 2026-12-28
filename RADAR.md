@@ -1,16 +1,16 @@
 # 📡 رادار هفتگی کانال
 
-تاریخ: **2026-12-21**
+تاریخ: **2026-12-28**
 
 ## 📚 کتابخونه
 
 - استیکر: **۱۴۴۶**
-- فیلم واقعی (b-roll): **۴۱۸** کلیپ (+۱۲۵)، برای ۴۰ ایده‌ی صف از قبل آماده
+- فیلم واقعی (b-roll): **۴۵۳** کلیپ (+۳۵)، برای ۵۴ ایده‌ی صف از قبل آماده
 - ایموجی متحرک: **۶۱۱** · آیکون سه‌بعدی: ۱۵۹۵
-- تصویر آزاد تاریخی (نقاشی، نقشه‌ی قدیمی): **۱۰۹** (+۲۳)
+- تصویر آزاد تاریخی (نقاشی، نقشه‌ی قدیمی): **۱۱۴** (+۵)
 - افکت صوتی: **۶۵** · موزیک: **۲۵**
 - مدل سه‌بعدی: **۱۵۵۶** · آمار رسمی: **۲۱۷** کشور
-- توضیح‌دار برای جستجو: **۱۸۵۶** (+۲۱۶) (جستجو: `python3 pipeline/find_asset.py "..."`)
+- توضیح‌دار برای جستجو: **۱۸۹۹** (+۴۳) (جستجو: `python3 pipeline/find_asset.py "..."`)
 
 ## 🔑 توکن‌های رایگان
 
@@ -20,59 +20,58 @@
 
 ## 🛠 ابزارها
 
-- 🆕 **Three.js (3D)** نسخه‌ی جدید `r188` (2026-12-21) — [یادداشت](https://github.com/mrdoob/three.js/releases/tag/r188)
-- 🆕 **auto-editor (silence trimming)** نسخه‌ی جدید `31.13.0` (2026-12-19) — [یادداشت](https://github.com/WyattBlue/auto-editor/releases/tag/31.13.0)
-- 🆕 **rembg (sticker cut-out)** نسخه‌ی جدید `v2.0.94` (2026-12-18) — [یادداشت](https://github.com/danielgatis/rembg/releases/tag/v2.0.94)
-- 🆕 **Pollinations (free image/video API)** نسخه‌ی جدید `8390c77` (2026-12-21) — [یادداشت](https://github.com/pollinations/pollinations/commit/8390c778bfccbaecc08c7b8e0173ec8ff3eeccdd)
-- 🆕 **Awesome Free LLM APIs (free model list)** نسخه‌ی جدید `bf201c5` (2026-12-18) — [یادداشت](https://github.com/mnfst/awesome-free-llm-apis/commit/bf201c51ade2300107bc46f136bb68386a585a26)
+- 🆕 **Remotion (the video engine)** نسخه‌ی جدید `v4.0.552` (2026-12-28) — [یادداشت](https://github.com/remotion-dev/remotion/releases/tag/v4.0.552)
+- 🆕 **rembg (sticker cut-out)** نسخه‌ی جدید `v2.0.98` (2026-12-24) — [یادداشت](https://github.com/danielgatis/rembg/releases/tag/v2.0.98)
+- 🆕 **Pollinations (free image/video API)** نسخه‌ی جدید `025c6b2` (2026-12-28) — [یادداشت](https://github.com/pollinations/pollinations/commit/025c6b2a599abaee0213e10ed4d59721c08e411d)
+- 🆕 **Awesome Free LLM APIs (free model list)** نسخه‌ی جدید `6e24486` (2026-12-22) — [یادداشت](https://github.com/mnfst/awesome-free-llm-apis/commit/6e244868c39cc2b2bad6006959caa4f32472a2fc)
 - آپدیت بسته‌های npm رو Dependabot خودش به‌صورت Pull Request پیشنهاد می‌ده.
 
 ## 🔥 ترندهای هفته (یوتیوب)
 
 **ویدیوهای بلند:**
 
-1. [mahan sasak #historyinhindi #nurjahan #historicaldocumentary #gamekhelkarpesekesekamaye #history](https://youtu.be/9wUE9UEzViw) — 309,178 بازدید در ۷ روز · کانال 2,120 مشترک · 3.0 دقیقه
-2. [The ENTIRE History of the Delta Force and Night Stalkers Raid on the ISIS Leader in 15 Minutes](https://youtu.be/BzYIEyRh4IE) — 56,423 بازدید در ۷ روز · کانال 86 مشترک · 15.5 دقیقه
-3. [What Year Is It in Every Country? It's NOT 2027 Everywhere 🎆 (Map Animation)](https://youtu.be/TL_4Wgy1AVU) — 42,971 بازدید در ۷ روز · کانال 510 مشترک · 8.6 دقیقه
-4. [The Complete History of The Walking Dead (All Shows Explained)](https://youtu.be/HyBqKE1g6LU) — 42,246 بازدید در ۷ روز · کانال 894 مشترک · 63.4 دقیقه
-5. [What If YELLOW Quit Every Flag? 🟡 Romania Is Now... FRANCE?! (Countryballs)](https://youtu.be/hpKDGgGOTtk) — 136,560 بازدید در ۷ روز · کانال 14,200 مشترک · 9.8 دقیقه
-6. [Short version of the true causes of World War 1 (full vid in profile) #ww1 #germany #russia #france](https://youtu.be/v0rDPBz9Olg) — 198,965 بازدید در ۷ روز · کانال 23,300 مشترک · 3.0 دقیقه
-7. [Which Flag Has MORE Red? 🇯🇵 vs 🇧🇩 60 Rounds, Easy to IMPOSSIBLE (Only 1% Get Them All)](https://youtu.be/UVaaLBbkeiM) — 238,735 بازدید در ۷ روز · کانال 36,200 مشترک · 8.3 دقیقه
-8. [The Entire History Of Good Good Golf](https://youtu.be/GCUMJIOHqYg) — 32,349 بازدید در ۷ روز · کانال 5,840 مشترک · 22.5 دقیقه
-9. [The ENTIRE History of the OSS – Full Documentary (Real Archive Film)](https://youtu.be/Zg_TNg7bDUU) — 23,821 بازدید در ۷ روز · کانال 5,070 مشترک · 115.5 دقیقه
-10. [Why Did Japan Invade China?  #history #ww2 #didyouknow](https://youtu.be/P8qBw3W_uHw) — 510,715 بازدید در ۷ روز · کانال 119,000 مشترک · 3.0 دقیقه
+1. [Every Real-Life Glitch on Earth Explained](https://youtu.be/3RZSwmDFT7U) — 192,371 بازدید در ۷ روز · کانال 609 مشترک · 8.7 دقیقه
+2. [Map of Middle-earth Over Time: Every LOTR Age Explained (7,000 Years)](https://youtu.be/4sv4qrMdfgM) — 160,985 بازدید در ۷ روز · کانال 492 مشترک · 29.6 دقیقه
+3. [The ENTIRE History of Genshin Impact Glitches: 2020 - 2026](https://youtu.be/mmExQ0YkDYs) — 84,623 بازدید در ۷ روز · کانال 467 مشترک · 11.1 دقیقه
+4. [Countries That LOVE & HATE KFC (All 197 Countries)](https://youtu.be/gY_rXPyjki0) — 434,606 بازدید در ۷ روز · کانال 6,470 مشترک · 8.0 دقیقه
+5. [What If You Lived Through Earth's Entire History?](https://youtu.be/1vgrV_Z4h_U) — 955,183 بازدید در ۷ روز · کانال 17,600 مشترک · 14.7 دقیقه
+6. [Empire Total War 2 with the Extended Map Mod is Peak! Extended Empire Map Mod v2.3](https://youtu.be/sJND1NOylv8) — 37,408 بازدید در ۷ روز · کانال 287 مشترک · 37.3 دقیقه
+7. [The ENTIRE History of the Confederate Army – IN COLOR (1861–1865) | 4K Documentary](https://youtu.be/vbOvMxXMva4) — 45,632 بازدید در ۷ روز · کانال 1,760 مشترک · 74.7 دقیقه
+8. [I Cut the Entire History of the Universe in Half](https://youtu.be/55tJnDaeVg0) — 30,559 بازدید در ۷ روز · کانال 1,240 مشترک · 4.7 دقیقه
+9. [He Lost the War, Then the CIA Hired Him: The Entire History of Reinhard Gehlen](https://youtu.be/D2K7S9ULGCI) — 83,475 بازدید در ۷ روز · کانال 6,200 مشترک · 117.8 دقیقه
+10. [The ENTIRE History of WW1 (Countryballs)](https://youtu.be/VuFL5eG8uBA) — 24,618 بازدید در ۷ روز · کانال 1,920 مشترک · 33.4 دقیقه
 
 **شورتس:**
 
-1. [Sunrise around the world in 24 seconds ☀️ Who wakes up last?  #geography #world](https://youtu.be/IN9l3H2KPSs) — 350,737 بازدید در ۷ روز · کانال 708 مشترک · 0.4 دقیقه
-2. [These countries have more GM's than India 🤯](https://youtu.be/ru0Vha806OM) — 347,453 بازدید در ۷ روز · کانال 820 مشترک · 0.9 دقیقه
-3. [Why Jews, Christians and Muslims All Call Abraham Their Father](https://youtu.be/beEOC1hWSMU) — 338,487 بازدید در ۷ روز · کانال 662 مشترک · 1.9 دقیقه
-4. [Do you know the production of spice countries  🤔?](https://youtu.be/JHwzr_xEdZ0) — 890,660 بازدید در ۷ روز · کانال 2,780 مشترک · 1.5 دقیقه
-5. [The most heartbreaking plot twist in the entire history of television. #funny #90s](https://youtu.be/kAM9OprvDSc) — 304,837 بازدید در ۷ روز · کانال 230 مشترک · 0.7 دقیقه
-6. [name that Empire; #butifyoucloseyoureyes #butifyoucloseyoureyes](https://youtu.be/A83yRmhd0u8) — 271,724 بازدید در ۷ روز · کانال 494 مشترک · 0.5 دقیقه
+1. [Why This Dead Tree Was Watching Them 😳](https://youtu.be/Y1e9j4abELM) — 2,786,566 بازدید در ۷ روز · کانال 1,500 مشترک · 1.2 دقیقه
+2. [The Dumbest Way The Army Beat The Siegfried Line](https://youtu.be/m0hiYiEiNKc) — 2,194,545 بازدید در ۷ روز · کانال 1,220 مشترک · 0.8 دقیقه
+3. [This Tank Drove Along the Bottom of the Sea #ww2 #history #war](https://youtu.be/0JuJiBlWV2M) — 944,127 بازدید در ۷ روز · کانال 1,110 مشترک · 1.1 دقیقه
+4. [Flags, But UPSIDE DOWN 🙃 wait for Poland #countryballs](https://youtu.be/Zqp8sxStNBw) — 630,670 بازدید در ۷ روز · کانال 407 مشترک · 0.3 دقیقه
+5. [What If a 5-Year-Old Named Every US State?](https://youtu.be/yhcjR9AmPEE) — 1,517,720 بازدید در ۷ روز · کانال 2,460 مشترک · 0.7 دقیقه
+6. [Why Did the Soviets Plug the Biggest Lake in the World? 🕳️🌊](https://youtu.be/y3Zmi_gbgPg) — 2,479,402 بازدید در ۷ روز · کانال 5,200 مشترک · 1.5 دقیقه
 
 ### تحلیل و ایده‌ها
 
-**۱) الگوهای مشترک ویدیوهای موفق (فرمت / تیتر / طول / هوک)**  
+**۱) الگوهای مشترک ویدیوهای پر ویو (۳ تا ۵ مورد)**  
 
 | الگو | توضیح |
 |------|-------|
-| **فرمت “تمام تاریخ در X دقیقه”** | ویدیوهای طولانی (8‑15 دقیقه) که تمام وقایع یک موضوع را به‌صورت فشرده و با انیمیشن‌های نقشه‌ای یا گرافیک‌های متحرک ارائه می‌دهند. |
-| **سوال/چالش کنجکاوی‌برانگیز** | تیترها با پرسش‌های «What if…؟», «Which … has more…?», «Why did …?», «Short version of …» شروع می‌شوند و مخاطب را به کلیک وادار می‌کنند. |
-| **استفاده از اعداد و سوپرلاتیو** | «The ENTIRE History», «Only 1% Get Them All», «X Million Views», «X Rounds» – عدد یا کلمه‌ای که حس اختصاصی بودن و بزرگ‌نمایی را القا می‌کند. |
-| **طول متناسب با هدف** | **Shorts** : < 1 دقیقه (معمولاً 0.3‑0.9 دقیقه) برای کشف سریع؛ **Long** : 3‑15 دقیقه برای توضیح عمیق، و در موارد خاص 50‑120 دقیقه برای مستند کامل. |
-| **هُک بصری (ایموجی/پرچم/آیکون)** | پرچم‌ها 🇯🇵🇧🇩، ایموجی‌های 🔥⚔️، ویدیوهای “Name that Empire” یا “Sunrise around the world” که در تصویر بندانگشتی بلافاصله چشم را جلب می‌کند. |
+| **تیتر پر کنجکاوی + عدد/محدودیت** | مثال: “Every Real‑Life Glitch”, “What If You Lived Through Earth’s Entire History?” – استفاده از کلمات «Every», «All», «Top X», «What If» و عددی واضح که حس تکمیل شدن یا مقایسه را می‌دهد. |
+| **هوک اولیه ۵‑۱۰ ثانیه‌ای** | شروع با سؤال یا تصویری شگفت‌انگیز (مثلاً «آیا تا به حال فکر کردید که اگر تمام مرزها ناپدید شوند چه می‌شود؟»)، سپس بلافاصله وعدهٔ پاسخی سریع و بصری می‌دهد. |
+| **طول مناسب برای قالب** | **Long:** 5‑15 دقیقه (بیشتر 8‑12 دقیقه) – کافی برای توضیح جزئیات بدون خستگی. **Short:** 0.5‑1.5 دقیقه – فقط یک نکتهٔ جذاب یا «آمار شگفت‌انگیز» را نشان می‌دهد. |
+| **فرمت موشن‑گرافیک متحرک** | نقشه‌های انیمیشنی، گراف‌های شمارشی، افکت‌های انتقال سریع، رنگ‑پالتی روشن و صداگذاری واضح (voice‑over) که اطلاعات را در «N minutes» می‌چسباند. |
+| **CTA (دعوت به عمل) کوتاه** | در انتهای هر ویدیو یک سؤال یا دعوت به کامنت/اشتراک (مثلاً «کدوم کشور را می‌خواهید در ویدیو بعدی ببینید؟») که تعامل را بالا می‌برد. |
 
 ---
 
-**۲) ۵ ایدهٔ ویدیو برای کانال انیمیشن‌نقشه‌ای (تیتر انگلیسی < ۶۰ کاراکتر + توضیح فارسی)**  
+**۲) ۵ ایدهٔ ویدیوی جدید برای کانال (تیتر انگلیسی < ۶۰ کاراکتر + توضیح فارسی)**  
 
-| شماره | تیتر (انگلیسی) | توضیح (فارسی) |
-|------|----------------|----------------|
-| 1 | **“Which Country Has the Most Time Zones?”** | با انیمیشن نقشه‌ جهان، تعداد ناحیه‌های زمانی هر کشور را مقایسه می‌کنیم و شگفتی‌های جغرافیایی را نشان می‌دهیم. |
-| 2 | **“The Rise & Fall of the Silk Road in 7 Minutes”** | مسیرهای تجاری تاریخی را با نقشه‌های متحرک و نقاط عطف مهم به‌صورت خلاصه و جذاب روایت می‌کنیم. |
-| 3 | **“What If All Borders Were Redrawn Today?”** | یک سناریوی فرضی: مرزهای جهان بر اساس جمعیت، منابع و اقتصاد جدید بازطراحی می‌شود؛ نتایج جالب و گرافیکی نشان داده می‌شود. |
-| 4 | **“Top 10 Fastest Growing Cities (2024)”** | شهرهای جهان که در سال 2024 بیشترین رشد جمعیتی یا اقتصادی را داشته‌اند، با نمودارهای انیمیشنی و مقایسه‌های بصری. |
-| 5 | **“Why Do Some Countries Share the Same Flag Colors?”** | بررسی تاریخی و نمادین رنگ‌های مشترک پرچم‌ها؛ از طریق انیمیشن‌های رنگی و توضیح کوتاه دربارهٔ ریشه‌های فرهنگی. |
+| # | عنوان انگلیسی (≤ 60 کاراکتر) | توضیح یک‌خطی فارسی |
+|---|------------------------------|---------------------|
+| ۱ | **If All Borders Vanished Tomorrow** | تصور کنید مرزهای بین‌المللی یک‌باره ناپدید شوند؛ نقشهٔ جهان به‌صورت انیمیشنی تغییرات جمعیتی و اقتصادی را نشان می‌دهد. |
+| ۲ | **World's Fastest Growing Cities 2024** | رتبه‌بندی ۱۰ شهر با سریع‌ترین رشد جمعیت در ۲۰۲۴، با نمودارهای زمان‑محور و پیش‌بینی‌های کوتاه‌مدت. |
+| ۳ | **How Languages Spread Across Continents** | مسیرهای تاریخی گسترش زبان‌های اصلی (انگلیسی، اسپانیایی، عربی…) با نقشه‌های حرکتی و مثال‌های فرهنگی. |
+| ۴ | **Top 10 Most Unusual Country Laws** | فهرست ده قانون عجیب و غیرمعمول هر کشور، با انیمیشن‌های کوتاه و توضیح مختصر دربارهٔ ریشهٔ آن‌ها. |
+| ۵ | **Rise & Fall of Empires in 10 Minutes** | تاریخچهٔ کوتاه و بصری از پیدایش، اوج و سقوط پنج امپراتوری بزرگ جهان، همه در یک ویدیو ۱۰‑دقیقه‌ای. |
 
-این عناوین هم از نظر طول مناسب برای ویدیوهای ۶‑۱۰ دقیقه هستند و هم از الگوهای موفق (سوال کنجکاوی‌برانگیز، عدد/سوپرلاتیو، هوک بصری) بهره می‌برند. موفق باشید!
+*نکته:* برای هر ویدیو می‌توانید از همان قالب «Animated Map + Quick Stats + Hook Question» استفاده کنید تا با مخاطبان فعلی سازگار باشد و جذب جدید را تسهیل کند. موفق باشید!

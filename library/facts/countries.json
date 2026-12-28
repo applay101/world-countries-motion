@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21",
+"updated": "2026-12-28",
 "countries": {
 "ABW": {
 "name": "Aruba",
@@ -12964,8 +12964,8 @@
 "common_name": "Iraq",
 "languages": [
 "Arabic",
-"Aramaic",
-"Sorani"
+"Sorani",
+"Syriac"
 ],
 "currencies": [
 "Iraqi dinar"
