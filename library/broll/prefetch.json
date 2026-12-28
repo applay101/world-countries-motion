@@ -546,5 +546,30 @@
    "roman mosaic spain"
   ],
   "by": "gemini/gemini-3.6-flash"
+ },
+ "fc2599e40951": {
+  "idea": "HISTORY: The ENTIRE History of Ancient Egypt in 10 Minutes",
+  "queries": [
+   "giza pyramids desert",
+   "nile river valley",
+   "luxor temple ruins"
+  ],
+  "pictures": [
+   "egyptian papyrus painting",
+   "ancient egyptian relief"
+  ],
+  "by": "gemini/gemini-3.6-flash"
+ },
+ "06572a4f2846": {
+  "idea": "Countries that no longer exist (map + era cards)",
+  "queries": [
+   "ancient roman ruins",
+   "istanbul city aerial"
+  ],
+  "pictures": [
+   "antique world map",
+   "historical empire map"
+  ],
+  "by": "gemini/gemini-3.6-flash"
  }
 }
