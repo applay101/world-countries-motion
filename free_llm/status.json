@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-27 11:13 UTC",
+ "checked_at": "2026-12-28 13:16 UTC",
  "working": [
   "gemini",
   "groq",
@@ -21,7 +21,7 @@
    "available": true,
    "ok": true,
    "model": "gemini-3.6-flash",
-   "seconds": 12.0,
+   "seconds": 13.4,
    "errors": []
   },
   {
@@ -37,7 +37,7 @@
    "available": true,
    "ok": true,
    "model": "openai/gpt-oss-120b",
-   "seconds": 0.4,
+   "seconds": 0.3,
    "errors": []
   },
   {
@@ -136,9 +136,9 @@
    "available": true,
    "ok": true,
    "model": "kilo-auto/free",
-   "seconds": 2.3,
+   "seconds": 0.8,
    "errors": [
-    "nvidia/nemotron-3-ultra-550b-a55b:free: HTTP 404: {\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7c"
+    "nvidia/nemotron-3-ultra-550b-a55b:free: HTTP 404: {\"error\":\"The requested model is currently unavailable. Please choose a different model.\",\"error_type\":\"unavailable_model\",\"message\":\"The requested mo"
    ]
   },
   {
@@ -154,7 +154,7 @@
    "available": true,
    "ok": true,
    "model": "gpt-oss-120b",
-   "seconds": 0.7,
+   "seconds": 2.3,
    "errors": [
     "Qwen3.5-397B-A17B: cut off by max_tokens (reasoning used them up)"
    ]
