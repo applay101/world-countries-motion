@@ -571,5 +571,18 @@
    "historical empire map"
   ],
   "by": "gemini/gemini-3.6-flash"
+ },
+ "71cb86b525a2": {
+  "idea": "How old is every country in Europe? (ranking, map timelapse)",
+  "queries": [
+   "Roman Colosseum aerial",
+   "medieval castle landscape",
+   "Prague historic center"
+  ],
+  "pictures": [
+   "antique Europe map",
+   "medieval illuminated manuscript"
+  ],
+  "by": "gemini/gemini-3.8-flash"
  }
 }
