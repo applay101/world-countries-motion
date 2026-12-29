@@ -1,11 +1,10 @@
 {
- "checked_at": "2026-12-28 13:16 UTC",
+ "checked_at": "2026-12-29 12:40 UTC",
  "working": [
   "gemini",
   "groq",
   "cloudflare",
-  "kilo",
-  "ovh"
+  "kilo"
  ],
  "providers": [
   {
@@ -21,7 +20,7 @@
    "available": true,
    "ok": true,
    "model": "gemini-3.6-flash",
-   "seconds": 13.4,
+   "seconds": 11.0,
    "errors": []
   },
   {
@@ -94,7 +93,7 @@
    "available": true,
    "ok": true,
    "model": "@cf/openai/gpt-oss-120b",
-   "seconds": 1.9,
+   "seconds": 1.4,
    "errors": []
   },
   {
@@ -136,7 +135,7 @@
    "available": true,
    "ok": true,
    "model": "kilo-auto/free",
-   "seconds": 0.8,
+   "seconds": 1.0,
    "errors": [
     "nvidia/nemotron-3-ultra-550b-a55b:free: HTTP 404: {\"error\":\"The requested model is currently unavailable. Please choose a different model.\",\"error_type\":\"unavailable_model\",\"message\":\"The requested mo"
    ]
@@ -152,11 +151,13 @@
    "limits": "No signup. 2 requests/minute per IP per model.",
    "commercial": true,
    "available": true,
-   "ok": true,
-   "model": "gpt-oss-120b",
-   "seconds": 2.3,
+   "ok": false,
+   "model": null,
+   "seconds": null,
    "errors": [
-    "Qwen3.5-397B-A17B: cut off by max_tokens (reasoning used them up)"
+    "Qwen3.5-397B-A17B: HTTP 429: {\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"8ba6b74dd51ca1450e0f2306262f310e\"\n}",
+    "gpt-oss-120b: HTTP 429: {\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"0339672c3e0cf658b39bce6b44ce6e50\"\n}",
+    "Qwen2.5-VL-72B-Instruct: HTTP 429: {\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"2e28433efb285643fb9a7d46cc352158\"\n}"
    ]
   },
   {
