@@ -1,21 +1,21 @@
 # وضعیت توکن‌های رایگان (Free LLM status)
 
-آخرین بررسی: **2027-01-01 12:56 UTC**
+آخرین بررسی: **2027-01-02 11:35 UTC**
 
 سرویس‌های فعال الان: **5** از 11
 
 | ترتیب | سرویس | وضعیت | مدلی که جواب داد | سهمیه رایگان |
 |---|---|---|---|---|
-| 10 | [Google Gemini](https://aistudio.google.com/app/apikey) | ✅ فعال (3.4s) | gemini-3.5-flash-lite | No card. Daily quota per model (see AI Studio). |
+| 10 | [Google Gemini](https://aistudio.google.com/app/apikey) | ✅ فعال (0.5s) | gemini-3.5-flash-lite | No card. Daily quota per model (see AI Studio). |
 | 20 | [Groq](https://console.groq.com/keys) | ✅ فعال (0.3s) | openai/gpt-oss-120b | No card. Per model: 30 RPM, 1,000 req/day, 200K tokens/day. |
 | 30 | [Runcrate](https://www.runcrate.ai/dashboard/api-keys) | 🔑 کلید لازم: `RUNCRATE_API_KEY` | — | Sign in with GitHub (account 30+ days old), no card. Weekly allowance, resets Monday. |
 | 40 | [NVIDIA NIM](https://build.nvidia.com/explore/discover) | 🔑 کلید لازم: `NVIDIA_API_KEY` | — | Free with NVIDIA Developer Program. Rate-limited per model. |
 | 50 | [OpenRouter (:free models)](https://openrouter.ai/keys) | 🔑 کلید لازم: `OPENROUTER_API_KEY` | — | 50 requests/day across all free models (20 RPM). |
-| 60 | [Cloudflare Workers AI](https://dash.cloudflare.com/profile/api-tokens) | ✅ فعال (1.3s) | @cf/openai/gpt-oss-120b | No card. 10,000 neurons/day shared by all models. |
+| 60 | [Cloudflare Workers AI](https://dash.cloudflare.com/profile/api-tokens) | ✅ فعال (0.8s) | @cf/openai/gpt-oss-120b | No card. 10,000 neurons/day shared by all models. |
 | 70 | [Z AI (Zhipu)](https://open.bigmodel.cn/usercenter/apikeys) | 🔑 کلید لازم: `ZAI_API_KEY` | — | No card. 1 request at a time. |
 | 75 | [Gonka Broker](https://app.gonkabroker.com/signup) | 🔑 کلید لازم: `GONKA_API_KEY` | — | No card, phone check. About 1M tokens/month. |
-| 80 | [Kilo Code (no key)](https://app.kilo.ai/profile) | ✅ فعال (0.9s) | kilo-auto/free | No signup. 200 requests/hour per IP. |
-| 85 | [OVHcloud AI Endpoints (no key)](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/) | ✅ فعال (1.3s) | gpt-oss-120b | No signup. 2 requests/minute per IP per model. |
+| 80 | [Kilo Code (no key)](https://app.kilo.ai/profile) | ✅ فعال (2.9s) | nvidia/nemotron-3-ultra-550b-a55b:free | No signup. 200 requests/hour per IP. |
+| 85 | [OVHcloud AI Endpoints (no key)](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/) | ✅ فعال (0.8s) | Qwen2.5-VL-72B-Instruct | No signup. 2 requests/minute per IP per model. |
 | 90 | [LLM7.io (no key)](https://token.llm7.io) | ⚠️ کلید هست ولی جواب نداد | — | No signup. Undocumented, can stop any time. |
 
 ## خطاها
